@@ -1,12 +1,11 @@
 # Putting Kuya online
 
-Kuya went online on 1 January 2027, on the free plans of Cloudflare and Neon (Sydney). To update it after a code change, repeat steps 3 and 4. Secrets stay in place.
+Kuya went online on 1 January 2027, on the free plans of Cloudflare and Neon (Sydney). To update it after a code change, repeat steps 3 and 4. The secret stays in place.
 
 ## You need
 
 - A Cloudflare account (free plan)
 - A Neon account (free plan)
-- An invite code for each person: at least 8 characters, hard to guess
 
 ## Steps
 
@@ -35,25 +34,21 @@ Kuya went online on 1 January 2027, on the free plans of Cloudflare and Neon (Sy
    npm run embed && cd apps/api && npx wrangler deploy -c wrangler.embedded.jsonc
    ```
 
-5. Save the two secrets. Separate several invite codes with commas.
+5. Save the database secret.
 
    ```bash
    npx wrangler secret put DATABASE_URL
    ```
 
-   ```bash
-   npx wrangler secret put INVITE_CODES
-   ```
-
-Wrangler prints the address, such as `https://kuya.<your-name>.workers.dev`. Until both secrets are saved, the site opens but every request is refused or fails.
+Wrangler prints the address, such as `https://kuya.<your-name>.workers.dev`. Until the secret is saved, the site opens but every request fails.
 
 The database password can also be changed in Neon. Afterwards save `DATABASE_URL` again, in Cloudflare under the app's Settings, Variables and Secrets.
 
-To remove someone, save `INVITE_CODES` again without their code.
+**To require invite codes again,** remove the `OPEN` line from both wrangler files, deploy, and save `INVITE_CODES` as a secret: one code per person, 8 characters or more, separated by commas.
 
 ## On a phone
 
-**Website (free).** Open the address in Chrome or Safari, enter the code, and allow the camera. On iPhone use Share, then Add to Home Screen.
+**Website (free).** Open the address in Chrome or Safari and allow the camera. On iPhone use Share, then Add to Home Screen.
 
 **Android app.** An APK can be built from the same code with EAS Build. Set `EXPO_PUBLIC_API_URL` to the address above first. Google is extending developer verification for apps installed outside the Play Store during 2027; its free limited account covers up to 20 devices. Check the current rule.
 

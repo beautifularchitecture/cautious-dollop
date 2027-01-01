@@ -4,6 +4,8 @@
   "name": "kuya",
   "main": "src/worker-embedded.ts",
   "compatibility_date": "2026-12-01",
+  // Anyone may use Kuya. Remove this line and set INVITE_CODES to require a code again.
+  "vars": { "OPEN": "yes" },
   "workers_dev": true,
   "preview_urls": false,
   "rules": [{ "type": "Data", "globs": ["**/*.bin"], "fallthrough": true }],

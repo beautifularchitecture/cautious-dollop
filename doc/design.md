@@ -23,7 +23,7 @@ flowchart LR
 | Database | Neon PostgreSQL | Free plan is enough, and PostgreSQL does partial-word and misspelling search without another service |
 | Instead of Cloudflare D1 | – | D1 would also fit. It lacks trigram matching, which misspelling search uses |
 | Infrastructure as code | `apps/api/wrangler.jsonc` and `apps/api/schema.sql` | One Worker and one database do not justify Terraform |
-| Sign-in | An invite code per person | A dozen people do not need accounts |
+| Sign-in | None. `OPEN` in the Worker settings; invite codes if it is removed | The owner wants it open |
 
 ## Code
 
@@ -45,15 +45,15 @@ Barcodes are text, always 14 digits. Products we add are marked `edited`, and im
 
 ## API
 
-All under `/v1`, with `Authorization: Bearer <invite code>`.
+All under `/v1`. No sign-in while `OPEN` is set; otherwise `Authorization: Bearer <invite code>`.
 
 | Request | Result |
 |---|---|
-| `GET /session` | 200, or 401 for a wrong code |
+| `GET /session` | 200, or 401 if a code is needed |
 | `GET /products/{barcode}` | 200 product; 202 still looking; 400 incomplete; 404 unknown; 422 shop code |
 | `GET /products/{barcode}/alternatives?country=` | Up to five, at least 15 points better |
 | `GET /search?q=&kind=&country=&limit=&offset=` | Products, and whether spelling was corrected |
-| `POST /products` | 201 saved; 400 impossible or incomplete; 409 already complete |
+| `POST /products` | 201 saved; 400 impossible or incomplete; 409 already complete; 429 daily limit |
 
 ## Reading ingredients
 
@@ -66,6 +66,7 @@ Products without a category are classified from their name (drink, fat, food), a
 - Allergens, history and favourites stay in the browser or phone. Clearing site data erases them.
 - Camera pictures never leave the device.
 - The server stores products only, nothing about who looked at what. Cloudflare keeps short-lived request logs, which include the address requested.
-- Codes are compared in constant time and kept as Cloudflare secrets. There is no lockout after wrong guesses, so codes must be long.
+- If invite codes are on, they are compared in constant time and kept as Cloudflare secrets. There is no lockout after wrong guesses, so codes must be long.
 - Product text is always shown as text, never as markup.
-- Everyone with a code can add products. That is fine among friends, not for the public.
+- Anyone can add products. They cannot change existing details, 200 additions a day is the limit, and the page says "not checked". A wrong entry has to be removed in the database by hand.
+- There is no limit per visitor on searches, so heavy use could exhaust the free allowances.

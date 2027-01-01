@@ -1,6 +1,6 @@
 # Documents
 
-Kuya is a **private app for about a dozen people in Australia and India**. That replaced the earlier plan for a public product on AWS, and the documents below describe the private version.
+Kuya is a **small, non-commercial app for Australia and India**, made for about a dozen people. Since 1 January 2027 anyone with the address can use it, without a code. This replaced the earlier plan for a public product on AWS, and the documents below describe the private version.
 
 | Document | What it covers |
 |---|---|
@@ -14,4 +14,4 @@ Kuya is a **private app for about a dozen people in Australia and India**. That 
 | [deploy.md](deploy.md) | Putting it online, and onto phones |
 | [plan.md](plan.md) | Milestones and what is next |
 
-Making Kuya public later would need a new round of work: an expert to review the ratings, legal advice on licences and wording, accounts, and app store review. See the end of [plan.md](plan.md).
+Promoting Kuya to the public would need more work: an expert to review the ratings, legal advice on licences and wording, accounts, and app store review. See the end of [plan.md](plan.md).

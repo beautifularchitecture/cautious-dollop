@@ -112,3 +112,23 @@ describe('adding products', () => {
     expect(r).toMatchObject({ allergenInfo: { contains: ['milk'] } });
   });
 });
+
+describe('open to anyone', () => {
+  const open = (path: string, init: RequestInit = {}) => createApp(() => ({ db, codes: [], open: true, guarded: true, userAgent: 'test' })).request(path, init);
+  const add = (body: unknown) => open('/v1/products', { method: 'POST', body: JSON.stringify(body), headers: { 'Content-Type': 'application/json' } });
+  it('needs no code', async () => {
+    expect((await open('/v1/session')).status).toBe(200);
+    expect((await open('/v1/search?q=hazel')).status).toBe(200);
+  });
+  it('lets a visitor fill gaps but not change what is there', async () => {
+    await saveRows(db, [toRow(product('00012345678912', 'Real name', { brand: 'Real', ingredientsText: undefined, allergens: ['milk'] }))]);
+    const r = await (await add({ gtin: '0012345678912', kind: 'cosmetic', name: 'Rude name', brand: 'Fake', ingredientsText: 'Sugar, skim milk powder', nutrition: { sugars: 1 } })).json();
+    expect(r).toMatchObject({ kind: 'food', name: 'Real name', brand: 'Real', source: 'manual', nutrition: { sugars: 56 }, allergenInfo: { contains: ['milk'] } });
+    expect((await add({ gtin: '0012345678912', kind: 'food', name: 'x', ingredientsText: 'Water' })).status).toBe(409);
+  });
+  it('stops after the daily limit', async () => {
+    await db.query("insert into product (gtin, kind, name, search, method, record, edited) select lpad((900000 + n)::text, 14, '0'), 'food', 'x', ' x', 't', '{}', true from generate_series(1, 200) n");
+    expect((await add({ gtin: '4006381333931', kind: 'food', name: 'One more' })).status).toBe(429);
+    await db.query("delete from product where method = 't'");
+  });
+});

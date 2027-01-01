@@ -5,7 +5,7 @@ import { ActivityIndicator, Linking, Pressable, View } from 'react-native';
 import { api, type LookupResult } from '../api';
 import { useNav, type Routes } from '../nav';
 import { getState, remember, saved, setState, toggleFavourite, useStore } from '../store';
-import { BAND_WORD, TIER_WORD, tierColor, useTheme } from '../theme';
+import { BAND_WORD, RISK_COLORS, TIER_WORD, useTheme } from '../theme';
 import { Button, Card, Icon, Line, Page, Picture, ProductRow, Ring, Text, styles } from '../ui';
 
 const list = (ids: string[]) => ids.map(allergenLabel).join(', ');
@@ -68,18 +68,20 @@ export function ProductScreen({ route, navigation }: NativeStackScreenProps<Rout
         </View>
       </View>
       {problem === 'offline' ? <Text color={t.muted}>You’re offline. This is the copy saved on your device; recipes can change, so check the pack.</Text> : null}
+      {view.source === 'manual' ? <Card style={{ borderWidth: 1.5, borderColor: t.limited }}><Text bold>Added by a user, not checked</Text><Text color={t.muted}>Compare it with the pack, above all for allergens.</Text></Card> : null}
       <Alerts view={view} />
       <ScoreCard view={view} />
       {incomplete ? <Button label="Add the missing details" quiet onPress={() => nav.navigate('Add', { gtin: view.gtin, from: view })} /> : null}
       {view.score.state === 'scored' && view.kind === 'food' ? <Why view={view} /> : null}
       {view.kind === 'food' ? <Nutrients view={view} /> : null}
       {view.kind === 'food' && view.ingredientsText ? <Additives items={view.additiveDetails} /> : null}
+      {view.kind === 'food' && !view.ingredientsText && view.score.state !== 'not_rated' ? <Card><Text bold size="lead">Additives unknown</Text><Text color={t.muted}>There is no ingredient list yet, so we can’t say whether any are risky.</Text></Card> : null}
       {view.kind === 'cosmetic' && view.cosmeticIngredients.length ? <Cosmetics items={view.cosmeticIngredients} /> : null}
       {better.length ? <Card><Text bold size="lead" style={{ paddingVertical: 6 }}>Better scores in the same category</Text>{better.map((b) => <ProductRow key={b.gtin} item={b} onPress={() => nav.push('Product', { gtin: b.gtin })} />)}</Card> : null}
       {view.kind === 'food' ? <Allergens view={view} /> : null}
       {view.ingredientsText ? <Card><Text bold size="lead">Ingredients as printed</Text><Text color={t.muted} style={{ marginTop: 6 }} selectable>{view.ingredientsText.replace(/_/g, '')}</Text></Card> : null}
       <Text size="small" color={t.muted}>
-        Barcode {displayBarcode(view.gtin)}. {view.source === 'manual' ? 'Details added by your group, not checked.' : `Data from ${view.source === 'off' ? 'Open Food Facts' : 'Open Beauty Facts'} contributors, under the Open Database License${view.updatedAt ? `, last changed ${view.updatedAt}` : ''}.`} General information, not medical advice. Ratings are a draft and have not been checked by an expert.
+        Barcode {displayBarcode(view.gtin)}. {view.source === 'manual' ? 'Some details were added by a Kuya user and have not been checked.' : `Data from ${view.source === 'off' ? 'Open Food Facts' : 'Open Beauty Facts'} contributors, under the Open Database License${view.updatedAt ? `, last changed ${view.updatedAt}` : ''}.`} General information, not medical advice. Ratings are a draft and have not been checked by an expert.
       </Text>
     </Page>
   );
@@ -91,7 +93,7 @@ function Problem({ kind, gtin, retry }: { kind: Exclude<LookupResult['kind'], 'f
   const say = (title: string, body: string, action?: [string, () => void]) => (
     <View style={{ gap: 14, paddingTop: 24 }}><Text size="title" bold accessibilityRole="header">{title}</Text><Text color={t.muted}>{body}</Text>{action ? <Button label={action[0]} onPress={action[1]} /> : null}</View>
   );
-  if (kind === 'not_found') return say('We don’t have this product yet', `Nobody has added barcode ${displayBarcode(gtin)}. Copy the details from the pack and everyone in your group will see them.`, ['Add this product', () => nav.replace('Add', { gtin })]);
+  if (kind === 'not_found') return say('We don’t have this product yet', `Nobody has added barcode ${displayBarcode(gtin)}. Copy the details from the pack and everyone who uses Kuya will see them.`, ['Add this product', () => nav.replace('Add', { gtin })]);
   if (kind === 'looking') return say('Still looking', 'The product database is busy. This doesn’t mean the product is missing.', ['Try again', retry]);
   if (kind === 'in_store') return say('This code is from the shop', 'Shops print their own codes on things like deli and bakery items, so they can’t be looked up. Try searching by name.');
   if (kind === 'invalid') return say('That barcode isn’t complete', 'Check the numbers under the bars and try again.');
@@ -147,7 +149,7 @@ function Why({ view: { score, additiveDetails } }: { view: ProductView }) {
       <Text bold size="lead" style={{ paddingVertical: 4 }}>Why this score</Text>
       <Line first><Text>Nutrition</Text><Text bold>{score.nutritionValue}</Text></Line>
       {additiveDetails.filter((a) => a.deduction > 0).map((a) => <Line key={a.id}><Text style={{ flex: 1 }}>{a.name}</Text><Text bold>−{a.deduction}</Text></Line>)}
-      {score.capped ? <Line><Text style={{ flex: 1 }}>A high-concern additive limits the score to 49</Text></Line> : null}
+      {score.capped ? <Line><Text style={{ flex: 1 }}>A high-risk additive limits the score to 49</Text></Line> : null}
       <View style={[styles.line, { borderTopWidth: 2, borderTopColor: t.ink }]}><Text bold>Score</Text><Text bold>{score.value}</Text></View>
       <Pressable accessibilityRole="button" aria-expanded={open} onPress={() => setOpen(!open)} style={{ minHeight: 44, justifyContent: 'center' }}><Text bold color={t.brand}>{open ? 'Hide' : 'Show'} how nutrition was worked out</Text></Pressable>
       {open ? (
@@ -181,32 +183,63 @@ function Nutrients({ view }: { view: ProductView }) {
   );
 }
 
-function Expandable({ title, sub, label, side, sideColor, children }: { title: string; sub?: string; label: string; side: string; sideColor: string; children: React.ReactNode }) {
+type Tier = AdditiveResult['tier'];
+const riskWord = (tier: Tier) => (tier === null ? 'Not rated' : TIER_WORD[tier]);
+/** Worst first, unrated after the rated ones of concern, harmless last. */
+const byRisk = (a: { tier: Tier }, b: { tier: Tier }) => (b.tier ?? 0.5) - (a.tier ?? 0.5);
+
+/** Always colour and words together, so it also works for people who don't see the colours apart. */
+function Badge({ tier, text }: { tier: Tier; text?: string }) {
+  const t = useTheme();
+  const [back, ink] = tier === null ? [t.track, t.ink] : RISK_COLORS[tier];
+  return (
+    <View style={{ backgroundColor: back, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 3, flexShrink: 0 }}>
+      <Text size="small" bold color={ink}>{text ?? riskWord(tier)}</Text>
+    </View>
+  );
+}
+
+/** How many at each level, e.g. "1 High risk  3 No known risk". */
+function RiskSummary({ items }: { items: { tier: Tier }[] }) {
+  return (
+    <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, paddingBottom: 12 }}>
+      {([3, 2, 1, null, 0] as const).map((tier) => {
+        const n = items.filter((i) => i.tier === tier).length;
+        return n ? <Badge key={String(tier)} tier={tier} text={`${n} ${riskWord(tier).toLowerCase()}`} /> : null;
+      })}
+    </View>
+  );
+}
+
+function Expandable({ title, sub, tier, children }: { title: string; sub?: string; tier: Tier; children: React.ReactNode }) {
   const t = useTheme();
   const [open, setOpen] = useState(false);
   return (
     <View style={{ borderTopWidth: 1, borderTopColor: t.line }}>
-      <Pressable accessibilityRole="button" aria-expanded={open} onPress={() => setOpen(!open)} style={[styles.line, { alignItems: 'center', minHeight: 52 }]}>
+      <Pressable accessibilityRole="button" aria-expanded={open} onPress={() => setOpen(!open)} style={[styles.line, { minHeight: 52 }]}>
         <View style={{ flex: 1, minWidth: 0 }}><Text bold>{title}</Text>{sub ? <Text size="small" color={t.muted}>{sub}</Text> : null}</View>
-        <Text size="small" bold color={sideColor} accessibilityLabel={`${label}: ${side}`}>{side}</Text>
+        <Badge tier={tier} />
       </Pressable>
       {open ? <View style={{ paddingBottom: 12, gap: 6 }}>{children}</View> : null}
     </View>
   );
 }
 
+const DRAFT = 'Tap one to see why. Risk depends on how much you have and how often, and packs don’t say how much is used.';
+
 function Additives({ items }: { items: AdditiveResult[] }) {
   const t = useTheme();
   return (
     <Card>
-      <View style={styles.line}><Text bold size="lead">{items.length ? `${items.length} additive${items.length === 1 ? '' : 's'}` : 'No additives found'}</Text>{items.length ? <Text size="small" color={t.muted}>Concern</Text> : null}</View>
-      {!items.length ? <Text color={t.muted}>None were recognised in the ingredient list.</Text> : null}
-      {items.map((a) => (
-        <Expandable key={a.id} title={a.name} sub={[a.code, a.purpose.slice(0, 2).join(', ')].filter(Boolean).join(' · ')} label="Level of concern" side={a.tier === null ? 'Not rated' : TIER_WORD[a.tier]} sideColor={tierColor(t, a.tier)}>
+      <Text bold size="lead" style={{ paddingVertical: 8 }}>{items.length ? `${items.length} additive${items.length === 1 ? '' : 's'}` : 'No additives found'}</Text>
+      {items.length ? <RiskSummary items={items} /> : <Text color={t.muted}>None were recognised in the ingredient list.</Text>}
+      {[...items].sort(byRisk).map((a) => (
+        <Expandable key={a.id} title={a.name} sub={[a.code, a.purpose.slice(0, 2).join(', ')].filter(Boolean).join(' · ')} tier={a.tier}>
           <Text>{a.reason}</Text>
           {a.source ? <Pressable accessibilityRole="link" onPress={() => { void Linking.openURL(a.source!.url); }} style={{ minHeight: 44, justifyContent: 'center' }}><Text size="small" color={t.brand} style={{ textDecorationLine: 'underline' }}>{a.source.title}</Text></Pressable> : null}
         </Expandable>
       ))}
+      {items.length ? <Text size="small" color={t.muted} style={{ paddingVertical: 8 }}>{DRAFT}</Text> : null}
     </Card>
   );
 }
@@ -214,17 +247,19 @@ function Additives({ items }: { items: AdditiveResult[] }) {
 function Cosmetics({ items }: { items: CosmeticIngredientResult[] }) {
   const t = useTheme();
   const [all, setAll] = useState(false);
-  const flagged = items.filter((i) => (i.tier ?? 0) > 0).sort((a, b) => b.tier! - a.tier!);
+  const flagged = items.filter((i) => (i.tier ?? 0) > 0).sort(byRisk);
   const shown = all ? items : flagged;
   return (
     <Card>
-      <View style={styles.line}><Text bold size="lead" style={{ flex: 1 }}>{flagged.length ? `${flagged.length} of ${items.length} ingredients to know about` : `None of the ${items.length} ingredients are on our watch list`}</Text>{shown.length ? <Text size="small" color={t.muted}>Concern</Text> : null}</View>
+      <Text bold size="lead" style={{ paddingVertical: 8 }}>{items.length} ingredients</Text>
+      <RiskSummary items={items} />
       {shown.map((i, n) => (
-        <Expandable key={`${n}-${i.name}`} title={i.name} sub={[i.purpose, i.concern].filter(Boolean).join(' · ') || undefined} label="Level of concern" side={i.tier === null ? 'Not assessed' : TIER_WORD[i.tier]} sideColor={tierColor(t, i.tier)}>
+        <Expandable key={`${n}-${i.name}`} title={i.name} sub={[i.purpose, i.concern].filter(Boolean).join(' · ') || undefined} tier={i.tier}>
           <Text>{i.reason ?? (i.tier === null ? 'We don’t recognise this name, so it wasn’t assessed.' : 'A common ingredient that is not on our watch list.')}</Text>
         </Expandable>
       ))}
-      <Pressable accessibilityRole="button" onPress={() => setAll(!all)} style={{ minHeight: 48, justifyContent: 'center', borderTopWidth: 1, borderTopColor: t.line }}><Text bold color={t.brand}>{all ? 'Show only those to know about' : `Show all ${items.length}, in pack order`}</Text></Pressable>
+      <Pressable accessibilityRole="button" onPress={() => setAll(!all)} style={{ minHeight: 48, justifyContent: 'center', borderTopWidth: 1, borderTopColor: t.line }}><Text bold color={t.brand}>{all ? 'Show only those with a risk' : `Show all ${items.length}, in pack order`}</Text></Pressable>
+      <Text size="small" color={t.muted} style={{ paddingBottom: 8 }}>{DRAFT}</Text>
     </Card>
   );
 }

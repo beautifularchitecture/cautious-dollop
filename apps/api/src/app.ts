@@ -5,9 +5,12 @@ import { lookUpstream } from './upstream';
 
 export interface Config {
   db: Db;
-  /** One code per person. Empty is allowed only when `open` is set, for local use. */
+  /** One code per person. Empty is allowed only when `open` is set. */
   codes: string[];
+  /** Anyone may use it without a code. */
   open?: boolean;
+  /** Strangers may add: only gaps can be filled, nothing overwritten, and with a daily limit. */
+  guarded?: boolean;
   userAgent: string;
   fetcher?: typeof fetch;
 }
@@ -19,6 +22,7 @@ async function sameCode(a: string, b: string): Promise<boolean> {
 }
 
 const COUNTRIES = new Set(['australia', 'india', 'new-zealand']);
+const ADDS_PER_DAY = 200;
 const text = (v: unknown, max: number) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : undefined);
 const NUTRIENTS = ['energyKj', 'fat', 'saturates', 'carbohydrate', 'sugars', 'fibre', 'protein', 'salt'] as const;
 
@@ -92,7 +96,7 @@ export function createApp(config: (env: unknown) => Config) {
 
   /** Add a product nobody has, or fill in what is missing from one we have. */
   app.post('/v1/products', async (c) => {
-    const { db } = c.get('config');
+    const { db, guarded } = c.get('config');
     const body = (await c.req.json().catch(() => null)) as Record<string, unknown> | null;
     const code = parseBarcode(String(body?.gtin ?? ''));
     const name = text(body?.name, 200);
@@ -109,16 +113,21 @@ export function createApp(config: (env: unknown) => Config) {
     if (problem) return c.json(fail('implausible', problem), 400);
 
     const old = await getProduct(db, code.gtin);
-    if (old && !old.edited && evaluate(old.record).score.state === 'scored') return c.json(fail('already_complete', 'We already have full details for this product.'), 409);
+    if (old && (guarded || !old.edited) && evaluate(old.record).score.state === 'scored') return c.json(fail('already_complete', 'We already have full details for this product.'), 409);
     const before = old?.record;
+    if (guarded) {
+      const [day] = await db.query<{ n: number }>("select count(*)::int as n from product where edited and updated_at > now() - interval '1 day'");
+      if ((day?.n ?? 0) >= ADDS_PER_DAY) return c.json(fail('too_many', 'Too many products were added today. Try again tomorrow.'), 429);
+    }
+    const keep = guarded ? before : undefined;
     const record: ProductRecord = {
       categories: [], additives: [], allergens: [], traces: [], labels: [], countries: [],
       ...before,
-      gtin: code.gtin, kind: body.kind, name, source: 'manual', updatedAt: new Date().toISOString().slice(0, 10),
-      brand: text(body.brand, 100) ?? before?.brand,
-      quantity: text(body.quantity, 50) ?? before?.quantity,
-      ingredientsText: text(body.ingredientsText, 8000) ?? before?.ingredientsText,
-      nutrition: Object.keys(nutrition).length ? { ...before?.nutrition, ...nutrition } : before?.nutrition,
+      gtin: code.gtin, kind: keep?.kind ?? body.kind, name: keep?.name ?? name, source: 'manual', updatedAt: new Date().toISOString().slice(0, 10),
+      brand: keep?.brand ?? text(body.brand, 100) ?? before?.brand,
+      quantity: keep?.quantity ?? text(body.quantity, 50) ?? before?.quantity,
+      ingredientsText: keep?.ingredientsText ?? text(body.ingredientsText, 8000) ?? before?.ingredientsText,
+      nutrition: Object.keys(nutrition).length ? { ...before?.nutrition, ...nutrition, ...keep?.nutrition } : before?.nutrition,
     };
     await saveRows(db, [toRow(record, 1, true)], true);
     await db.query('delete from missing where gtin = $1', [code.gtin]);

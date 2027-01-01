@@ -13,7 +13,7 @@ Yuka is the closest reference. We share its basic idea, not its formula, text, d
 
 ## For whom
 
-The owner and about a dozen people they invite, in Australia and India. Not public, not commercial.
+The owner and the people they share it with, in Australia and India. Anyone with the address can use it. It is not advertised, not listed in search engines, and not commercial.
 
 ## Principles
 

@@ -37,16 +37,16 @@ export default function App() {
   const t = useTheme();
   const dark = useDark();
   const { ready, code } = useStore();
-  const [open, setOpen] = useState(IS_DEMO);
+  const [gate, setGate] = useState<'checking' | 'open' | 'code'>(IS_DEMO ? 'open' : 'checking');
   useEffect(() => { void load(); }, []);
-  // A server running on this computer needs no code.
-  useEffect(() => { if (ready && !code && !IS_DEMO) void api.signIn('').then((r) => setOpen(r === 'ok')); }, [ready, code]);
-  if (!ready) return <View style={{ flex: 1, backgroundColor: t.canvas }} />;
+  // Ask for a code only when the server wants one. Offline still opens, for History.
+  useEffect(() => { if (ready && !code && !IS_DEMO) void api.signIn('').then((r) => setGate(r === 'denied' ? 'code' : 'open')); }, [ready, code]);
+  if (!ready || (!code && gate === 'checking')) return <View style={{ flex: 1, backgroundColor: t.canvas }} />;
   const base = dark ? DarkTheme : DefaultTheme;
   return (
     <SafeAreaProvider>
       <StatusBar style={dark ? 'light' : 'dark'} />
-      {!code && !open ? <SafeAreaView style={{ flex: 1, backgroundColor: t.canvas }}><InviteScreen /></SafeAreaView> : (
+      {!code && gate === 'code' ? <SafeAreaView style={{ flex: 1, backgroundColor: t.canvas }}><InviteScreen /></SafeAreaView> : (
         <NavigationContainer documentTitle={{ formatter: () => 'Kuya' }} theme={{ ...base, colors: { ...base.colors, primary: t.brand, background: t.canvas, card: t.surface, text: t.ink, border: t.line } }}>
           <Stack.Navigator screenOptions={({ navigation }) => ({
             ...(Platform.OS === 'web' ? { headerLeft: () => <Pressable accessibilityRole="button" accessibilityLabel="Back" onPress={() => navigation.goBack()} style={[styles.center, { width: 48, height: 44 }]}><Icon name="back" color={t.brand} /></Pressable> } : {}),

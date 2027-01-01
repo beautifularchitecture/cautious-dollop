@@ -3,6 +3,8 @@
   "name": "kuya",
   "main": "src/worker.ts",
   "compatibility_date": "2026-12-01",
+  // Anyone may use Kuya. Remove this line and set INVITE_CODES to require a code again.
+  "vars": { "OPEN": "yes" },
   // The website. Everything except /v1 is served from here.
   "assets": {
     "directory": "../mobile/dist",
@@ -10,5 +12,5 @@
     "run_worker_first": ["/v1/*"]
   },
   "observability": { "enabled": true }
-  // Secrets, set with `npx wrangler secret put NAME`: DATABASE_URL, INVITE_CODES
+  // Secrets, set with `npx wrangler secret put NAME`: DATABASE_URL, and INVITE_CODES if OPEN is removed
 }

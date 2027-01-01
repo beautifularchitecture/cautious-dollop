@@ -47,7 +47,9 @@ Order on screen: identity, allergen alert, score, reasons, nutrients, additives 
 
 - ✅ History and favourites on the device, readable when offline once the page is open
 - ✅ Add a missing product or complete one; impossible figures are refused; declared allergens are kept
-- ✅ Invite code for each person
+- ✅ Open to anyone with the address. Invite codes can be switched back on
+- ✅ Visitors can fill in missing details but not change existing ones; at most 200 additions a day; added products say "not checked"
+- ✅ Every additive and cosmetic ingredient has a coloured badge in words: high risk (red), moderate (orange), low (yellow), no known risk (green), not rated (grey). Highest risk first, with a count of each at the top
 - ✅ Light and dark appearance
 - ◻ Opening the website itself with no connection
 - ◻ Sync between devices, adding by photo, other languages

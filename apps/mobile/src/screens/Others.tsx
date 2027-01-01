@@ -35,7 +35,7 @@ export function HistoryScreen() {
 export function YouScreen() {
   const t = useTheme();
   const nav = useNav();
-  const { allergens } = useStore();
+  const { allergens, code } = useStore();
   const toggle = (id: string) => setState({ allergens: allergens.includes(id) ? allergens.filter((a) => a !== id) : [...allergens, id] });
   return (
     <Page>
@@ -50,7 +50,7 @@ export function YouScreen() {
         ))}
       </Card>
       <Button quiet label="How scoring works" onPress={() => nav.navigate('Method')} />
-      {!IS_DEMO ? <Button quiet label="Sign out of this device" onPress={() => setState({ code: '' })} /> : null}
+      {!IS_DEMO && code ? <Button quiet label="Sign out of this device" onPress={() => setState({ code: '' })} /> : null}
     </Page>
   );
 }
@@ -61,8 +61,9 @@ export function MethodScreen() {
   return (
     <Page>
       <Text size="title" bold accessibilityRole="header">How scoring works</Text>
-      <P title="Food">We start with a nutrition score from 0 to 100. Energy, sugars, saturated fat and salt lower it. Fibre, protein, fruit, vegetables and legumes raise it. Then each additive of concern takes points off: 2 for low, 8 for moderate, 20 for high. A high-concern additive also limits the score to 49.</P>
-      <P title="Cosmetics">The ingredient of highest concern decides the starting score. Others take a little more off. Packs don’t say how much of each ingredient is used, so a score reflects what is in the product, not how much.</P>
+      <P title="Food">We start with a nutrition score from 0 to 100. Energy, sugars, saturated fat and salt lower it. Fibre, protein, fruit, vegetables and legumes raise it. Then each additive with a known risk takes points off: 2 for low risk, 8 for moderate, 20 for high. A high-risk additive also limits the score to 49.</P>
+      <P title="Risk colours">Green means no known risk, yellow low, orange moderate and red high. Grey means we haven’t rated it, which is not the same as fine. Each rating says why.</P>
+      <P title="Cosmetics">The ingredient with the highest risk decides the starting score. Others take a little more off. Packs don’t say how much of each ingredient is used, so a score reflects what is in the product, not how much.</P>
       <P title="Bands">75 to 100 is Great, 50 to 74 is Good, 25 to 49 is Limited, and 0 to 24 is Poor.</P>
       <P title="What the score can’t tell you">It isn’t medical advice and doesn’t know your diet, portion size or health. Our ratings are a draft based on published opinions from food and cosmetic authorities, and no expert has reviewed them. If you have an allergy, always check the pack.</P>
       <P title="Where the data comes from">Product details come from Open Food Facts and Open Beauty Facts, which are written by volunteers and shared under the Open Database License. Photos are shared under Creative Commons Attribution ShareAlike. Mistakes happen.</P>

@@ -1,6 +1,6 @@
 # Kuya
 
-A private product scanner for food and cosmetics, for a small group in Australia and India. Scan a barcode or type the first letters of a name, and see a score out of 100, the reasons for it, and your allergens.
+A product scanner for food and cosmetics sold in Australia and India. Anyone with the address can use it. Scan a barcode or type the first letters of a name, and see a score out of 100, the reasons for it, and your allergens.
 
 It is for information only, not medical advice. The ingredient ratings are a draft that no expert has reviewed.
 

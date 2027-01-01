@@ -30,6 +30,7 @@ export const useTheme = (): Theme => (useDark() ? dark : light);
 export const BAND_WORD: Record<Band, string> = { great: 'Great', good: 'Good', limited: 'Limited', poor: 'Poor' };
 /** How much of the ring is filled, so that the band can be read without colour. */
 export const BAND_FILL: Record<Band, number> = { great: 1, good: 0.75, limited: 0.5, poor: 0.25 };
-/** Level of concern. */
-export const TIER_WORD: Record<Tier, string> = { 0: 'None known', 1: 'Low', 2: 'Moderate', 3: 'High' };
-export const tierColor = (t: Theme, tier: Tier | null) => (tier === null ? t.muted : [t.great, t.good, t.limited, t.poor][tier]!);
+/** Never "safe" or "risk-free": nobody can promise that. */
+export const TIER_WORD: Record<Tier, string> = { 0: 'No known risk', 1: 'Low risk', 2: 'Moderate risk', 3: 'High risk' };
+/** Badge colours, the same in light and dark: background, then text. Text contrast is at least 4.5 to 1. */
+export const RISK_COLORS: Record<Tier, readonly [string, string]> = { 0: ['#187547', '#FFFFFF'], 1: ['#FFDD57', '#1C1917'], 2: ['#F79033', '#1C1917'], 3: ['#B91C1C', '#FFFFFF'] };

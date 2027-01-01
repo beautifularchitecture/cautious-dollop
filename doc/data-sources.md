@@ -28,7 +28,7 @@ The import keeps foods sold in Australia or India that have nutrition or ingredi
 - We identify the app as Kuya. They would like a contact address; set `CONTACT` if you want to give one. None is sent by default
 - Source and licence are shown on every product
 
-ODbL asks that an adapted database that is used publicly be shared under the same licence. Kuya is private. Going public would mean publishing our product data.
+ODbL asks that an adapted database that is used publicly be shared under the same licence. **Kuya is now open to anyone with the address, so this may apply.** The simplest answer is to offer our product table as a download, and to send added products to Open Food Facts. Not done yet.
 
 ## References
 
