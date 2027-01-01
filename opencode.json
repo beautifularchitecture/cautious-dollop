@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "bash": {
+      "*": "allow",
+      "git push*": "ask",
+      "git reset --hard*": "ask",
+      "*wrangler deploy*": "ask",
+      "*wrangler rollback*": "ask",
+      "*wrangler secret*": "ask",
+      "*run import*": "ask",
+      "*run deploy*": "ask"
+    },
+    "skill": { "*": "allow", "deploy-kuya": "ask", "refresh-products": "ask" }
+  }
+}

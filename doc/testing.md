@@ -8,9 +8,9 @@ npm test
 npm run typecheck
 ```
 
-65 automated tests cover barcodes; every worked example in [scoring.md](scoring.md); scoring rules on 20,000 random products; additive and allergen reading; search; lookup; the Open Food Facts limit; and adding products. API tests run against a real PostgreSQL inside the test.
+66 automated tests cover barcodes; every worked example in [scoring.md](scoring.md); scoring rules on 20,000 random products; additive and allergen reading; search; lookup; the Open Food Facts limit; and adding products. API tests run against a real PostgreSQL inside the test.
 
-Checked by script in Chromium at iPhone size, with a simulated camera showing a real barcode: invite code, live scan, photo scan, search suggestions, misspelling, allergen alert, additives, favourites, adding a product, dark appearance. The same checks passed on the live site, as did live lookups of products missing from our database. These scripts are not in the repository yet.
+Checked by script in Chromium at iPhone size, with a simulated camera showing a real barcode: invite code, live scan, photo scan, search suggestions, misspelling, allergen alert, additives, favourites, adding a product, dark appearance. The same checks passed on the live site, as did live lookups of products missing from our database. A shorter version is in the repository: start Kuya, then run `npm run check:browser`. The camera and photo checks are not in it yet.
 
 ## Label photos, tested on real packs
 

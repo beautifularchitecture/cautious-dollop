@@ -40,6 +40,10 @@ Checks: `npm test` and `npm run typecheck`.
 
 To put it online, follow [doc/deploy.md](doc/deploy.md).
 
+## Working on it with AI
+
+Claude Code, GitHub Copilot and OpenCode share the same instructions, skills and agents. See [doc/ai-tools.md](doc/ai-tools.md).
+
 ## Data
 
 Product data comes from [Open Food Facts](https://world.openfoodfacts.org) and [Open Beauty Facts](https://world.openbeautyfacts.org) under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Photos are under Creative Commons Attribution ShareAlike. `packages/core/data` is derived from the same sources and carries the same licence.

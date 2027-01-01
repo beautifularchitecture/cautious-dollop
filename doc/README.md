@@ -12,6 +12,7 @@ Kuya is a **small, non-commercial app for Australia and India**, made for about 
 | [data-sources.md](data-sources.md) | Where the data comes from, measured coverage, licences |
 | [testing.md](testing.md) | What is tested, and what is not |
 | [deploy.md](deploy.md) | Putting it online, and onto phones |
+| [ai-tools.md](ai-tools.md) | Working on Kuya with Claude Code, Copilot or OpenCode |
 | [plan.md](plan.md) | Milestones and what is next |
 
 Promoting Kuya to the public would need more work: an expert to review the ratings, legal advice on licences and wording, accounts, and app store review. See the end of [plan.md](plan.md).
