@@ -12,7 +12,8 @@
   "dependencies": {
     "@kuya/core": "0.1.0",
     "@neondatabase/serverless": "^1.2.2",
-    "hono": "^5.0.7"
+    "hono": "^5.0.7",
+    "selfsigned": "^5.5.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250101.0",

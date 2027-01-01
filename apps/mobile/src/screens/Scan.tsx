@@ -6,7 +6,8 @@ import { createElement, useEffect, useRef, useState } from 'react';
 import { Linking, Platform, Pressable, TextInput, View } from 'react-native';
 import { IS_DEMO } from '../api';
 import { useNav } from '../nav';
-import { FORMATS, prepareScanner, readPhoto } from '../scanner';
+import { FORMATS, prepareScanner, readPhoto, sharpenCamera } from '../scanner';
+import { setState, useStore } from '../store';
 import { useTheme } from '../theme';
 import { Button, Card, Page, Text, styles } from '../ui';
 
@@ -17,6 +18,20 @@ const MESSAGES = {
 
 // Browsers give the camera only to secure pages (https, or this same computer).
 const insecure = Platform.OS === 'web' && !window.isSecureContext;
+
+function Frame({ found }: { found: boolean }) {
+  const color = found ? '#4ADE80' : '#FFFFFF';
+  const corner = { position: 'absolute', width: 44, height: 44, borderColor: color } as const;
+  const w = found ? 7 : 5;
+  return (
+    <View pointerEvents="none" style={{ position: 'absolute', left: 28, right: 28, top: 80, height: 170 }}>
+      <View style={[corner, { left: 0, top: 0, borderLeftWidth: w, borderTopWidth: w, borderTopLeftRadius: 14 }]} />
+      <View style={[corner, { right: 0, top: 0, borderRightWidth: w, borderTopWidth: w, borderTopRightRadius: 14 }]} />
+      <View style={[corner, { left: 0, bottom: 0, borderLeftWidth: w, borderBottomWidth: w, borderBottomLeftRadius: 14 }]} />
+      <View style={[corner, { right: 0, bottom: 0, borderRightWidth: w, borderBottomWidth: w, borderBottomRightRadius: 14 }]} />
+    </View>
+  );
+}
 
 export function ScanScreen() {
   const t = useTheme();
@@ -31,9 +46,18 @@ export function ScanScreen() {
   const [reading, setReading] = useState(false);
   const last = useRef('');
   const done = useRef(false);
+  const [found, setFound] = useState(false);
+  const { camera } = useStore();
 
   useEffect(() => { prepareScanner().finally(() => setPrepared(true)); }, []);
-  useEffect(() => { if (focused) { done.current = false; last.current = ''; } }, [focused]);
+  useEffect(() => { if (focused) { done.current = false; last.current = ''; setFound(false); } }, [focused]);
+  // After the first time, the camera starts by itself. The browser or phone may still ask.
+  const asked = useRef(false);
+  useEffect(() => {
+    if (!focused || !camera || asked.current || insecure || IS_DEMO || !permission || permission.granted || !permission.canAskAgain) return;
+    asked.current = true;
+    request().catch(() => setCameraError(true));
+  }, [focused, camera, permission, request]);
 
   const open = (code: string, format?: string) => {
     const result = parseBarcode(code, format);
@@ -48,11 +72,13 @@ export function ScanScreen() {
     if (done.current) return;
     const key = `${type}:${data}`;
     if (last.current !== key) { last.current = key; return; }
-    if (open(data, type)) {
-      done.current = true;
-      if (Platform.OS === 'web') navigator.vibrate?.(60);
-      else Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
-    }
+    const result = parseBarcode(data, type);
+    if (!result.ok) { setMessage(MESSAGES[result.reason]); return; }
+    done.current = true;
+    setFound(true);
+    if (Platform.OS === 'web') navigator.vibrate?.(60);
+    else Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
+    setTimeout(() => open(data, type), 250); // long enough to see the frame turn green
   };
 
   const fromPhoto = async (file?: File) => {
@@ -73,8 +99,8 @@ export function ScanScreen() {
       <Text size="large" bold accessibilityRole="header">Scan a barcode</Text>
       {live ? (
         <View style={{ height: 320, borderRadius: 18, overflow: 'hidden', backgroundColor: '#000' }}>
-          {focused && prepared ? <CameraView style={{ flex: 1 }} facing="back" enableTorch={torch} barcodeScannerSettings={{ barcodeTypes: [...FORMATS] }} onBarcodeScanned={onScan} onMountError={() => setCameraError(true)} /> : null}
-          <View pointerEvents="none" style={{ position: 'absolute', left: 32, right: 32, top: 85, height: 150, borderWidth: 3, borderColor: '#fff', borderRadius: 16 }} />
+          {focused && prepared ? <CameraView style={{ flex: 1 }} facing="back" enableTorch={torch} barcodeScannerSettings={{ barcodeTypes: [...FORMATS] }} onBarcodeScanned={onScan} onCameraReady={sharpenCamera} onMountError={() => setCameraError(true)} /> : null}
+          <Frame found={found} />
           <Pressable accessibilityRole="switch" accessibilityState={{ checked: torch }} onPress={() => setTorch(!torch)} style={{ position: 'absolute', right: 10, bottom: 10, backgroundColor: 'rgba(0,0,0,.6)', borderRadius: 22, paddingHorizontal: 16, minHeight: 44, justifyContent: 'center' }}>
             <Text bold color="#fff">{torch ? 'Torch on' : 'Torch off'}</Text>
           </Pressable>
@@ -87,10 +113,10 @@ export function ScanScreen() {
             : permission && !permission.canAskAgain && !permission.granted ? (
               <><Text bold>Kuya can’t use the camera.</Text><Text color={t.muted}>Allow the camera for Kuya in your {Platform.OS === 'web' ? 'browser’s site settings' : 'phone’s settings'}, then come back. You can still use a photo or type the number.</Text>
                 {Platform.OS !== 'web' ? <View style={{ marginTop: 12 }}><Button label="Open settings" quiet onPress={() => Linking.openSettings()} /></View> : null}</>
-            ) : <><Text bold>Point your camera at a barcode.</Text><Text color={t.muted} style={{ marginBottom: 12 }}>Kuya reads the barcode on your phone. The picture is never saved or sent.</Text><Button label="Turn on camera" onPress={() => { request().catch(() => setCameraError(true)); }} /></>}
+            ) : <><Text bold>Point your camera at a barcode.</Text><Text color={t.muted} style={{ marginBottom: 12 }}>Kuya reads the barcode on your phone. The picture is never saved or sent.</Text><Button label="Turn on camera" onPress={() => { asked.current = true; request().then((r) => { if (r.granted) setState({ camera: true }); }).catch(() => setCameraError(true)); }} /></>}
         </Card>
       )}
-      {live ? <Text color={t.muted}>Hold the barcode inside the frame, about a hand’s width away.</Text> : null}
+      {live ? <Text color={t.muted} accessibilityLiveRegion="polite">{found ? 'Found it.' : 'Point the frame at a barcode. Kuya reads it by itself.'}</Text> : null}
       {message ? <Card style={{ borderWidth: 1.5, borderColor: t.limited }}><Text accessibilityLiveRegion="polite">{message}</Text></Card> : null}
       {Platform.OS === 'web' ? (
         createElement('label', { style: { ...{ display: 'flex', minHeight: 50, borderRadius: 12, alignItems: 'center', justifyContent: 'center', fontFamily: 'system-ui, sans-serif', fontSize: 15, fontWeight: 600, cursor: 'pointer', position: 'relative' }, border: `1.5px solid ${t.brand}`, color: t.brand } },

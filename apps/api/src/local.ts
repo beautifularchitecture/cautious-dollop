@@ -6,7 +6,9 @@ import { fileURLToPath } from 'node:url';
 import { serve } from '@hono/node-server';
 import { serveStatic } from '@hono/node-server/serve-static';
 import { Hono } from 'hono';
+import { createServer } from 'node:https';
 import { createApp } from './app';
+import { certificate } from './local-cert';
 import { openLocal } from './local-db';
 
 const path = (p: string) => fileURLToPath(new URL(p, import.meta.url));
@@ -31,16 +33,22 @@ const web = path('../../mobile/dist');
 if (existsSync(web)) server.use('*', async (c, next) => (c.req.path.startsWith('/v1/') ? next() : serveStatic({ root: web })(c, next)));
 server.route('/', createApp(() => ({ db, codes, open: codes.length === 0, userAgent: 'Kuya/0.1 (local development)' })));
 
-const http = serve({ fetch: server.fetch, port, hostname: wifi ? '0.0.0.0' : '127.0.0.1' }, () => {
-  console.log(`\nKuya is running. On this computer, open http://localhost:${port}`);
-  if (wifi) {
-    const addresses = Object.values(networkInterfaces()).flat().filter((a) => a && a.family === 'IPv4' && !a.internal);
-    for (const a of addresses) console.log(`On your phone, on the same Wi-Fi, open http://${a!.address}:${port}`);
-    console.log(`Invite code: ${codes[0]}`);
-  }
-  console.log('Press Ctrl+C to stop.');
+type Listener = ReturnType<typeof serve>;
+const ready = (start: (done: () => void) => Listener) => new Promise<void>((done) => {
+  start(done).on('error', (e: NodeJS.ErrnoException) => {
+    console.error(e.code === 'EADDRINUSE' ? 'Kuya may already be running: its port is in use.' : e.message);
+    process.exit(1);
+  });
 });
-http.on('error', (e: NodeJS.ErrnoException) => {
-  console.error(e.code === 'EADDRINUSE' ? `Port ${port} is already in use. Kuya may already be running.` : e.message);
-  process.exit(1);
-});
+
+await ready((done) => serve({ fetch: server.fetch, port, hostname: '127.0.0.1' }, done));
+console.log(`\nKuya is running. On this computer, open http://localhost:${port}`);
+if (wifi) {
+  const ips = Object.values(networkInterfaces()).flat().flatMap((a) => (a && a.family === 'IPv4' && !a.internal ? [a.address] : []));
+  const pair = await certificate(path('../.data/wifi-certificate.json'), ips);
+  await ready((done) => serve({ fetch: server.fetch, port: port + 1, hostname: '0.0.0.0', createServer, serverOptions: pair }, done));
+  for (const ip of ips) console.log(`On your phone, on the same Wi-Fi, open https://${ip}:${port + 1}`);
+  console.log(`Invite code: ${codes[0]}`);
+  console.log('The phone warns that the connection is not private, because this computer made its own certificate. For this address only, choose to continue.');
+}
+console.log('Press Ctrl+C to stop.');

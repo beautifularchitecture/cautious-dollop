@@ -12,11 +12,13 @@ export interface State {
   history: HistoryItem[];
   favourites: HistoryItem[];
   pending: string[];
+  /** The camera was turned on before, so Scan may start it straight away. */
+  camera: boolean;
 }
 
 const KEY = 'kuya:v1';
 const LIMIT = 200;
-let state: State = { ready: false, code: '', allergens: [], country: 'all', history: [], favourites: [], pending: [] };
+let state: State = { ready: false, code: '', allergens: [], country: 'all', history: [], favourites: [], pending: [], camera: false };
 const listeners = new Set<() => void>();
 
 export const getState = () => state;

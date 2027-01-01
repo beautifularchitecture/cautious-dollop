@@ -17,3 +17,14 @@ export async function readPhoto(file: Blob): Promise<{ data: string; format: str
   const [hit] = await detector.detect(file);
   return hit ? { data: hit.rawValue, format: hit.format } : null;
 }
+
+/** Web only: browsers may start at 640x480, too coarse for a barcode at arm's length. Ask for a sharper, self-focusing picture. */
+export function sharpenCamera() {
+  if (Platform.OS !== 'web') return;
+  const stream = document.querySelector('video')?.srcObject;
+  const track = stream instanceof MediaStream ? stream.getVideoTracks()[0] : undefined;
+  if (!track) return;
+  const wanted = { width: { ideal: 1920 }, height: { ideal: 1080 } };
+  // Focus mode is a newer option that some browsers refuse, so try it second.
+  track.applyConstraints(wanted).then(() => track.applyConstraints({ ...wanted, advanced: [{ focusMode: 'continuous' } as MediaTrackConstraintSet] })).catch(() => {});
+}

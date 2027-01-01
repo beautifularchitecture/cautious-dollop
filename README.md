@@ -32,7 +32,7 @@ To open it on your phone over the same Wi-Fi, use this instead. It prints the ad
 npm run start:wifi
 ```
 
-Phones allow the live camera only on secure (https) addresses, so over Wi-Fi use a photo of the barcode. The live camera works on the computer itself.
+The address starts with `https`, because phones allow the live camera only there. Your computer makes its own certificate, so the phone warns that the connection isn't private the first time. For this address only, tap Show Details or Advanced, then continue. If your computer asks whether Node.js may accept connections, allow it on private networks.
 
 Products you add are kept in `apps/api/.data`. To refresh the product data, delete `apps/api/.data/loaded` and the `data` folder, then start again.
 
