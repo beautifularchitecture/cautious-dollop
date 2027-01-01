@@ -133,6 +133,19 @@ describe('open to anyone', () => {
   });
 });
 
+describe('log', () => {
+  it('notes the address and item code of openings and lookups, and nothing else', async () => {
+    const seen: unknown[] = [];
+    const app = createApp(() => ({ db, codes: [], open: true, userAgent: 'test', log: (e) => seen.push(e), fetcher: (async () => new Response('{}', { status: 404 })) as unknown as typeof fetch }));
+    for (const path of ['session', 'products/9300675024235', 'products/5901234123457', 'search?q=cho', 'products/123']) await app.request(`/v1/${path}`, { headers: { 'CF-Connecting-IP': '203.0.113.7' } });
+    expect(seen).toEqual([
+      { event: 'open', ip: '203.0.113.7' },
+      { event: 'lookup', ip: '203.0.113.7', item: '9300675024235', result: 'found' },
+      { event: 'lookup', ip: '203.0.113.7', item: '5901234123457', result: 'not_found' },
+    ]);
+  });
+});
+
 describe('label photos', () => {
   const image = `data:image/jpeg;base64,${'A'.repeat(200)}`;
   const send = (body: unknown, o: Partial<Parameters<typeof createApp>[0] extends (e: unknown) => infer C ? C : never> = {}) =>

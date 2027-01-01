@@ -12,6 +12,8 @@ const app = createApp((raw) => {
     db,
     ask: env.AI ? (model, input) => env.AI!.run(model, input) : undefined,
     mayRead: env.PHOTO_LIMIT ? async (visitor) => (await env.PHOTO_LIMIT!.limit({ key: visitor })).success : undefined,
+    // Shown in the Cloudflare dashboard under the Worker's logs, and deleted there by Cloudflare.
+    log: (entry) => console.log(entry),
     open: env.OPEN === 'yes',
     guarded: env.OPEN === 'yes',
     codes: (env.INVITE_CODES ?? '').split(',').map((s) => s.trim()).filter((s) => s.length >= 8),

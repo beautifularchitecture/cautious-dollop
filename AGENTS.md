@@ -37,7 +37,7 @@ Node.js 22 or newer.
 3. A score is a whole number from 0 to 100, or absent. More sugar or salt, or another additive, never raises it. A high-concern additive caps it at 49.
 4. **Allergens:** report one if either the source or our reading finds it. Keep "may contain" separate. When in doubt, warn.
 5. Match additives by exact code or exact name, never by resemblance.
-6. Allergen choices, history and favourites stay on the device. Barcode pictures never leave it. Label photos are sent to be read and must not be stored.
+6. Allergen choices, history and favourites stay on the device. Barcode pictures never leave it. Label photos are sent to be read and must not be stored. Lookups are logged in Cloudflare with the IP address: log nothing more unless the owner asks, and never claim in the app that nothing is recorded.
 7. Ratings are a draft that no expert has reviewed. Keep the app saying so, and never invent a source for one.
 8. Do not copy Yuka's or Nutri-Score's text, names, logos or data.
 

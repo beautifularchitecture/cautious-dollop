@@ -1,5 +1,5 @@
-import { evaluate, implausible, parseBarcode, type Nutrition, type ProductRecord } from '@kuya/core';
-import { Hono } from 'hono';
+import { displayBarcode, evaluate, implausible, parseBarcode, type Nutrition, type ProductRecord } from '@kuya/core';
+import { Hono, type Context } from 'hono';
 import { alternatives, getProduct, saveRows, search, toRow, type Db } from './db';
 import { readLabel, type Ask } from './label';
 import { lookUpstream } from './upstream';
@@ -17,6 +17,8 @@ export interface Config {
   ask?: Ask;
   /** False when this visitor has sent too many photos in the last minute. */
   mayRead?: (visitor: string) => Promise<boolean>;
+  /** Notes each opening and lookup for the owner. */
+  log?: (entry: { event: 'open' | 'lookup'; ip: string; item?: string; result?: 'found' | 'not_found' }) => void;
   fetcher?: typeof fetch;
 }
 
@@ -56,27 +58,34 @@ export function createApp(config: (env: unknown) => Config) {
     await next();
   });
 
-  app.get('/v1/session', (c) => c.json({ ok: true }));
+  const visitor = (c: Context) => c.req.header('CF-Connecting-IP') ?? 'unknown';
+  app.get('/v1/session', (c) => {
+    c.get('config').log?.({ event: 'open', ip: visitor(c) });
+    return c.json({ ok: true });
+  });
 
   app.get('/v1/products/:code', async (c) => {
-    const { db, userAgent, fetcher } = c.get('config');
+    const { db, userAgent, fetcher, log } = c.get('config');
     const code = parseBarcode(c.req.param('code'), c.req.query('format'));
     if (!code.ok) {
       return code.reason === 'in_store_code'
         ? c.json(fail('in_store_code', 'This code was printed by the shop, so it can’t be looked up.'), 422)
         : c.json(fail('invalid_barcode', 'That barcode is not complete. Check the numbers.'), 400);
     }
+    const note = (result: 'found' | 'not_found') => log?.({ event: 'lookup', ip: visitor(c), item: displayBarcode(code.gtin), result });
     const stored = await getProduct(db, code.gtin);
-    if (stored) return c.json(evaluate(stored.record));
+    if (stored) { note('found'); return c.json(evaluate(stored.record)); }
     const result = await lookUpstream(db, code.gtin, userAgent, fetcher);
     if (result.status === 'found') {
       await saveRows(db, [toRow(result.record)]);
+      note('found');
       return c.json(evaluate(result.record));
     }
     if (result.status === 'busy') {
       c.header('Retry-After', '10');
       return c.json(fail('still_looking', 'Still looking. Try again in a few seconds.'), 202);
     }
+    note('not_found');
     return c.json({ ...fail('product_not_found', 'We don’t have this product yet.'), gtin: code.gtin }, 404);
   });
 
