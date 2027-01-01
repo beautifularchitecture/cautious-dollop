@@ -1,0 +1,11 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  // Same app as wrangler.jsonc, with the website packed inside. Run `npm run embed` first.
+  "name": "kuya",
+  "main": "src/worker-embedded.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "rules": [{ "type": "Data", "globs": ["**/*.bin"], "fallthrough": true }],
+  "observability": { "enabled": true }
+}

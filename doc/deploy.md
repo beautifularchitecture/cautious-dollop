@@ -1,6 +1,6 @@
 # Putting Kuya online
 
-Nothing here has been done yet. Free plans are enough for a dozen people.
+Kuya went online on 1 January 2027, on the free plans of Cloudflare and Neon (Sydney). To update it after a code change, repeat steps 3 and 4. Secrets stay in place.
 
 ## You need
 
@@ -29,6 +29,12 @@ Nothing here has been done yet. Free plans are enough for a dozen people.
    cd apps/api && npx wrangler login && npx wrangler deploy
    ```
 
+   If uploading the website files fails with "401 Unauthorized" (this happens where a proxy supplies the Cloudflare token), pack the website into the app instead. This is how it was first put online:
+
+   ```bash
+   npm run embed && cd apps/api && npx wrangler deploy -c wrangler.embedded.jsonc
+   ```
+
 5. Save the two secrets. Separate several invite codes with commas.
 
    ```bash
@@ -40,6 +46,8 @@ Nothing here has been done yet. Free plans are enough for a dozen people.
    ```
 
 Wrangler prints the address, such as `https://kuya.<your-name>.workers.dev`. Until both secrets are saved, the site opens but every request is refused or fails.
+
+The database password can also be changed in Neon. Afterwards save `DATABASE_URL` again, in Cloudflare under the app's Settings, Variables and Secrets.
 
 To remove someone, save `INVITE_CODES` again without their code.
 
@@ -56,6 +64,6 @@ To remove someone, save `INVITE_CODES` again without their code.
 | Service | Free allowance | What happens beyond it |
 |---|---|---|
 | Cloudflare Workers | 100,000 requests a day, 10 ms of processing each | Requests fail until the next day |
-| Neon | 1 GB, 100 compute hours a month | The full import measured 131 MB locally |
+| Neon | 1 GB, 100 compute hours a month | The full import uses 133 MB |
 | Neon when idle | Sleeps after 5 minutes | The first request afterwards is slower |
 | Open Food Facts | 15 product reads a minute | Kuya stops at 12 and says "still looking" |

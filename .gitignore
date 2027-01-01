@@ -12,3 +12,4 @@ android/
 dist-demo/
 dist-preview/
 /data/
+.site/

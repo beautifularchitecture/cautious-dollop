@@ -10,13 +10,12 @@ npm run typecheck
 
 47 automated tests cover barcodes; every worked example in [scoring.md](scoring.md); scoring rules on 20,000 random products; additive and allergen reading; search; lookup; the Open Food Facts limit; and adding products. API tests run against a real PostgreSQL inside the test.
 
-Checked by script in Chromium at iPhone size, with a simulated camera showing a real barcode: invite code, live scan, photo scan, search suggestions, misspelling, allergen alert, additives, favourites, adding a product, dark appearance. These scripts are not in the repository yet.
+Checked by script in Chromium at iPhone size, with a simulated camera showing a real barcode: invite code, live scan, photo scan, search suggestions, misspelling, allergen alert, additives, favourites, adding a product, dark appearance. The same checks passed on the live site, as did live lookups of products missing from our database. These scripts are not in the repository yet.
 
 ## Not tested yet
 
 - **A real iPhone or Android phone**, including Safari. The simulated camera is easier than a curved tin in poor light
-- Cloudflare and Neon themselves: the Worker has been packaged, not run there
-- Live answers from Open Food Facts, which the build environment could not reach. Tests use stand-in replies
+- How it behaves near Cloudflare's 10 ms processing limit when several people use it at once
 - Accuracy of allergen reading on a large hand-checked set of labels
 - Screen readers
 

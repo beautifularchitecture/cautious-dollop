@@ -14,7 +14,8 @@
     "dev:api": "npm run dev --workspace @kuya/api",
     "dev:web": "npm run web --workspace @kuya/mobile",
     "build:web": "npm run build:web --workspace @kuya/mobile",
-    "build:demo": "npm run build:demo --workspace @kuya/mobile"
+    "build:demo": "npm run build:demo --workspace @kuya/mobile",
+    "embed": "npm run build:web && tsx tools/embed-site.mts"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
