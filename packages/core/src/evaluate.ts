@@ -2,6 +2,7 @@ import { describeAdditive, dedupeAdditives, findAdditives } from './additives';
 import { readAllergens, splitTraces } from './allergens';
 import { readCosmeticIngredients } from './cosmetics';
 import { METHOD_VERSION, bandFor, missingNutrients, nutrientLevel, scoreCosmetic, scoreFood } from './scoring';
+import { completeStaple, findStaple, isPlain } from './staples';
 import type { Nutrition, ProductRecord, ProductSummary, ProductView, Score, ScoreGroup, Tier } from './types';
 
 const has = (p: ProductRecord, ...tags: string[]) => tags.some((t) => p.categories.includes(t));
@@ -65,8 +66,18 @@ function evaluateFood(p: ProductRecord, text?: string): ProductView {
   const additiveDetails = additives.map(describeAdditive).sort((a, b) => (b.tier ?? -1) - (a.tier ?? -1));
   const { group, reason, assumed } = classify(p);
   const drink = group === 'beverage' || group === 'water';
-  const n = { ...p.nutrition };
   const notes: string[] = [];
+  let n: Nutrition = { ...p.nutrition };
+  // Plain sugar, salt and the like need no ingredient list to be understood.
+  const match = group === 'general' ? findStaple(p) : undefined;
+  const staple = match && isPlain(match, text) ? match : undefined;
+  if (staple) {
+    const done = completeStaple(staple, n);
+    n = done.nutrition;
+    if (done.note) notes.push(done.note);
+    if (staple.typical) notes.push('The score is for 100 g. Most people use far less at a time.');
+    if (!text) notes.push(`We have no ingredient list. We scored it as plain ${staple.label}, so check the pack for allergens.`);
+  }
 
   const levels: ProductView['levels'] = {};
   for (const key of ['fat', 'saturates', 'sugars', 'salt'] as const) {
@@ -90,7 +101,7 @@ function evaluateFood(p: ProductRecord, text?: string): ProductView {
         if (plant) { n.fvl = 90; notes.push('The share of fruit, vegetables or legumes is our estimate from the product type.'); }
       }
       if (n.fibre === undefined) notes.push('Fibre is not given, so it counts as zero.');
-      if (assumed) notes.push(`The product type is not recorded. We treated it as a ${group === 'beverage' ? 'drink' : group === 'fat' ? 'fat or oil' : 'general food'}.`);
+      if (assumed && !staple) notes.push(`The product type is not recorded. We treated it as a ${group === 'beverage' ? 'drink' : group === 'fat' ? 'fat or oil' : 'general food'}.`);
     }
     const tiers = additiveDetails.map((a) => a.tier);
     const r = scoreFood({
@@ -98,7 +109,7 @@ function evaluateFood(p: ProductRecord, text?: string): ProductView {
       redMeat: has(p, 'beef', 'pork', 'hams', 'sausages', 'lamb-meat', 'beef-meat', 'bacon'),
       sweeteners: additives.some((a) => SWEETENERS.has(a)), additiveTiers: tiers,
     });
-    const complete = Boolean(text) || group === 'water';
+    const complete = Boolean(text) || group === 'water' || Boolean(staple);
     if (tiers.includes(null)) notes.push('Some additives are not rated yet and did not change the score.');
     if (additives.length) notes.push('Packs do not say how much of each additive is used.');
     score = {
@@ -111,8 +122,8 @@ function evaluateFood(p: ProductRecord, text?: string): ProductView {
     };
   }
   return {
-    ...p, additives, score, levels, additiveDetails, cosmeticIngredients: [],
-    allergenInfo: readAllergens(text, p.allergens, p.traces), basis: drink ? '100 ml' : '100 g',
+    ...p, ...(staple ? { nutrition: n } : {}), additives, score, levels, additiveDetails, cosmeticIngredients: [],
+    allergenInfo: readAllergens(text, [...p.allergens, ...(staple?.allergens ?? [])], p.traces), basis: drink ? '100 ml' : '100 g',
   };
 }
 

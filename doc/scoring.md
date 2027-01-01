@@ -85,6 +85,8 @@ Energy, sugars, saturated fat, salt (and total fat for the fats group), a catego
 
 Water does not need an ingredient list.
 
+Neither do plain basics: sugar, salt, honey, rice, oats, flour and eggs (`packages/core/src/staples.ts`). The whole name must match once the brand and words such as "raw" or "organic" are removed, so mixtures and flavoured products are left out. For sugar, salt and honey, missing or impossible figures are replaced with typical ones, because these foods barely vary. The result always says so. Before this rule, a salt whose data claimed 0 g of salt scored 80.
+
 ### Worked examples
 
 Illustrative label values, not specific brands. Ratings are assumed for the example.
