@@ -60,5 +60,11 @@ export function completeStaple(staple: Staple, n: Nutrition): { nutrition: Nutri
   if (!staple.typical) return { nutrition: n };
   if (staple.wrong!(n)) return { nutrition: { ...staple.typical }, note: `The recorded figures can’t be right for ${staple.label}, so we used typical ones.` };
   const gaps = (['energyKj', 'sugars', 'saturates', 'salt'] as const).some((k) => n[k] === undefined);
-  return { nutrition: { ...staple.typical, ...n }, note: gaps ? `Some figures are missing, so we used typical ones for ${staple.label}.` : undefined };
+  const nutrition = { ...staple.typical, ...n };
+  // A filled-in figure must not contradict a printed one.
+  if (n.sugars === undefined) nutrition.sugars = Math.min(nutrition.sugars!, nutrition.carbohydrate!);
+  else if (n.carbohydrate === undefined) nutrition.carbohydrate = Math.max(nutrition.carbohydrate!, n.sugars);
+  if (n.saturates === undefined) nutrition.saturates = Math.min(nutrition.saturates!, nutrition.fat!);
+  else if (n.fat === undefined) nutrition.fat = Math.max(nutrition.fat!, n.saturates);
+  return { nutrition, note: gaps ? `Some figures are missing, so we used typical ones for ${staple.label}.` : undefined };
 }

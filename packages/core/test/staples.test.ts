@@ -21,6 +21,11 @@ describe('plain basics', () => {
     expect(v.score.value).toBeLessThan(30);
     expect(v.score.notes.join(' ')).toContain('can’t be right');
   });
+  it('fills gaps without contradicting the printed figures', () => {
+    const v = food('Sugar', { fat: 0, protein: 0, carbohydrate: 99.4 }, { ingredientsText: 'Refined crystal sugar' });
+    expect(v.score.state).toBe('scored');
+    expect(v.nutrition!.sugars).toBe(99.4);
+  });
   it('leaves mixtures and flavoured products alone', () => {
     for (const name of ['Sugar Free Cola', 'Honey Mustard', 'Cinnamon Sugar', 'Salt and Vinegar Chips', 'Lite Salt', 'Rice Crackers']) expect(food(name).score.value, name).toBeNull();
     expect(food('Honey', {}, { ingredientsText: 'Honey, glucose syrup' }).score.value).toBeNull();
