@@ -134,13 +134,13 @@ describe('open to anyone', () => {
 });
 
 describe('log', () => {
-  it('notes the address and item code of openings and lookups, and nothing else', async () => {
+  it('notes openings and lookups with the product, and nothing else', async () => {
     const seen: unknown[] = [];
     const app = createApp(() => ({ db, codes: [], open: true, userAgent: 'test', log: (e) => seen.push(e), fetcher: (async () => new Response('{}', { status: 404 })) as unknown as typeof fetch }));
     for (const path of ['session', 'products/9300675024235', 'products/9312345678907', 'search?q=cho', 'products/123']) await app.request(`/v1/${path}`, { headers: { 'CF-Connecting-IP': '203.0.113.7' } });
     expect(seen).toEqual([
       { event: 'open', ip: '203.0.113.7' },
-      { event: 'lookup', ip: '203.0.113.7', item: '9300675024235', result: 'found' },
+      { event: 'lookup', ip: '203.0.113.7', item: '9300675024235', result: 'found', name: 'Chocolate Hazelnut Spread', brand: 'Acme', quantity: undefined, kind: 'food', category: 'hazelnut-spreads', score: expect.any(Number), rating: expect.any(String), additives: 0, allergens: 'milk, nuts' },
       { event: 'lookup', ip: '203.0.113.7', item: '9312345678907', result: 'not_found' },
     ]);
   });

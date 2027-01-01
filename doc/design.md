@@ -81,7 +81,7 @@ Reading on the phone itself (Tesseract) was tried first and dropped: on 35 real 
 
 - Allergens, history and favourites stay in the browser or phone. Clearing site data erases them.
 - Barcode pictures never leave the device. Label photos are sent to be read and are not stored by Kuya.
-- The database stores products only. Opening Kuya and looking up a product are written to Cloudflare's logs with the IP address and item code, for the owner. Cloudflare deletes them after a few days. Searches, allergens and favourites are not logged. The app does not mention the log; that is the owner's decision.
+- The database stores products only. Opening Kuya and looking up a product are written to Cloudflare's logs with the IP address, item code and product details (name, brand, size, type, category, score, number of additives, allergens in the product), for the owner. A person's own allergen choices are never part of it. Cloudflare deletes them after a few days. Searches, allergens and favourites are not logged. The app does not mention the log; that is the owner's decision.
 - If invite codes are on, they are compared in constant time and kept as Cloudflare secrets. There is no lockout after wrong guesses, so codes must be long.
 - Product text is always shown as text, never as markup.
 - Anyone can add products. They cannot change existing details, 200 additions a day is the limit, and the page says "not checked". A wrong entry has to be removed in the database by hand.

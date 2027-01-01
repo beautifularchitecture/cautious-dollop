@@ -4,6 +4,11 @@ import { alternatives, getProduct, saveRows, search, toRow, type Db } from './db
 import { readLabel, type Ask } from './label';
 import { lookUpstream } from './upstream';
 
+export type LogEntry = { event: 'open'; ip: string } | {
+  event: 'lookup'; ip: string; item: string; result: 'found' | 'not_found';
+  name?: string; brand?: string; quantity?: string; kind?: string; category?: string; score?: number | null; rating?: string | null; additives?: number; allergens?: string;
+};
+
 export interface Config {
   db: Db;
   /** One code per person. Empty is allowed only when `open` is set. */
@@ -18,7 +23,7 @@ export interface Config {
   /** False when this visitor has sent too many photos in the last minute. */
   mayRead?: (visitor: string) => Promise<boolean>;
   /** Notes each opening and lookup for the owner. */
-  log?: (entry: { event: 'open' | 'lookup'; ip: string; item?: string; result?: 'found' | 'not_found' }) => void;
+  log?: (entry: LogEntry) => void;
   fetcher?: typeof fetch;
 }
 
@@ -72,20 +77,27 @@ export function createApp(config: (env: unknown) => Config) {
         ? c.json(fail('in_store_code', 'This code was printed by the shop, so it can’t be looked up.'), 422)
         : c.json(fail('invalid_barcode', 'That barcode is not complete. Check the numbers.'), 400);
     }
-    const note = (result: 'found' | 'not_found') => log?.({ event: 'lookup', ip: visitor(c), item: displayBarcode(code.gtin), result });
+    const seen = { event: 'lookup', ip: visitor(c), item: displayBarcode(code.gtin) } as const;
+    const show = (record: ProductRecord) => {
+      const v = evaluate(record);
+      log?.({
+        ...seen, result: 'found', name: v.name, brand: v.brand, quantity: v.quantity, kind: v.kind, category: v.categories.at(-1),
+        score: v.score.value, rating: v.score.band, additives: v.additives.length, allergens: v.allergenInfo.contains.join(', '),
+      });
+      return c.json(v);
+    };
     const stored = await getProduct(db, code.gtin);
-    if (stored) { note('found'); return c.json(evaluate(stored.record)); }
+    if (stored) return show(stored.record);
     const result = await lookUpstream(db, code.gtin, userAgent, fetcher);
     if (result.status === 'found') {
       await saveRows(db, [toRow(result.record)]);
-      note('found');
-      return c.json(evaluate(result.record));
+      return show(result.record);
     }
     if (result.status === 'busy') {
       c.header('Retry-After', '10');
       return c.json(fail('still_looking', 'Still looking. Try again in a few seconds.'), 202);
     }
-    note('not_found');
+    log?.({ ...seen, result: 'not_found' });
     return c.json({ ...fail('product_not_found', 'We don’t have this product yet.'), gtin: code.gtin }, 404);
   });
 
