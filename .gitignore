@@ -9,3 +9,5 @@ dist/
 .data/
 ios/
 android/
+dist-demo/
+dist-preview/

@@ -1,13 +1,18 @@
 {
   "name": "kuya",
   "private": true,
-  "workspaces": ["packages/*", "apps/*"],
+  "workspaces": ["packages/core", "apps/api", "apps/mobile"],
   "scripts": {
     "test": "vitest run",
-    "typecheck": "npm run typecheck --workspaces --if-present"
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev:api": "npm run dev --workspace @kuya/api",
+    "dev:web": "npm run web --workspace @kuya/mobile",
+    "build:web": "npm run build:web --workspace @kuya/mobile",
+    "build:demo": "npm run build:demo --workspace @kuya/mobile"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "vitest": "^4.0.0"
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
   }
 }

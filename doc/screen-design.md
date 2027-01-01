@@ -1,8 +1,10 @@
 # Screen design
 
+The built app is the reference. The mockups below came first and differ in details: results open as a full page rather than a sheet, and products are added by typing rather than photos.
+
 ![Mockups of the scan, food result, allergen alert, cosmetic result and not-found screens](screens/mockups.png)
 
-Source: [screens/mockups.html](screens/mockups.html). Products and ratings in the mockups are invented. These show layout and hierarchy; final visual design happens in M3.
+Source: [screens/mockups.html](screens/mockups.html). Products and ratings in the mockups are invented. 
 
 ## Principles
 
@@ -14,46 +16,7 @@ Source: [screens/mockups.html](screens/mockups.html). Products and ratings in th
 
 ## Navigation
 
-Mobile tabs: **Scan** (opens first), **Search**, **History**, **You**.
-
-```mermaid
-flowchart LR
-  ON[First run] --> SCAN[Scan]
-  SCAN --> RES[Result]
-  SCAN --> MAN[Type barcode]
-  MAN --> RES
-  SEARCH[Search] --> RES
-  HIST[History and favourites] --> RES
-  RES --> WHY[Why this score]
-  RES --> SUB[Ingredient detail]
-  RES --> ALT[Alternatives]
-  ALT --> RES
-  RES --> REP[Report a problem]
-  SCAN --> NF[Not found]
-  NF --> ADD[Add product]
-  YOU[You] --> PROF[Allergens and diet]
-  YOU --> ACC[Account and sync]
-  YOU --> METH[How scoring works]
-```
-
-Web: search field and scan button on the home page; `/p/{gtin}/{name}`, `/ingredient/{id}`, `/method`, `/history`, `/profile`, `/account`, `/data` (licences and export). Above 900 px, the result uses two columns: identity, alert and score stay fixed on the left.
-
-## Screens
-
-| Screen | Contents | States to design |
-|---|---|---|
-| First run | Three short pages: what it does, optional allergens, camera reason. Skippable | – |
-| Scan | Camera, frame, torch, "type barcode", last result | No permission, offline, still looking, shop-printed code |
-| Result sheet | Name, alert, score, top two reasons; pull up for everything | The six states in [spec.md](spec.md) |
-| Result, full | Order given in PR-1 | Loading, old saved copy, unreviewed |
-| Why this score | Contributions as a receipt, missing data, formula version | Capped score |
-| Ingredient detail | Name, purpose, rating, reason, sources, note on dose | Not yet rated |
-| Search | Field, suggestions, filters, results with score | No results, offline |
-| History | By day, filter by band, favourites | Empty, pending scans |
-| Allergens and diet | Lists with switches; where it is stored | Sync on, sync off |
-| Add product | Kind, three guided photos, confirm text, licence | Upload failed, resumed later |
-| Account | Sign in, sync, export, delete | Signed out |
-| How scoring works | Method, sources, limits, independence | – |
+Tabs: **Scan**, **Search**, **History**, **You**. A product opens over them with a back arrow and a star for favourites. On a wide screen the same column is centred.
 
 ## Wording
 
@@ -61,9 +24,9 @@ Web: search field and scan button on the home page; `/p/{gtin}/{name}`, `/ingred
 |---|---|
 | Allergen listed | **Contains milk** – on your list |
 | Possible traces | **May contain hazelnuts** – on your list |
-| None matched | None of your allergens are listed in our data. Always check the pack. |
+| None matched | None of your allergens are listed in our data. That isn't a guarantee. Always check the pack. |
 | No ingredient data | We have no ingredient list for this product. Check the pack. |
-| Not found | We don't have this product yet. Add it with three photos. |
+| Not found | We don't have this product yet. Copy the details from the pack. |
 | Offline | You're offline. We'll look this up when you reconnect. |
 | Not rated | We don't score alcohol. Here are the facts we have. |
 
@@ -71,7 +34,7 @@ Avoid: toxic, dangerous, chemical-free, clean, safe, guilt, bad food.
 
 ## Tokens
 
-Defined once in `packages/tokens`.
+Defined in `apps/mobile/src/theme.ts`.
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
@@ -87,13 +50,6 @@ Defined once in `packages/tokens`.
 | `poor` | `#B3261E` | `#FF8A80` | 0–24 |
 | `alert` | `#7A1237` | `#F7A6C1` | Personal allergen match only |
 
-`alert` differs from `poor` on purpose: "bad for you personally" is not "low score". Contrast of every pair is checked automatically in M3.
+`alert` differs from `poor` on purpose: "bad for you personally" is not "low score".
 
 Type: the system font on each platform. Sizes 13, 15, 17, 22, 28, 56. Spacing in steps of 4. Touch targets at least 48. Movement under 250 ms, removed when the user asks for reduced motion.
-
-## Accessibility
-
-- On scan: vibrate, then announce "[name]. Contains milk, on your list. Score 43 of 100, Limited."
-- The score is one element with a full label, not separate fragments
-- Camera screen: manual entry is the first item for screen readers
-- Large text stacks the score above the name; nothing is cut off

@@ -1,8 +1,8 @@
 # Scoring
 
-**Status: draft for expert review.** The formula structure is an engineering proposal. Additive and ingredient ratings must be approved by a qualified reviewer (D3) before any public release.
+**Status: draft.** Built in `packages/core`. The ratings come from published opinions of food and cosmetic authorities, and no expert has reviewed them. That is acceptable for private use only.
 
-Scoring is a pure function: same inputs and same `rules_version`, same output. It runs on the server, and only there, so all clients agree.
+Scoring is a pure function: the same facts always give the same score.
 
 ## How this compares with Yuka
 
@@ -51,7 +51,7 @@ Special cases:
 - **Drinks** include milk and plant-based drinks.
 - **Water:** nutrition score 100.
 
-These values were read from the Open Food Facts implementation. **Before coding, check them against the official Santé publique France document.** That implementation is AGPL-licensed: write ours from the specification, do not copy code.
+These values were read from the Open Food Facts implementation and still need checking against the official Santé publique France document. Our code was written separately, not copied.
 
 ### Step 2: convert points to 0–100
 
@@ -68,22 +68,22 @@ Straight lines between these anchors, clamped at the ends, rounded to a whole nu
 | Rating | Meaning | Deduction |
 |---|---|---|
 | 0 | No known concern at permitted use | 0 |
-| 1 | Limited: minor or uncertain evidence, or affects sensitive people | 2 |
+| 1 | Low: minor or uncertain evidence, or affects sensitive people | 2 |
 | 2 | Moderate: an authority notes likely intake above its guideline, or credible evidence of harm | 8 |
 | 3 | High: recognised hazard, or withdrawn by a major authority | 20, and score cannot exceed 49 |
 
-Total deduction is at most 40. Score is never below 0. An unrated additive is shown as "not yet rated", deducts nothing, and enters the review queue.
+Total deduction is at most 40. Score is never below 0. An unrated additive is shown as "not yet rated", and deducts nothing.
 
-Doses are not printed on packs, so a rating reflects *presence*. Every additive page must say so.
+Doses are not printed on packs, so a rating reflects *presence*. The explanation says so.
 
 ### Required data
 
-Energy, sugars, saturated fat, salt (and total fat for the fats group), a category, and an ingredient list. If any is missing, there is no score. Two exceptions:
+Energy, sugars, saturated fat, salt (and total fat for the fats group), a category, and an ingredient list. If any is missing, there is no score. If only the ingredient list is missing, the nutrition figure is shown on its own, labelled "nutrition only". Two exceptions:
 
 - missing **fibre** counts as 0 and is disclosed;
-- **fruit and vegetable %** may be estimated from ingredient order, and is marked "estimated".
+- **fruit and vegetable %** is estimated from the product type for juices, fruit, vegetables and legumes, and the page says so.
 
-Water, and products with a single known ingredient, do not need an ingredient list.
+Water does not need an ingredient list.
 
 ### Worked examples
 
@@ -106,7 +106,7 @@ Illustrative label values, not specific brands. Ratings are assumed for the exam
 | Chocolate hazelnut spread, one rating 1 | 31 | 10 | −2 | **8** | Poor |
 | Cola, one rating 1, one rating 2 | 12 | 17 | −10 | **7** | Poor |
 
-Questions for the reviewer: is 30 right for cheddar? Should portion size matter for foods eaten in small amounts, such as butter and spreads?
+Open questions: is 30 right for cheddar? Should portion size matter for foods eaten in small amounts, such as butter and spreads?
 
 ### Low, medium, high markers
 
@@ -143,28 +143,20 @@ Each *additional* ingredient deducts 2 (rating 1), 6 (rating 2) or 10 (rating 3)
 | 3, 2, 2, 1 | 21 | Poor |
 | 3, 3, 3, 2 | 9 | Poor |
 
-Ratings consider five concerns separately, and the page names which applies: endocrine activity, allergy, irritation, cancer or reproductive hazard, environment. A rating can depend on use: an ingredient in a rinse-off shampoo may rate lower than in a leave-on cream.
+Ratings consider five concerns separately, and the page names which applies: endocrine activity, allergy, irritation, cancer or reproductive hazard, environment. 
 
 Rules:
 
-- **No score** if the ingredient list is missing or if under 90% of its items are recognised.
-- **Fragrance ("parfum") and fragrance allergens** are rating 1, with a personal alert for people who select them.
-- **A match on a prohibited-substances list** goes to human review before display. Name matching makes mistakes, law differs by country, and trace exceptions exist.
+- **No score** if the ingredient list is missing or if under 60% of its items are recognised. The number not assessed is always shown.
+- **Fragrance ("parfum") and fragrance allergens** are rating 1, and the reason names the allergy.
+- **Rinse-off and leave-on products are treated alike for now**, although it matters for some ingredients.
 - **SPF products and medicated cosmetics** carry a note that the score does not assess whether they work. A low score must not discourage sun protection.
 
-## Rating an ingredient
+## Ratings
 
-Each rating record holds: rating per concern, conditions (leave-on, rinse-off, food category), a one-sentence plain reason, at least one source, author, reviewer and review date.
+They live in `packages/core/src/additive-ratings.ts` and `cosmetics.ts`, each with a short reason.
 
-Evidence order: opinions of public authorities (EFSA, SCCS, JECFA, FDA, IARC), then systematic reviews, then individual human studies, then animal or cell studies. The last alone cannot justify rating 3.
-
-IARC classes describe *strength of evidence* that something can cause cancer, not how large the risk is. Our text must keep that distinction.
-
-Wording rule: state who concluded what. "EFSA concluded in [year] that…", never "toxic" or "dangerous". Yuka was sued by French meat producers over its nitrite statements, lost at first instance and won on appeal. Careful sourcing is our defence too.
-
-## Changing the rules
-
-- `rules_version` uses semantic versioning. Ratings and formula are released together as an immutable bundle.
-- Publishing needs an impact report and two approvals.
-- All products are rescored in the background; the old version stays live until the new one is complete, then switches at once.
-- A public changelog explains each change.
+- An additive without a rating of ours uses the European Food Safety Authority's (EFSA) finding on how many people exceed its guideline intake, as recorded by Open Food Facts: high gives 2, moderate gives 1, none gives 0. Otherwise it shows as "not rated" and deducts nothing.
+- Reasons say who concluded what, never "toxic" or "dangerous".
+- The International Agency for Research on Cancer (IARC) grades how strong the evidence is, not how large the risk is.
+- European law is the reference for cosmetics because it is the most detailed. A product can be legal in Australia or India and still contain something Europe restricts.

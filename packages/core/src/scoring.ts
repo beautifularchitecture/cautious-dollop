@@ -131,7 +131,7 @@ const COSMETIC_EXTRA: Record<Tier, number> = { 0: 0, 1: 2, 2: 6, 3: 10 };
 /** The highest-rated ingredient sets the start and the floor; every other one deducts. */
 export function scoreCosmetic(tiers: Tier[]): number {
   const worst = Math.max(0, ...tiers) as Tier;
-  const total = tiers.reduce((sum, t) => sum + COSMETIC_EXTRA[t], 0) - COSMETIC_EXTRA[worst];
+  const total = tiers.reduce<number>((sum, t) => sum + COSMETIC_EXTRA[t], 0) - COSMETIC_EXTRA[worst];
   return Math.max(COSMETIC_FLOOR[worst], COSMETIC_START[worst] - total);
 }
 

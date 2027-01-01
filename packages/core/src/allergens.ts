@@ -9,7 +9,7 @@ export interface Allergen { id: string; label: string; words: string[] }
  */
 export const ALLERGENS: Allergen[] = [
   { id: 'milk', label: 'Milk', words: ['milk', 'whey', 'casein', 'caseinate', 'lactose', 'cheese', 'yoghurt', 'yogurt', 'buttermilk', 'butterfat', 'ghee', 'paneer', 'curd', 'dahi', 'cream powder', 'milk solids', 'skimmed milk', 'dairy'] },
-  { id: 'gluten', label: 'Gluten, wheat', words: ['wheat', 'barley', 'rye', 'oats', 'oat', 'spelt', 'gluten', 'semolina', 'maida', 'atta', 'suji', 'sooji', 'triticale', 'malt extract'] },
+  { id: 'gluten', label: 'Gluten or wheat', words: ['wheat', 'barley', 'rye', 'oats', 'oat', 'spelt', 'gluten', 'semolina', 'maida', 'atta', 'suji', 'sooji', 'triticale', 'malt extract'] },
   { id: 'eggs', label: 'Egg', words: ['egg', 'eggs', 'albumen', 'egg white', 'egg yolk'] },
   { id: 'peanuts', label: 'Peanut', words: ['peanut', 'peanuts', 'groundnut', 'groundnuts'] },
   { id: 'nuts', label: 'Tree nuts', words: ['almond', 'almonds', 'hazelnut', 'hazelnuts', 'cashew', 'cashews', 'walnut', 'walnuts', 'pistachio', 'pistachios', 'pecan', 'pecans', 'macadamia', 'macadamias', 'brazil nut', 'brazil nuts', 'tree nut', 'tree nuts', 'pine nut', 'pine nuts'] },
