@@ -30,6 +30,11 @@ describe('plain basics', () => {
     for (const name of ['Sugar Free Cola', 'Honey Mustard', 'Cinnamon Sugar', 'Salt and Vinegar Chips', 'Lite Salt', 'Rice Crackers']) expect(food(name).score.value, name).toBeNull();
     expect(food('Honey', {}, { ingredientsText: 'Honey, glucose syrup' }).score.value).toBeNull();
   });
+  it('is not fooled by other foods with the same name and no ingredient list', () => {
+    expect(food('Coca Cola Zero Sugar', {}, { brand: 'Coca Cola Zero' }).score.value).toBeNull();
+    expect(food('Sea Salt', { energyKj: 2100, fat: 25, carbohydrate: 60 }).score.value).toBeNull();
+    expect(food('Sea Salt', {}, { categories: ['snacks'] }).score.value).toBeNull();
+  });
   it('never invents figures for foods that vary, and names their allergens', () => {
     expect(food('Basmati Rice').score.value).toBeNull();
     expect(food('Free Range Eggs').allergenInfo.contains.length).toBe(1);
