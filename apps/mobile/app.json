@@ -15,7 +15,7 @@
     "android": {
       "package": "app.kuya.scanner",
       "allowBackup": false,
-      "adaptiveIcon": { "foregroundImage": "./assets/icon.png", "backgroundColor": "#0B5563" }
+      "adaptiveIcon": { "foregroundImage": "./assets/icon.png", "backgroundColor": "#FFFFFF" }
     },
     "web": { "bundler": "metro", "output": "single", "favicon": "./assets/icon.png" },
     "plugins": [["expo-camera", { "cameraPermission": "Kuya uses the camera to read product barcodes.", "recordAudioAndroid": false }]]

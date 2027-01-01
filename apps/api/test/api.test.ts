@@ -132,3 +132,26 @@ describe('open to anyone', () => {
     await db.query("delete from product where method = 't'");
   });
 });
+
+describe('label photos', () => {
+  const image = `data:image/jpeg;base64,${'A'.repeat(200)}`;
+  const send = (body: unknown, o: Partial<Parameters<typeof createApp>[0] extends (e: unknown) => infer C ? C : never> = {}) =>
+    createApp(() => ({ db, codes: [], open: true, userAgent: 'test', ...o })).request('/v1/labels', { method: 'POST', body: JSON.stringify(body) });
+  const says = (content: string) => async () => ({ choices: [{ message: { content } }] });
+  it('reads a table and an ingredient list, even inside a code block', async () => {
+    const table = '```json\n{"headings":["Per serve","Per 100g"],"rows":[{"name":"Sugars","cells":["5g","20g"]}]}\n```';
+    expect(await (await send({ part: 'nutrition', image }, { ask: says(table) })).json()).toEqual({ nutrition: { sugars: 20 } });
+    expect(await (await send({ part: 'ingredients', image }, { ask: says('{"ingredients":"Sugar, salt","allergens":""}') })).json()).toEqual({ ingredients: { text: 'Sugar, salt', unclear: 0 }, cutOff: false });
+    expect(await (await send({ part: 'ingredients', image }, { ask: says('Sorry, I cannot') })).json()).toEqual({ ingredients: null, cutOff: false });
+    expect(await (await send({ part: 'ingredients', image }, { ask: says('{"ingredients":"Sugar, sa","allergens":"","cut_off":true}') })).json()).toMatchObject({ cutOff: true });
+  });
+  it('refuses other files, and limits use', async () => {
+    const ask = says('{}');
+    expect((await send({ part: 'nutrition', image })).status).toBe(501);
+    for (const bad of ['https://example.com/a.jpg', 'data:text/html;base64,AAAA', `${image}"`]) expect((await send({ part: 'nutrition', image: bad }, { ask })).status).toBe(400);
+    expect((await send({ part: 'nutrition', image }, { ask, mayRead: async () => false })).status).toBe(429);
+    await db.query("update daily_use set used = 400 where what = 'photo'");
+    expect((await send({ part: 'nutrition', image }, { ask })).status).toBe(429);
+    await db.query('delete from daily_use');
+  });
+});

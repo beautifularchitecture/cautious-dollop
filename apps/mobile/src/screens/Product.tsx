@@ -6,7 +6,7 @@ import { api, type LookupResult } from '../api';
 import { useNav, type Routes } from '../nav';
 import { getState, remember, saved, setState, toggleFavourite, useStore } from '../store';
 import { BAND_WORD, RISK_COLORS, TIER_WORD, useTheme } from '../theme';
-import { Button, Card, Icon, Line, Page, Picture, ProductRow, Ring, Text, styles } from '../ui';
+import { Button, Card, Icon, Line, Page, ProductRow, Ring, Text, ZoomPicture, styles } from '../ui';
 
 const list = (ids: string[]) => ids.map(allergenLabel).join(', ');
 const round = (v: number) => (Math.abs(v) >= 100 ? Math.round(v) : Math.round(v * 10) / 10 || Math.round(v * 100) / 100);
@@ -61,7 +61,7 @@ export function ProductScreen({ route, navigation }: NativeStackScreenProps<Rout
   return (
     <Page>
       <View style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
-        <Picture url={view.imageUrl} name={view.name} size={76} />
+        <ZoomPicture url={view.imageUrl} name={view.name} size={84} />
         <View style={{ flex: 1, minWidth: 0 }}>
           <Text size="title" bold accessibilityRole="header">{view.name}</Text>
           <Text color={t.muted}>{[view.brand, view.quantity].filter(Boolean).join(' · ') || displayBarcode(view.gtin)}</Text>
@@ -93,7 +93,7 @@ function Problem({ kind, gtin, retry }: { kind: Exclude<LookupResult['kind'], 'f
   const say = (title: string, body: string, action?: [string, () => void]) => (
     <View style={{ gap: 14, paddingTop: 24 }}><Text size="title" bold accessibilityRole="header">{title}</Text><Text color={t.muted}>{body}</Text>{action ? <Button label={action[0]} onPress={action[1]} /> : null}</View>
   );
-  if (kind === 'not_found') return say('We don’t have this product yet', `Nobody has added barcode ${displayBarcode(gtin)}. Copy the details from the pack and everyone who uses Kuya will see them.`, ['Add this product', () => nav.replace('Add', { gtin })]);
+  if (kind === 'not_found') return say('We don’t have this product yet', `Nobody has added barcode ${displayBarcode(gtin)}. Take photos of the label, or type the details, and everyone who uses Kuya will see them.`, ['Add this product', () => nav.replace('Add', { gtin })]);
   if (kind === 'looking') return say('Still looking', 'The product database is busy. This doesn’t mean the product is missing.', ['Try again', retry]);
   if (kind === 'in_store') return say('This code is from the shop', 'Shops print their own codes on things like deli and bakery items, so they can’t be looked up. Try searching by name.');
   if (kind === 'invalid') return say('That barcode isn’t complete', 'Check the numbers under the bars and try again.');

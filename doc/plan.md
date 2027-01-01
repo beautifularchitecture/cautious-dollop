@@ -9,7 +9,7 @@
 | M4 Online | Neon and Cloudflare, real phones in real shops | Online and tested by script; **real phones next** |
 | M5 Android | APK from the same code | Later |
 | M6 iPhone app | TestFlight, if the website is not enough | Later, needs a paid Apple account |
-| M7 Easier adding | Read the label from photos instead of typing | Later |
+| M7 Easier adding | Read the label from photos instead of typing | Done on the website |
 
 ## Check next
 

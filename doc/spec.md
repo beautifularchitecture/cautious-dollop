@@ -52,4 +52,6 @@ Order on screen: identity, allergen alert, score, reasons, nutrients, additives 
 - ✅ Every additive and cosmetic ingredient has a coloured badge in words: high risk (red), moderate (orange), low (yellow), no known risk (green), not rated (grey). Highest risk first, with a count of each at the top
 - ✅ Light and dark appearance
 - ◻ Opening the website itself with no connection
-- ◻ Sync between devices, adding by photo, other languages
+- ✅ Fill in ingredients and nutrition from photos of the label (website). A person must confirm before saving; unclear words are marked and must be replaced
+- ✅ Product pictures open large when tapped
+- ◻ Sync between devices, other languages

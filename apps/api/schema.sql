@@ -29,3 +29,11 @@ create table if not exists upstream_use (
   minute timestamptz primary key,
   used   integer not null
 );
+
+-- How often something limited was used each day, such as reading label photos.
+create table if not exists daily_use (
+  day  date not null,
+  what text not null,
+  used integer not null,
+  primary key (day, what)
+);

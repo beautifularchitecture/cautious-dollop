@@ -53,6 +53,7 @@ All under `/v1`. No sign-in while `OPEN` is set; otherwise `Authorization: Beare
 | `GET /products/{barcode}` | 200 product; 202 still looking; 400 incomplete; 404 unknown; 422 shop code |
 | `GET /products/{barcode}/alternatives?country=` | Up to five, at least 15 points better |
 | `GET /search?q=&kind=&country=&limit=&offset=` | Products, and whether spelling was corrected |
+| `POST /labels` | Fields read from a label photo; 429 over the limit |
 | `POST /products` | 201 saved; 400 impossible or incomplete; 409 already complete; 429 daily limit |
 
 ## Reading ingredients
@@ -61,10 +62,23 @@ Additives are matched only by exact code or exact name, never by resemblance: a 
 
 Products without a category are classified from their name (drink, fat, food), and the result says so.
 
+## Reading label photos
+
+The browser shrinks the photo and strips its stored location, then `POST /v1/labels` passes it to a vision model on Cloudflare Workers AI (`apps/api/src/label.ts`). The model only copies what is printed. Our own code (`packages/core/src/label.ts`) picks the 100 g column and drops anything doubtful:
+
+- the chosen column must say 100 g or 100 ml and hold no percentages;
+- where the serving size is printed, both columns must agree with it, which catches swapped headings;
+- an unclear cell is left empty, and a list with more than five unclear words is refused;
+- the energy figure is compared with fat, carbohydrate and protein, and a mismatch gives a warning.
+
+Limits: 6 photos a minute per visitor and 400 a day in total, to stay inside the free allowance (about 12 of 10,000 daily units each).
+
+Reading on the phone itself (Tesseract) was tried first and dropped: on 35 real nutrition photos it filled in 22 wrong figures and 18 right ones.
+
 ## Privacy and security
 
 - Allergens, history and favourites stay in the browser or phone. Clearing site data erases them.
-- Camera pictures never leave the device.
+- Barcode pictures never leave the device. Label photos are sent to be read and are not stored by Kuya.
 - The server stores products only, nothing about who looked at what. Cloudflare keeps short-lived request logs, which include the address requested.
 - If invite codes are on, they are compared in constant time and kept as Cloudflare secrets. There is no lockout after wrong guesses, so codes must be long.
 - Product text is always shown as text, never as markup.

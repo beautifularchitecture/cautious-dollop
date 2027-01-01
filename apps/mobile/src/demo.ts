@@ -58,6 +58,7 @@ export const demo: Api = {
     return list.filter((e) => e !== me && e.record.categories.at(-1) === category && (!country || country === 'all' || e.record.countries.includes(country)))
       .map((e) => summarise(view(e))).filter((s) => (s.score ?? 0) >= score + 15 && !seen.has(fold(s.name)) && seen.add(fold(s.name))).slice(0, 5);
   },
+  async readLabel() { throw new Error('Not in the preview.'); },
   async add(p) {
     const code = parseBarcode(p.gtin);
     const problem = p.nutrition && implausible(p.nutrition);

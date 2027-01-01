@@ -9,6 +9,7 @@ import { Hono } from 'hono';
 import { createServer } from 'node:https';
 import { createApp } from './app';
 import { certificate } from './local-cert';
+import type { Ask } from './label';
 import { openLocal } from './local-db';
 
 const path = (p: string) => fileURLToPath(new URL(p, import.meta.url));
@@ -27,11 +28,19 @@ if (wifi && !codes.length) {
   codes.push(readFileSync(file, 'utf8').trim());
 }
 
+// Optional: read label photos through your own Cloudflare account.
+const { CLOUDFLARE_ACCOUNT_ID: account, CLOUDFLARE_API_TOKEN: token } = process.env;
+const ask: Ask | undefined = account && token ? async (model, input) => {
+  const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${account}/ai/run/${model}`, { method: 'POST', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }, body: JSON.stringify(input) });
+  if (!r.ok) throw new Error(`Reader: ${r.status}`);
+  return ((await r.json()) as { result: unknown }).result;
+} : undefined;
+
 const db = await openLocal(process.env.KUYA_DATA ?? path('../.data/db'));
 const server = new Hono();
 const web = path('../../mobile/dist');
 if (existsSync(web)) server.use('*', async (c, next) => (c.req.path.startsWith('/v1/') ? next() : serveStatic({ root: web })(c, next)));
-server.route('/', createApp(() => ({ db, codes, open: codes.length === 0, userAgent: 'Kuya/0.1 (local development)' })));
+server.route('/', createApp(() => ({ db, codes, ask, open: codes.length === 0, userAgent: 'Kuya/0.1 (local development)' })));
 
 type Listener = ReturnType<typeof serve>;
 const ready = (start: (done: () => void) => Listener) => new Promise<void>((done) => {

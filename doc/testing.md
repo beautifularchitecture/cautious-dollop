@@ -8,9 +8,15 @@ npm test
 npm run typecheck
 ```
 
-47 automated tests cover barcodes; every worked example in [scoring.md](scoring.md); scoring rules on 20,000 random products; additive and allergen reading; search; lookup; the Open Food Facts limit; and adding products. API tests run against a real PostgreSQL inside the test.
+59 automated tests cover barcodes; every worked example in [scoring.md](scoring.md); scoring rules on 20,000 random products; additive and allergen reading; search; lookup; the Open Food Facts limit; and adding products. API tests run against a real PostgreSQL inside the test.
 
 Checked by script in Chromium at iPhone size, with a simulated camera showing a real barcode: invite code, live scan, photo scan, search suggestions, misspelling, allergen alert, additives, favourites, adding a product, dark appearance. The same checks passed on the live site, as did live lookups of products missing from our database. These scripts are not in the repository yet.
+
+## Label photos, tested on real packs
+
+74 photos that people took for Open Food Facts (Australia and India). Of 220 nutrition figures compared, 186 matched the database. Most of the other 34 were checked by eye, and in those the photo was read correctly and the database was older than the pack. Three of 35 tables were refused as doubtful. This set was also used to improve the checks, so expect somewhat worse results on new photos.
+
+Ingredient lists that run off the edge of the photo are the main weakness: the model may guess at the cut words. The app warns when it suspects this.
 
 ## Not tested yet
 

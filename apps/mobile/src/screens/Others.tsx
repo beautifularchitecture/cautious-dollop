@@ -5,7 +5,7 @@ import { api, IS_DEMO } from '../api';
 import { useNav } from '../nav';
 import { setState, useStore } from '../store';
 import { useTheme } from '../theme';
-import { Button, Card, Chips, Line, Page, ProductRow, Text, styles } from '../ui';
+import { Brand, Button, Card, Chips, Line, Page, ProductRow, Text, styles } from '../ui';
 
 export function HistoryScreen() {
   const t = useTheme();
@@ -60,6 +60,7 @@ export function MethodScreen() {
   const P = ({ title, children }: { title: string; children: string }) => <Card><Text bold size="lead">{title}</Text><Text color={t.muted} style={{ marginTop: 6 }}>{children}</Text></Card>;
   return (
     <Page>
+      <Brand full />
       <Text size="title" bold accessibilityRole="header">How scoring works</Text>
       <P title="Food">We start with a nutrition score from 0 to 100. Energy, sugars, saturated fat and salt lower it. Fibre, protein, fruit, vegetables and legumes raise it. Then each additive with a known risk takes points off: 2 for low risk, 8 for moderate, 20 for high. A high-risk additive also limits the score to 49.</P>
       <P title="Risk colours">Green means no known risk, yellow low, orange moderate and red high. Grey means we haven’t rated it, which is not the same as fine. Each rating says why.</P>
@@ -87,6 +88,7 @@ export function InviteScreen() {
   return (
     <Page>
       <View style={{ paddingTop: 60, gap: 14 }}>
+        <Brand full />
         <Text size="large" bold accessibilityRole="header">Welcome to Kuya</Text>
         <Text color={t.muted}>Scan or search for food and cosmetics, and see what’s in them. Kuya is private, so you need an invite code.</Text>
         <TextInput value={code} onChangeText={setCode} onSubmitEditing={go} accessibilityLabel="Invite code" placeholder="Invite code" placeholderTextColor={t.muted} autoCapitalize="none" autoCorrect={false} style={[styles.input, { borderColor: t.line, backgroundColor: t.surface, color: t.ink }]} />

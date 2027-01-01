@@ -2,7 +2,7 @@ import { neon } from '@neondatabase/serverless';
 import { createApp } from './app';
 import type { Db } from './db';
 
-interface Env { DATABASE_URL: string; /** "yes": anyone may use it, no invite code. */ OPEN?: string; INVITE_CODES?: string; CONTACT?: string }
+interface Env { AI?: { run(model: string, input: unknown): Promise<unknown> }; PHOTO_LIMIT?: { limit(o: { key: string }): Promise<{ success: boolean }> }; DATABASE_URL: string; /** "yes": anyone may use it, no invite code. */ OPEN?: string; INVITE_CODES?: string; CONTACT?: string }
 
 const app = createApp((raw) => {
   const env = raw as Env;
@@ -10,6 +10,8 @@ const app = createApp((raw) => {
   const db: Db = { query: async <T>(text: string, params: unknown[] = []) => (await sql.query(text, params)) as T[] };
   return {
     db,
+    ask: env.AI ? (model, input) => env.AI!.run(model, input) : undefined,
+    mayRead: env.PHOTO_LIMIT ? async (visitor) => (await env.PHOTO_LIMIT!.limit({ key: visitor })).success : undefined,
     open: env.OPEN === 'yes',
     guarded: env.OPEN === 'yes',
     codes: (env.INVITE_CODES ?? '').split(',').map((s) => s.trim()).filter((s) => s.length >= 8),

@@ -1,6 +1,6 @@
 import type { Band, ProductSummary } from '@kuya/core';
-import { useState, type ReactNode } from 'react';
-import { ActivityIndicator, Image, Platform, Pressable, ScrollView, StyleSheet, Text as RNText, View, type TextProps, type ViewStyle } from 'react-native';
+import { createElement, useState, type ReactNode } from 'react';
+import { ActivityIndicator, Image, Modal, Platform, Pressable, ScrollView, StyleSheet, Text as RNText, View, type TextProps, type ViewStyle } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
 import { IS_DEMO } from './api';
 import { BAND_FILL, BAND_WORD, useTheme } from './theme';
@@ -116,6 +116,53 @@ const ICONS = {
 } as const;
 export function Icon({ name, color, size = 24, fill }: { name: keyof typeof ICONS; color: string; size?: number; fill?: boolean }) {
   return <Svg width={size} height={size} viewBox="0 0 24 24"><Path d={ICONS[name]} stroke={color} strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" fill={fill ? color : 'none'} /></Svg>;
+}
+
+/** The logo and name. `full` adds the tagline. */
+export function Brand({ full }: { full?: boolean }) {
+  const h = full ? 72 : 36;
+  return (
+    <View accessible accessibilityRole="image" accessibilityLabel="Kuya" style={{ flexDirection: 'row', alignItems: 'center', gap: full ? 14 : 8 }}>
+      <Image source={Platform.OS === 'web' ? { uri: new URL('logo.png', document.baseURI).href } : require('../assets/icon.png')} alt="" resizeMode="contain" style={{ height: h, width: Math.round(h * 0.93) }} />
+      <View><Text size={full ? 'large' : 'title'} bold style={{ fontWeight: '800', letterSpacing: -0.5 }}>Kuya</Text>{full ? <Text size="small">Health &amp; food scanner</Text> : null}</View>
+    </View>
+  );
+}
+
+/** Web only: take or choose a photo. A real file input, so the phone offers its camera. */
+export function PhotoButton({ id, label, busy, onPhoto }: { id: string; label: string; busy?: string; onPhoto: (file: File) => void }) {
+  const t = useTheme();
+  return createElement('label', { style: { display: 'flex', minHeight: 50, borderRadius: 12, alignItems: 'center', justifyContent: 'center', textAlign: 'center', fontFamily: 'system-ui, sans-serif', fontSize: 15, fontWeight: 600, cursor: 'pointer', position: 'relative', border: `1.5px solid ${t.brand}`, color: t.brand, opacity: busy ? 0.7 : 1 } },
+    busy ?? label,
+    createElement('input', {
+      id, type: 'file', accept: 'image/*', disabled: Boolean(busy), 'aria-label': label,
+      style: { position: 'absolute', inset: 0, opacity: 0, width: '100%', cursor: 'pointer' },
+      onChange: (e: { target: HTMLInputElement }) => { const file = e.target.files?.[0]; if (file) onPhoto(file); e.target.value = ''; },
+    }));
+}
+
+/** A product picture that opens large when tapped. */
+export function ZoomPicture({ url, name, size }: { url?: string; name: string; size: number }) {
+  const [open, setOpen] = useState(false);
+  const [small, setSmall] = useState(false);
+  if (!url || IS_DEMO) return <Picture url={url} name={name} size={size} />;
+  const close = () => setOpen(false);
+  return (
+    <>
+      <Pressable accessibilityRole="button" accessibilityLabel={`Enlarge the picture of ${name}`} onPress={() => setOpen(true)}><Picture url={url} name={name} size={size} /></Pressable>
+      <Modal visible={open} transparent animationType="fade" onRequestClose={close}>
+        <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,.88)' }}>
+          <Pressable accessible={false} tabIndex={-1} onPress={close} style={StyleSheet.absoluteFill} />
+          <View pointerEvents="none" style={{ position: 'absolute', top: 76, bottom: 32, left: 16, right: 16, borderRadius: 14, overflow: 'hidden', backgroundColor: '#FFFFFF' }}>
+            {/* The small copy shows at once; the sharp one covers it when it arrives. */}
+            <Image source={{ uri: url }} alt="" resizeMode="contain" style={StyleSheet.absoluteFill} />
+            {small ? null : <Image source={{ uri: url.replace(/\.\d+\.jpg$/, '.full.jpg') }} alt={name} resizeMode="contain" onError={() => setSmall(true)} style={StyleSheet.absoluteFill} />}
+          </View>
+          <Pressable accessibilityRole="button" accessibilityLabel="Close picture" onPress={close} style={[styles.center, { position: 'absolute', top: 16, right: 16, width: 48, height: 48, borderRadius: 24, backgroundColor: '#FFFFFF' }]}><Icon name="clear" color="#1C1917" /></Pressable>
+        </View>
+      </Modal>
+    </>
+  );
 }
 
 export const webOnly = (style: object) => (Platform.OS === 'web' ? (style as ViewStyle) : undefined);

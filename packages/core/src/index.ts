@@ -6,3 +6,4 @@ export * from './allergens';
 export * from './cosmetics';
 export * from './evaluate';
 export * from './openfacts';
+export * from './label';

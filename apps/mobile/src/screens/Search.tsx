@@ -6,7 +6,7 @@ import { api, IS_DEMO, type SearchResult } from '../api';
 import { useNav } from '../nav';
 import { setState, useStore } from '../store';
 import { useTheme } from '../theme';
-import { Card, Chips, Icon, Page, ProductRow, Text, styles, webOnly } from '../ui';
+import { Brand, Card, Chips, Icon, Page, ProductRow, Text, styles, webOnly } from '../ui';
 
 const SUGGESTIONS = 8;
 
@@ -45,6 +45,7 @@ export function SearchScreen() {
 
   return (
     <Page>
+      <Brand />
       <Text size="large" bold accessibilityRole="header">Find a product</Text>
       <View>
         <View style={[styles.input, { flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: t.surface, borderColor: t.brand, paddingRight: 4 }]}>

@@ -59,6 +59,7 @@ The database password can also be changed in Neon. Afterwards save `DATABASE_URL
 | Service | Free allowance | What happens beyond it |
 |---|---|---|
 | Cloudflare Workers | 100,000 requests a day, 10 ms of processing each | Requests fail until the next day |
+| Workers AI (label photos) | 10,000 units a day, about 800 photos | Kuya stops at 400 photos a day |
 | Neon | 1 GB, 100 compute hours a month | The full import uses 133 MB |
 | Neon when idle | Sleeps after 5 minutes | The first request afterwards is slower |
 | Open Food Facts | 15 product reads a minute | Kuya stops at 12 and says "still looking" |

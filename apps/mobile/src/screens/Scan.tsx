@@ -2,14 +2,14 @@ import { parseBarcode } from '@kuya/core';
 import { useIsFocused } from '@react-navigation/native';
 import { CameraView, useCameraPermissions, type BarcodeScanningResult } from 'expo-camera';
 import * as Haptics from 'expo-haptics';
-import { createElement, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Linking, Platform, Pressable, TextInput, View } from 'react-native';
 import { IS_DEMO } from '../api';
 import { useNav } from '../nav';
 import { FORMATS, prepareScanner, readPhoto, sharpenCamera } from '../scanner';
 import { setState, useStore } from '../store';
 import { useTheme } from '../theme';
-import { Button, Card, Page, Text, styles } from '../ui';
+import { Brand, Button, Card, Page, PhotoButton, Text, styles } from '../ui';
 
 const MESSAGES = {
   invalid_barcode: 'That number isn’t a complete barcode. Check the digits under the bars.',
@@ -81,8 +81,7 @@ export function ScanScreen() {
     setTimeout(() => open(data, type), 250); // long enough to see the frame turn green
   };
 
-  const fromPhoto = async (file?: File) => {
-    if (!file) return;
+  const fromPhoto = async (file: File) => {
     setReading(true);
     setMessage('');
     try {
@@ -96,6 +95,7 @@ export function ScanScreen() {
   const live = !IS_DEMO && !insecure && permission?.granted && !cameraError;
   return (
     <Page>
+      <Brand />
       <Text size="large" bold accessibilityRole="header">Scan a barcode</Text>
       {live ? (
         <View style={{ height: 320, borderRadius: 18, overflow: 'hidden', backgroundColor: '#000' }}>
@@ -119,9 +119,7 @@ export function ScanScreen() {
       {live ? <Text color={t.muted} accessibilityLiveRegion="polite">{found ? 'Found it.' : 'Point the frame at a barcode. Kuya reads it by itself.'}</Text> : null}
       {message ? <Card style={{ borderWidth: 1.5, borderColor: t.limited }}><Text accessibilityLiveRegion="polite">{message}</Text></Card> : null}
       {Platform.OS === 'web' ? (
-        createElement('label', { style: { ...{ display: 'flex', minHeight: 50, borderRadius: 12, alignItems: 'center', justifyContent: 'center', fontFamily: 'system-ui, sans-serif', fontSize: 15, fontWeight: 600, cursor: 'pointer', position: 'relative' }, border: `1.5px solid ${t.brand}`, color: t.brand } },
-          reading ? 'Reading photo…' : 'Use a photo of a barcode',
-          createElement('input', { id: 'barcode-photo', type: 'file', accept: 'image/*', disabled: reading, 'aria-label': 'Photo of a barcode', style: { position: 'absolute', inset: 0, opacity: 0, width: '100%', cursor: 'pointer' }, onChange: (e: { target: HTMLInputElement }) => { void fromPhoto(e.target.files?.[0]); e.target.value = ''; } }))
+        <PhotoButton id="barcode-photo" label="Use a photo of a barcode" busy={reading ? 'Reading photo…' : undefined} onPhoto={(f) => { void fromPhoto(f); }} />
       ) : null}
       <Card>
         <Text bold style={{ marginBottom: 8 }}>Type the number under the bars</Text>

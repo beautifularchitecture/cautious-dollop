@@ -1,6 +1,7 @@
 import { evaluate, implausible, parseBarcode, type Nutrition, type ProductRecord } from '@kuya/core';
 import { Hono } from 'hono';
 import { alternatives, getProduct, saveRows, search, toRow, type Db } from './db';
+import { readLabel, type Ask } from './label';
 import { lookUpstream } from './upstream';
 
 export interface Config {
@@ -12,6 +13,10 @@ export interface Config {
   /** Strangers may add: only gaps can be filled, nothing overwritten, and with a daily limit. */
   guarded?: boolean;
   userAgent: string;
+  /** Reads label photos. Left out where no reader is available. */
+  ask?: Ask;
+  /** False when this visitor has sent too many photos in the last minute. */
+  mayRead?: (visitor: string) => Promise<boolean>;
   fetcher?: typeof fetch;
 }
 
@@ -23,6 +28,9 @@ async function sameCode(a: string, b: string): Promise<boolean> {
 
 const COUNTRIES = new Set(['australia', 'india', 'new-zealand']);
 const ADDS_PER_DAY = 200;
+/** About 15 of the 10,000 free units each, so this stays within the free allowance. */
+const PHOTOS_PER_DAY = 400;
+const MAX_IMAGE = 2_000_000;
 const text = (v: unknown, max: number) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : undefined);
 const NUTRIENTS = ['energyKj', 'fat', 'saturates', 'carbohydrate', 'sugars', 'fibre', 'protein', 'salt'] as const;
 
@@ -92,6 +100,22 @@ export function createApp(config: (env: unknown) => Config) {
       kind: kind === 'food' || kind === 'cosmetic' ? kind : undefined,
       country: country && COUNTRIES.has(country) ? country : undefined, limit, offset,
     }));
+  });
+
+  /** Read one part of a label from a photo. The photo is passed on to be read and is not kept. */
+  app.post('/v1/labels', async (c) => {
+    const { db, ask, mayRead } = c.get('config');
+    if (!ask) return c.json(fail('no_reader', 'Reading photos works only on the online version of Kuya.'), 501);
+    if (Number(c.req.header('Content-Length') ?? 0) > MAX_IMAGE) return c.json(fail('too_large', 'That photo is too large.'), 413);
+    const body = (await c.req.json().catch(() => null)) as { part?: unknown; image?: unknown } | null;
+    const { part, image } = body ?? {};
+    if ((part !== 'ingredients' && part !== 'nutrition') || typeof image !== 'string' || image.length > MAX_IMAGE || !/^data:image\/jpeg;base64,[A-Za-z0-9+/=]{100,}$/.test(image)) return c.json(fail('invalid_photo', 'That photo could not be read.'), 400);
+    if (mayRead && !(await mayRead(c.req.header('CF-Connecting-IP') ?? ''))) return c.json(fail('slow_down', 'That was a lot of photos at once. Wait a minute, then try again.'), 429);
+    const [day] = await db.query<{ used: number }>(
+      `insert into daily_use (day, what, used) values (current_date, 'photo', 1)
+       on conflict (day, what) do update set used = daily_use.used + 1 returning used`);
+    if ((day?.used ?? 0) > PHOTOS_PER_DAY) return c.json(fail('daily_limit', 'Kuya has read as many photos as it can today. Please type the details, or try tomorrow.'), 429);
+    return c.json(await readLabel(ask, part, image));
   });
 
   /** Add a product nobody has, or fill in what is missing from one we have. */

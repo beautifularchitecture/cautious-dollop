@@ -13,6 +13,8 @@ export interface Api {
   lookup(gtin: string, format?: string): Promise<LookupResult>;
   search(q: string, o: { kind?: Kind; country?: string; limit?: number }): Promise<SearchResult>;
   alternatives(gtin: string, country?: string): Promise<ProductSummary[]>;
+  /** Throws an Error whose message can be shown. */
+  readLabel<T>(part: 'ingredients' | 'nutrition', image: string): Promise<T>;
   add(p: NewProduct): Promise<{ view: ProductView } | { error: string }>;
 }
 
@@ -47,6 +49,13 @@ const http: Api = {
   async alternatives(gtin, c) {
     const r = await call(`/products/${gtin}/alternatives?${country(c).slice(1)}`);
     return r.ok ? (await r.json()).items : [];
+  },
+  async readLabel(part, image) {
+    const r = await call('/labels', { method: 'POST', body: JSON.stringify({ part, image }) }).catch(() => null);
+    if (!r) throw new Error('You’re offline. Try again when you’re connected, or type the details.');
+    const body = await r.json().catch(() => null);
+    if (!r.ok || !body) throw new Error(r.status === 503 || !body ? 'The photo reader is busy. Try again in a moment, or type the details.' : body.title);
+    return body;
   },
   async add(p) {
     try {
