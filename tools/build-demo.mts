@@ -1,8 +1,9 @@
 /** Turn the preview build into a page that works from any folder, with a sample of products. Run after `npm run build:demo`. */
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync, cpSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { openLocal } from '../apps/api/src/local-db';
 
-const root = new URL('..', import.meta.url).pathname;
+const root = fileURLToPath(new URL('..', import.meta.url));
 const from = `${root}apps/mobile/dist-demo/`;
 const out = `${root}apps/mobile/dist-preview/`;
 rmSync(out, { recursive: true, force: true });

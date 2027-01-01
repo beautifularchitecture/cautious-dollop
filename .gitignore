@@ -11,3 +11,4 @@ ios/
 android/
 dist-demo/
 dist-preview/
+/data/

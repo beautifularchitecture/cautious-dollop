@@ -14,27 +14,29 @@ It is for information only, not medical advice. The ingredient ratings are a dra
 
 ## Run it on your computer
 
-Needs Node.js 22 or newer. No accounts needed.
+Needs [Node.js](https://nodejs.org) 22 or newer. Nothing is deployed and no accounts are needed. In this folder:
 
 ```bash
 npm install
 ```
 
-Load products (streams about 1.6 GB from Open Food Facts, keeps about 130 MB):
-
 ```bash
-npm run import --workspace @kuya/api
+npm start
 ```
 
-```bash
-npm run build:web
-```
+Then open http://localhost:8787. The first start loads the products and builds the website, so it takes longer. Without the `data` folder from the download package, it first fetches about 1.6 GB from Open Food Facts.
+
+To open it on your phone over the same Wi-Fi, use this instead. It prints the address and an invite code.
 
 ```bash
-npm run dev:api
+npm run start:wifi
 ```
 
-Then open http://localhost:8787. Checks: `npm test` and `npm run typecheck`.
+Phones allow the live camera only on secure (https) addresses, so over Wi-Fi use a photo of the barcode. The live camera works on the computer itself.
+
+Products you add are kept in `apps/api/.data`. To refresh the product data, delete `apps/api/.data/loaded` and the `data` folder, then start again.
+
+Checks: `npm test` and `npm run typecheck`.
 
 To put it online, follow [doc/deploy.md](doc/deploy.md).
 

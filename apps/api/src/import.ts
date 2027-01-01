@@ -6,6 +6,7 @@
  * Only products sold in Australia or India are kept, unless --all is given.
  */
 import { createReadStream } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { createInterface } from 'node:readline';
 import { Readable } from 'node:stream';
 import { createGunzip } from 'node:zlib';
@@ -20,7 +21,7 @@ const all = process.argv.includes('--all');
 
 async function open(): Promise<Db> {
   const url = process.env.DATABASE_URL;
-  if (!url) return openLocal(process.env.KUYA_DATA ?? new URL('../.data/db', import.meta.url).pathname);
+  if (!url) return openLocal(process.env.KUYA_DATA ?? fileURLToPath(new URL('../.data/db', import.meta.url)));
   const sql = neon(url);
   for (const s of SCHEMA.replace(/--.*$/gm, '').split(';').map((x) => x.trim()).filter(Boolean)) await sql.query(s);
   return { query: async <T>(text: string, params: unknown[] = []) => (await sql.query(text, params)) as T[] };

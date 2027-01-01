@@ -15,6 +15,9 @@ const MESSAGES = {
   in_store_code: 'This code was printed by the shop, so it can’t be looked up. Try searching by name.',
 };
 
+// Browsers give the camera only to secure pages (https, or this same computer).
+const insecure = Platform.OS === 'web' && !window.isSecureContext;
+
 export function ScanScreen() {
   const t = useTheme();
   const nav = useNav();
@@ -64,7 +67,7 @@ export function ScanScreen() {
     setReading(false);
   };
 
-  const live = !IS_DEMO && permission?.granted && !cameraError;
+  const live = !IS_DEMO && !insecure && permission?.granted && !cameraError;
   return (
     <Page>
       <Text size="large" bold accessibilityRole="header">Scan a barcode</Text>
@@ -79,6 +82,7 @@ export function ScanScreen() {
       ) : (
         <Card>
           {IS_DEMO ? <><Text bold>Live scanning starts once Kuya is online.</Text><Text color={t.muted}>In this preview, take or choose a photo of a barcode, or type the number.</Text></>
+            : insecure ? <><Text bold>The live camera isn’t available at this address.</Text><Text color={t.muted}>Phones allow it only on secure (https) sites, so it will work once Kuya is online. For now, take a photo of the barcode or type the number.</Text></>
             : cameraError ? <><Text bold>The camera didn’t start.</Text><Text color={t.muted}>Close other apps that use it and reload. You can also use a photo or type the number.</Text></>
             : permission && !permission.canAskAgain && !permission.granted ? (
               <><Text bold>Kuya can’t use the camera.</Text><Text color={t.muted}>Allow the camera for Kuya in your {Platform.OS === 'web' ? 'browser’s site settings' : 'phone’s settings'}, then come back. You can still use a photo or type the number.</Text>

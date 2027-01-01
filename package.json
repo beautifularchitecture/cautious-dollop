@@ -1,8 +1,14 @@
 {
   "name": "kuya",
   "private": true,
-  "workspaces": ["packages/core", "apps/api", "apps/mobile"],
+  "workspaces": [
+    "packages/core",
+    "apps/api",
+    "apps/mobile"
+  ],
   "scripts": {
+    "start": "node tools/start.mjs",
+    "start:wifi": "node tools/start.mjs --wifi",
     "test": "vitest run",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "dev:api": "npm run dev --workspace @kuya/api",
