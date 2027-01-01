@@ -8,7 +8,7 @@ npm test
 npm run typecheck
 ```
 
-66 automated tests cover barcodes; every worked example in [scoring.md](scoring.md); scoring rules on 20,000 random products; additive and allergen reading; search; lookup; the Open Food Facts limit; and adding products. API tests run against a real PostgreSQL inside the test.
+71 automated tests cover barcodes and 2D codes; every worked example in [scoring.md](scoring.md); scoring rules on 20,000 random products; additive and allergen reading; search; lookup; the Open Food Facts limit; and adding products. API tests run against a real PostgreSQL inside the test.
 
 Checked by script in Chromium at iPhone size, with a simulated camera showing a real barcode: invite code, live scan, photo scan, search suggestions, misspelling, allergen alert, additives, favourites, adding a product, dark appearance. The same checks passed on the live site, as did live lookups of products missing from our database. A shorter version is in the repository: start Kuya, then run `npm run check:browser`. The camera and photo checks are not in it yet.
 
@@ -20,6 +20,7 @@ Ingredient lists that run off the edge of the photo are the main weakness: the m
 
 ## Not tested yet
 
+- 2D codes on real packs. Tests used generated codes: GS1 DataMatrix, GS1 QR and web address, by photo and simulated camera, including a pack with a shop barcode and an advertising QR code beside the right one
 - **A real iPhone or Android phone**, including Safari. The simulated camera is easier than a curved tin in poor light
 - How it behaves near Cloudflare's 10 ms processing limit when several people use it at once
 - Accuracy of allergen reading on a large hand-checked set of labels

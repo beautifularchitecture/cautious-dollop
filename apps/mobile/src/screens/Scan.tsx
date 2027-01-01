@@ -1,4 +1,4 @@
-import { parseBarcode } from '@kuya/core';
+import { parseBarcode, readScan, type PackDate, type ScanResult } from '@kuya/core';
 import { useIsFocused } from '@react-navigation/native';
 import { CameraView, useCameraPermissions, type BarcodeScanningResult } from 'expo-camera';
 import * as Haptics from 'expo-haptics';
@@ -13,6 +13,7 @@ import { Brand, Button, Card, Credit, Page, PhotoButton, Text, styles } from '..
 
 const MESSAGES = {
   invalid_barcode: 'That number isn’t a complete barcode. Check the digits under the bars.',
+  not_a_product: 'That square code isn’t a product code. Scan the bars instead, or search by name.',
   in_store_code: 'This code was printed by the shop, so it can’t be looked up. Try searching by name.',
 };
 
@@ -45,12 +46,14 @@ export function ScanScreen() {
   const [cameraError, setCameraError] = useState(false);
   const [reading, setReading] = useState(false);
   const last = useRef('');
+  const lastBad = useRef({ key: '', times: 0 });
+  const packDates = useRef(new Map<string, PackDate>());
   const done = useRef(false);
   const [found, setFound] = useState(false);
   const { camera } = useStore();
 
   useEffect(() => { prepareScanner().finally(() => setPrepared(true)); }, []);
-  useEffect(() => { if (focused) { done.current = false; last.current = ''; setFound(false); } }, [focused]);
+  useEffect(() => { if (focused) { done.current = false; last.current = ''; lastBad.current = { key: '', times: 0 }; packDates.current.clear(); setFound(false); } }, [focused]);
   // After the first time, the camera starts by itself. The browser or phone may still ask.
   const asked = useRef(false);
   useEffect(() => {
@@ -59,26 +62,33 @@ export function ScanScreen() {
     request().catch(() => setCameraError(true));
   }, [focused, camera, permission, request]);
 
-  const open = (code: string, format?: string) => {
-    const result = parseBarcode(code, format);
+  const open = (result: ScanResult) => {
     if (!result.ok) { setMessage(MESSAGES[result.reason]); return false; }
     setMessage('');
-    nav.navigate('Product', { gtin: result.gtin });
+    nav.navigate('Product', { gtin: result.gtin, packDate: result.packDate });
     return true;
   };
 
-  // Accept a code only after reading it twice in a row: a single misread could show the wrong product.
+  // Accept a product only after reading it twice in a row: a single misread could show the wrong one.
+  // One picture can hold several codes, so compare product numbers, and do not let other codes interrupt.
   const onScan = ({ data, type }: BarcodeScanningResult) => {
     if (done.current) return;
-    const key = `${type}:${data}`;
-    if (last.current !== key) { last.current = key; return; }
-    const result = parseBarcode(data, type);
-    if (!result.ok) { setMessage(MESSAGES[result.reason]); return; }
+    const result = readScan(data, type);
+    if (!result.ok) {
+      const key = `${type}:${data}`;
+      const bad = lastBad.current;
+      lastBad.current = bad.key === key ? { key, times: bad.times + 1 } : { key, times: 1 };
+      // Wait a moment first: the code we want may be right beside it.
+      if (lastBad.current.times === 20) setMessage(MESSAGES[result.reason]);
+      return;
+    }
+    if (result.packDate) packDates.current.set(result.gtin, result.packDate);
+    if (last.current !== result.gtin) { last.current = result.gtin; return; }
     done.current = true;
     setFound(true);
     if (Platform.OS === 'web') navigator.vibrate?.(60);
     else Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
-    setTimeout(() => open(data, type), 250); // long enough to see the frame turn green
+    setTimeout(() => open({ ...result, packDate: packDates.current.get(result.gtin) }), 250); // long enough to see the frame turn green
   };
 
   const fromPhoto = async (file: File) => {
@@ -86,7 +96,7 @@ export function ScanScreen() {
     setMessage('');
     try {
       const hit = await readPhoto(file);
-      if (hit) open(hit.data, hit.format);
+      if (hit) open(readScan(hit.data, hit.format));
       else setMessage('We couldn’t find a barcode in that photo. Fill the picture with the bars, keep it sharp, and try again.');
     } catch { setMessage('That photo couldn’t be read. Type the number instead.'); }
     setReading(false);
@@ -116,7 +126,7 @@ export function ScanScreen() {
             ) : <><Text bold>Point your camera at a barcode.</Text><Text color={t.muted} style={{ marginBottom: 12 }}>Kuya reads the barcode on your phone. The picture is never saved or sent.</Text><Button label="Turn on camera" onPress={() => { asked.current = true; request().then((r) => { if (r.granted) setState({ camera: true }); }).catch(() => setCameraError(true)); }} /></>}
         </Card>
       )}
-      {live ? <Text color={t.muted} accessibilityLiveRegion="polite">{found ? 'Found it.' : 'Point the frame at a barcode. Kuya reads it by itself.'}</Text> : null}
+      {live ? <Text color={t.muted} accessibilityLiveRegion="polite">{found ? 'Found it.' : 'Point the frame at the barcode, or the square code on newer packs. Kuya reads it by itself.'}</Text> : null}
       {message ? <Card style={{ borderWidth: 1.5, borderColor: t.limited }}><Text accessibilityLiveRegion="polite">{message}</Text></Card> : null}
       {Platform.OS === 'web' ? (
         <PhotoButton id="barcode-photo" label="Use a photo of a barcode" busy={reading ? 'Reading photo…' : undefined} onPhoto={(f) => { void fromPhoto(f); }} />
@@ -124,8 +134,8 @@ export function ScanScreen() {
       <Card>
         <Text bold style={{ marginBottom: 8 }}>Type the number under the bars</Text>
         <View style={{ gap: 10 }}>
-          <TextInput value={typed} onChangeText={setTyped} onSubmitEditing={() => open(typed)} inputMode="numeric" maxLength={18} placeholder="9300650658516" placeholderTextColor={t.muted} accessibilityLabel="Barcode number" style={[styles.input, { borderColor: t.line, color: t.ink, letterSpacing: 1 }]} />
-          <Button label="Look it up" onPress={() => open(typed)} disabled={!typed.trim()} />
+          <TextInput value={typed} onChangeText={setTyped} onSubmitEditing={() => open(parseBarcode(typed))} inputMode="numeric" maxLength={18} placeholder="9300650658516" placeholderTextColor={t.muted} accessibilityLabel="Barcode number" style={[styles.input, { borderColor: t.line, color: t.ink, letterSpacing: 1 }]} />
+          <Button label="Look it up" onPress={() => open(parseBarcode(typed))} disabled={!typed.trim()} />
         </View>
       </Card>
       <Credit />

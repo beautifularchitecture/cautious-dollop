@@ -6,6 +6,7 @@ State: ✅ built and tested, ◻ not built.
 
 - ✅ Live camera: EAN-13, EAN-8, UPC-A, UPC-E
 - ✅ Two matching reads in a row before accepting, and the check digit is verified
+- ✅ The square 2D codes on newer packs, such as Woolworths meat: the product is found from the number inside, and the use-by or best-before date is shown when the code has one
 - ✅ Photo of a barcode (web), or typing the number
 - ✅ Codes printed by a shop are recognised and explained
 - ✅ Refused camera permission leaves photo and typing available

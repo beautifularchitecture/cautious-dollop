@@ -41,6 +41,8 @@ tools           builds rating data and the preview
 
 `missing` remembers unknown barcodes for a day. `upstream_use` counts requests to Open Food Facts per minute.
 
+2D codes (GS1 DataMatrix, GS1 QR and GS1 web addresses) are read by `readScan` in `packages/core/src/barcode.ts`. Only the product number is looked up. The date belongs to one pack, so it is shown once and never stored or sent; batch and serial numbers are ignored. Other square codes, such as advertising, are skipped.
+
 Barcodes are text, always 14 digits. Products we add are marked `edited`, and imports never overwrite them.
 
 ## API

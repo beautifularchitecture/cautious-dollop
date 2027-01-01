@@ -1,4 +1,4 @@
-import { allergenLabel, displayBarcode, matchProfile, type AdditiveResult, type CosmeticIngredientResult, type ProductSummary, type ProductView } from '@kuya/core';
+import { allergenLabel, displayBarcode, matchProfile, type AdditiveResult, type CosmeticIngredientResult, type PackDate, type ProductSummary, type ProductView } from '@kuya/core';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useEffect, useLayoutEffect, useState } from 'react';
 import { ActivityIndicator, Linking, Pressable, View } from 'react-native';
@@ -11,10 +11,27 @@ import { Button, Card, Icon, Line, Page, ProductRow, Ring, Text, ZoomPicture, st
 const list = (ids: string[]) => ids.map(allergenLabel).join(', ');
 const round = (v: number) => (Math.abs(v) >= 100 ? Math.round(v) : Math.round(v * 10) / 10 || Math.round(v * 100) / 100);
 
+/** The date inside a 2D code belongs to this one pack, so it is shown once and never saved or sent. */
+function PackDateCard({ kind, date }: PackDate) {
+  const t = useTheme();
+  const [y, m, d] = date.split('-').map(Number) as [number, number, number];
+  const now = new Date();
+  const past = new Date(y, m - 1, d) < new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const label = kind === 'use_by' ? 'use-by' : 'best-before';
+  const words = `${d} ${MONTHS[m - 1]} ${y}`;
+  return (
+    <Card style={past ? { borderWidth: 1.5, borderColor: t.poor } : undefined}>
+      <Text bold>{past ? `Past its ${label} date: ${words}` : `${kind === 'use_by' ? 'Use by' : 'Best before'} ${words}`}</Text>
+      <Text color={t.muted}>From the code on this pack. Check it against the printed date.</Text>
+    </Card>
+  );
+}
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
 export function ProductScreen({ route, navigation }: NativeStackScreenProps<Routes, 'Product'>) {
   const t = useTheme();
   const nav = useNav();
-  const { gtin, format } = route.params;
+  const { gtin, format, packDate } = route.params;
   const { favourites, country } = useStore();
   const [view, setView] = useState<ProductView | null>(() => saved(gtin.padStart(14, '0'))?.view ?? null);
   const [problem, setProblem] = useState<Exclude<LookupResult['kind'], 'found'> | null>(null);
@@ -55,7 +72,7 @@ export function ProductScreen({ route, navigation }: NativeStackScreenProps<Rout
     });
   }, [navigation, view, starred, t]);
 
-  if (!view) return <Page>{problem ? <Problem kind={problem} gtin={gtin} retry={() => setAttempt(attempt + 1)} /> : <View style={{ paddingVertical: 80, gap: 14 }}><ActivityIndicator size="large" color={t.brand} /><Text style={{ textAlign: 'center' }} color={t.muted}>Looking it up…</Text></View>}</Page>;
+  if (!view) return <Page>{packDate ? <PackDateCard {...packDate} /> : null}{problem ? <Problem kind={problem} gtin={gtin} retry={() => setAttempt(attempt + 1)} /> : <View style={{ paddingVertical: 80, gap: 14 }}><ActivityIndicator size="large" color={t.brand} /><Text style={{ textAlign: 'center' }} color={t.muted}>Looking it up…</Text></View>}</Page>;
 
   const incomplete = ['nutrition_only', 'ingredients_only', 'no_data'].includes(view.score.state);
   return (
@@ -70,6 +87,7 @@ export function ProductScreen({ route, navigation }: NativeStackScreenProps<Rout
       {problem === 'offline' ? <Text color={t.muted}>You’re offline. This is the copy saved on your device; recipes can change, so check the pack.</Text> : null}
       {view.source === 'manual' ? <Card style={{ borderWidth: 1.5, borderColor: t.limited }}><Text bold>Added by a user, not checked</Text><Text color={t.muted}>Compare it with the pack, above all for allergens.</Text></Card> : null}
       <Alerts view={view} />
+      {packDate ? <PackDateCard {...packDate} /> : null}
       <ScoreCard view={view} />
       {incomplete ? <Button label="Add the missing details" quiet onPress={() => nav.navigate('Add', { gtin: view.gtin, from: view })} /> : null}
       {view.score.state === 'scored' && view.kind === 'food' ? <Why view={view} /> : null}
