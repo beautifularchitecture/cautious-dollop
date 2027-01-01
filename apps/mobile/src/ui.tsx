@@ -129,6 +129,12 @@ export function Brand({ full }: { full?: boolean }) {
   );
 }
 
+/** Who made Kuya, at the foot of the main screens. */
+export function Credit() {
+  const t = useTheme();
+  return <Text size="small" color={t.muted} style={{ textAlign: 'center', marginTop: 8 }}>Created by achiyy</Text>;
+}
+
 /** Web only: take or choose a photo. A real file input, so the phone offers its camera. */
 export function PhotoButton({ id, label, busy, onPhoto }: { id: string; label: string; busy?: string; onPhoto: (file: File) => void }) {
   const t = useTheme();

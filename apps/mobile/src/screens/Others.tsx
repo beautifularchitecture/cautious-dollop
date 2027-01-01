@@ -5,7 +5,7 @@ import { api, IS_DEMO } from '../api';
 import { useNav } from '../nav';
 import { setState, useStore } from '../store';
 import { useTheme } from '../theme';
-import { Brand, Button, Card, Chips, Line, Page, ProductRow, Text, styles } from '../ui';
+import { Brand, Button, Card, Chips, Credit, Line, Page, ProductRow, Text, styles } from '../ui';
 
 export function HistoryScreen() {
   const t = useTheme();
@@ -51,6 +51,7 @@ export function YouScreen() {
       </Card>
       <Button quiet label="How scoring works" onPress={() => nav.navigate('Method')} />
       {!IS_DEMO && code ? <Button quiet label="Sign out of this device" onPress={() => setState({ code: '' })} /> : null}
+      <Credit />
     </Page>
   );
 }

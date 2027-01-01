@@ -9,7 +9,7 @@ import { useNav } from '../nav';
 import { FORMATS, prepareScanner, readPhoto, sharpenCamera } from '../scanner';
 import { setState, useStore } from '../store';
 import { useTheme } from '../theme';
-import { Brand, Button, Card, Page, PhotoButton, Text, styles } from '../ui';
+import { Brand, Button, Card, Credit, Page, PhotoButton, Text, styles } from '../ui';
 
 const MESSAGES = {
   invalid_barcode: 'That number isn’t a complete barcode. Check the digits under the bars.',
@@ -128,6 +128,7 @@ export function ScanScreen() {
           <Button label="Look it up" onPress={() => open(typed)} disabled={!typed.trim()} />
         </View>
       </Card>
+      <Credit />
     </Page>
   );
 }
