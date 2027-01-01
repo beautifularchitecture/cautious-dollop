@@ -132,7 +132,7 @@ export function Brand({ full }: { full?: boolean }) {
 /** Who made Kuya, at the foot of the main screens. */
 export function Credit() {
   const t = useTheme();
-  return <Text size="small" color={t.muted} style={{ textAlign: 'center', marginTop: 8 }}>[achiyy]</Text>;
+  return <Text size="small" bold color={t.muted} style={{ textAlign: 'center', marginTop: 8 }}>[achiyy]</Text>;
 }
 
 /** Web only: take or choose a photo. A real file input, so the phone offers its camera. */
