@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.expo/
+.wrangler/
+.dev.vars
+.env*
+!.env.example
+*.tsbuildinfo
+.data/
+ios/
+android/

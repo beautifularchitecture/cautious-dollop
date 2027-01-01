@@ -1,0 +1,6982 @@
+{
+"e100": {
+"also": [
+"Turmeric extract",
+"curcuma extract",
+"turmeric color"
+],
+"code": "E100",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of curcumin (E 100) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1679",
+"year": "2010"
+},
+"name": "Curcumin",
+"purpose": [
+"colour"
+]
+},
+"e100(i)": {
+"code": "E100(i)",
+"name": "E100(i)"
+},
+"e100(ii)": {
+"code": "E100(ii)",
+"name": "E100(ii)"
+},
+"e1000": {
+"code": "E1000",
+"name": "Cholic acid"
+},
+"e1001": {
+"code": "E1001",
+"name": "Choline salt"
+},
+"e1001(i)": {
+"code": "E1001(i)",
+"name": "Choline acetate"
+},
+"e1001(ii)": {
+"code": "E1001(ii)",
+"name": "Choline carbonate"
+},
+"e1001(iii)": {
+"code": "E1001(iii)",
+"name": "E1001(iii)"
+},
+"e1001(iv)": {
+"code": "E1001(iv)",
+"name": "Choline citrate"
+},
+"e1001(v)": {
+"code": "E1001(v)",
+"name": "Choline tartrate"
+},
+"e1001(vi)": {
+"code": "E1001(vi)",
+"name": "Choline lactate"
+},
+"e101": {
+"also": [
+"riboflavin color"
+],
+"code": "E101",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of riboflavin (E 101(i)) and riboflavin-5'-phosphate sodium (E 101(ii)) as food additives.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3357",
+"year": "2013"
+},
+"name": "Riboflavins",
+"purpose": [
+"colour"
+]
+},
+"e101(i)": {
+"also": [
+"Riboflavine",
+"Flavaxin",
+"Lactoflavine",
+"Lactoflavin"
+],
+"code": "E101(i)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of riboflavin (E 101(i)) and riboflavin-5'-phosphate sodium (E 101(ii)) as food additives.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3357",
+"year": "2013"
+},
+"name": "Riboflavin",
+"purpose": [
+"colour"
+]
+},
+"e101(ii)": {
+"also": [
+"phosphate lactoflavina"
+],
+"code": "E101(ii)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of riboflavin (E 101(i)) and riboflavin-5'-phosphate sodium (E 101(ii)) as food additives.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3357",
+"year": "2013"
+},
+"name": "Riboflavin-5′-phosphate",
+"purpose": [
+"colour"
+]
+},
+"e101(iii)": {
+"code": "E101(iii)",
+"name": "Riboflavin from Bacillus subtilis"
+},
+"e101(iv)": {
+"code": "E101(iv)",
+"name": "Riboflavin from Ashbya gossypii"
+},
+"e101a": {
+"code": "E101a",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of riboflavin (E 101(i)) and riboflavin-5'-phosphate sodium (E 101(ii)) as food additives.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3357",
+"year": "2013"
+},
+"name": "E101a",
+"purpose": [
+"colour"
+]
+},
+"e102": {
+"also": [
+"Yellow 5",
+"Yellow number 5",
+"Yellow no 5",
+"Yellow no5",
+"FD&C Yellow 5",
+"FD&C Yellow no 5",
+"FD&C Yellow no5",
+"FD and C Yellow no. 5",
+"FD and C Yellow 5",
+"Yellow 5 lake"
+],
+"code": "E102",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation Tartrazine (E 102)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2009.1331",
+"year": "2009"
+},
+"name": "Tartrazine",
+"purpose": [
+"colour"
+]
+},
+"e103": {
+"code": "E103",
+"name": "Alkannin"
+},
+"e104": {
+"also": [
+"Quinoline Yellow WS",
+"C.I. 47005",
+"Food Yellow 13"
+],
+"code": "E104",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of Quinoline Yellow (E 104) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2009.1329",
+"year": "2009"
+},
+"name": "Quinoline yellow",
+"purpose": [
+"colour"
+]
+},
+"e105": {
+"code": "E105",
+"name": "Fast Yellow AB"
+},
+"e106": {
+"code": "E106",
+"name": "flavin mononucleotide"
+},
+"e107": {
+"code": "E107",
+"name": "Yellow 2G"
+},
+"e110": {
+"also": [
+"CI Food Yellow 3",
+"Orange Yellow S",
+"FD&C Yellow 6",
+"FD & C Yellow No.6",
+"FD and C Yellow No. 6",
+"Yellow No.6",
+"Yellow 6",
+"FD and C Yellow 6",
+"C.I. 15985",
+"Yellow 6 lake",
+"Sunset Yellow"
+],
+"code": "E110",
+"efsa": {
+"title": "Reconsideration of the temporary ADI and refined exposure assessment for Sunset Yellow FCF (E110)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3765",
+"year": "2014"
+},
+"name": "Sunset yellow FCF",
+"purpose": [
+"colour"
+]
+},
+"e1100": {
+"also": [
+"amylase",
+"E-1100"
+],
+"code": "E1100",
+"name": "Alpha-Amylase"
+},
+"e1100(i)": {
+"code": "E1100(i)",
+"name": "E1100(i)"
+},
+"e1100(ii)": {
+"code": "E1100(ii)",
+"name": "E1100(ii)"
+},
+"e1100(iii)": {
+"code": "E1100(iii)",
+"name": "E1100(iii)"
+},
+"e1100(iv)": {
+"code": "E1100(iv)",
+"name": "alpha-Amylase from Bacillus megaterium expressed in Bacillus subtilis"
+},
+"e1100(v)": {
+"code": "E1100(v)",
+"name": "E1100(v)"
+},
+"e1100(vi)": {
+"code": "E1100(vi)",
+"name": "E1100(vi)"
+},
+"e1101": {
+"also": [
+"peptidase",
+"proteinase",
+"EC 3.4",
+"E-1101"
+],
+"code": "E1101",
+"name": "Protease",
+"purpose": [
+"stabiliser"
+]
+},
+"e1101(i)": {
+"code": "E1101(i)",
+"name": "E1101(i)"
+},
+"e1101(ii)": {
+"code": "E1101(ii)",
+"name": "E1101(ii)"
+},
+"e1101(iii)": {
+"code": "E1101(iii)",
+"name": "E1101(iii)"
+},
+"e1101(iv)": {
+"code": "E1101(iv)",
+"name": "E1101(iv)"
+},
+"e1101(v)": {
+"code": "E1101(v)",
+"name": "Protease from Streptomyces fradiae"
+},
+"e1101(vi)": {
+"code": "E1101(vi)",
+"name": "Proteases from Bacillus subtilis"
+},
+"e1102": {
+"code": "E1102",
+"name": "Glucose oxidase",
+"purpose": [
+"antioxidant"
+]
+},
+"e1103": {
+"code": "E1103",
+"name": "Invertase",
+"purpose": [
+"stabiliser"
+]
+},
+"e1104": {
+"code": "E1104",
+"name": "lipase"
+},
+"e1105": {
+"also": [
+"Lysozyme hydrochloride",
+"E-1105"
+],
+"code": "E1105",
+"name": "Lysozyme",
+"purpose": [
+"preservative"
+]
+},
+"e111": {
+"also": [
+"Alpha-naphthol",
+"Alpha-naphtol",
+"alpha-naphthol orange"
+],
+"code": "E111",
+"name": "Orange GGN"
+},
+"e120": {
+"also": [
+"carminic acid",
+"carmines",
+"Natural Red 4",
+"Cochineal Red"
+],
+"code": "E120",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of cochineal, carminic acid, carmines (E 120) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4288",
+"year": "2015"
+},
+"name": "Cochineal",
+"purpose": [
+"colour"
+]
+},
+"e1200": {
+"code": "E1200",
+"name": "Polydextrose",
+"purpose": [
+"humectant",
+"stabiliser",
+"thickener"
+]
+},
+"e1201": {
+"also": [
+"Povidone",
+"PVP"
+],
+"code": "E1201",
+"name": "Polyvinylpyrrolidone",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1202": {
+"also": [
+"Crospovidone",
+"Cross-linked polyvidone"
+],
+"code": "E1202",
+"name": "Polyvinylpolypyrrolidone",
+"purpose": [
+"stabiliser"
+]
+},
+"e1203": {
+"also": [
+"Vinyl alcohol polymer",
+"PVOH",
+"PVAl"
+],
+"code": "E1203",
+"name": "Polyvinyl alcohol",
+"purpose": [
+"thickener"
+]
+},
+"e1204": {
+"also": [
+"Linear"
+],
+"code": "E1204",
+"name": "Pullulan",
+"purpose": [
+"thickener"
+]
+},
+"e1205": {
+"code": "E1205",
+"efsa": {
+"title": "Safety of the proposed amendment of the specifications for basic methacrylate copolymer (E 1205) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4490",
+"year": "2016"
+},
+"name": "Basic methacrylate copolymer"
+},
+"e1206": {
+"code": "E1206",
+"name": "Neutral methacrylate copolymer"
+},
+"e1207": {
+"code": "E1207",
+"name": "Anionic methacrylate copolymer"
+},
+"e1208": {
+"code": "E1208",
+"name": "Polyvinylpyrrolidone-vinyl acetate copolymer"
+},
+"e1209": {
+"code": "E1209",
+"name": "Polyvinyl alcohol-polyethylene glycol-graft-co-polymer"
+},
+"e121": {
+"code": "E121",
+"name": "Citrus Red 2"
+},
+"e1210": {
+"code": "E1210",
+"name": "Carbomer"
+},
+"e122": {
+"also": [
+"carmoisine",
+"Food Red 3",
+"Brillantcarmoisin O",
+"Acid Red 14",
+"Azorubin S",
+"C.I. 14720"
+],
+"code": "E122",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluationof Azorubine/Carmoisine (E 122) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2009.1332",
+"year": "2009"
+},
+"name": "Azorubine",
+"purpose": [
+"colour"
+],
+"risk": "no"
+},
+"e123": {
+"also": [
+"FD&C Red 2"
+],
+"code": "E123",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of Amaranth (E 123) as a food additive",
+"url": "http://www.efsa.europa.eu/fr/efsajournal/doc/1649.pdf",
+"year": "2010"
+},
+"name": "Amaranth",
+"purpose": [
+"colour"
+],
+"risk": "no"
+},
+"e124": {
+"also": [
+"cochineal red a",
+"CI Food Red 7",
+"Brilliant Scarlet 4R",
+"Ponceau"
+],
+"code": "E124",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of Ponceau 4R (E 124) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2009.1328",
+"year": "2009"
+},
+"name": "Ponceau 4r",
+"purpose": [
+"colour"
+]
+},
+"e125": {
+"also": [
+"C.I. Food Red 1",
+"Ponceau SX",
+"FD&C Red No. 4",
+"C.I. 14700"
+],
+"code": "E125",
+"name": "Scarlet GN"
+},
+"e126": {
+"code": "E126",
+"name": "Ponceau 6R"
+},
+"e127": {
+"also": [
+"FD&C Red 3",
+"FD & C Red No.3",
+"Red No. 3",
+"FD&C Red no3",
+"FD and C Red 3",
+"Red 3",
+"Red 3 lake"
+],
+"code": "E127",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of Erythrosine (E 127) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2011.1854",
+"year": "2011"
+},
+"name": "Erythrosine",
+"purpose": [
+"colour"
+]
+},
+"e128": {
+"code": "E128",
+"efsa": {
+"title": "Opinion of the Scientific Panel on Food Additives, Flavourings, Processing Aids and Materials in Contact with Food on the food colour Red 2G (E128) based on a request from the Commission related to the re-evaluation of all permitted food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2007.515",
+"year": "2007"
+},
+"name": "Red 2G",
+"purpose": [
+"colour"
+]
+},
+"e129": {
+"also": [
+"Allura red ac",
+"Allura Red AC",
+"FD&C Red 40",
+"FD and C Red 40",
+"Red 40",
+"Red no40",
+"Red no. 40",
+"FD and C Red no. 40",
+"Food Red 17",
+"C.I. 16035",
+"Red 40 lake"
+],
+"code": "E129",
+"efsa": {
+"title": "Refined exposure assessment for Allura Red AC (E 129)",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2015.4007",
+"year": "2015"
+},
+"name": "Allura red",
+"purpose": [
+"colour"
+],
+"risk": "no"
+},
+"e130": {
+"also": [
+"Indanthrone blue",
+"indanthrene"
+],
+"code": "E130",
+"name": "Indanthrene blue RS"
+},
+"e131": {
+"also": [
+"Food Blue 5",
+"Sulphan Blue",
+"Acid Blue 3",
+"L-Blau 3",
+"C-Blau 20",
+"Patentblau V",
+"Sky Blue",
+"C.I. 42051"
+],
+"code": "E131",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of Patent Blue V (E 131) as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2013.2818",
+"year": "2013"
+},
+"name": "Patent blue v",
+"risk": "moderate"
+},
+"e132": {
+"also": [
+"indigo carmine",
+"FD&C Blue 2",
+"FD and C Blue 2",
+"C.I. Food Blue 2",
+"Blue 2 lake",
+"Blue 2"
+],
+"code": "E132",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of Indigo Carmine (E 132) as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2014.3768",
+"year": "2014"
+},
+"name": "Indigotine",
+"purpose": [
+"colour"
+],
+"risk": "no"
+},
+"e133": {
+"also": [
+"FD&C Blue 1",
+"FD and C Blue 1",
+"Blue 1",
+"fd&c blue no. 1",
+"Blue 1 lake"
+],
+"code": "E133",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of Brilliant Blue FCF (E 133) as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2010.1853",
+"year": "2010"
+},
+"name": "Brilliant blue FCF",
+"purpose": [
+"colour"
+],
+"risk": "moderate"
+},
+"e140": {
+"code": "E140",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of chlorophylls (E 140(i)) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4089",
+"year": "2015"
+},
+"name": "Chlorophylls and Chlorophyllins",
+"purpose": [
+"colour"
+]
+},
+"e140(i)": {
+"also": [
+"Magnesium Chlorophyll",
+"chlorophyll"
+],
+"code": "E140(i)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of chlorophylls (E 140(i)) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4089",
+"year": "2015"
+},
+"name": "Chlorophylls",
+"purpose": [
+"colour"
+]
+},
+"e140(ii)": {
+"also": [
+"CI Natural Green 5",
+"Sodium Chlorophyllin"
+],
+"code": "E140(ii)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of chlorophylls (E 140(i)) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4089",
+"year": "2015"
+},
+"name": "Chlorophyllins",
+"purpose": [
+"colour"
+]
+},
+"e1400": {
+"also": [
+"dextrine"
+],
+"code": "E1400",
+"name": "Dextrin",
+"purpose": [
+"carrier",
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1401": {
+"code": "E1401",
+"name": "Acid-treated modified starch",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1402": {
+"code": "E1402",
+"name": "Alkaline modified starch",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1403": {
+"code": "E1403",
+"name": "Bleached starch",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1404": {
+"code": "E1404",
+"name": "Oxidised starch",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1405": {
+"code": "E1405",
+"name": "Enzyme treated starch",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e141": {
+"also": [
+"Copper complexes of chlorophyll and chlorophyllins"
+],
+"code": "E141",
+"efsa": {
+"title": "Scientific Opinion on re-evaluation of copper complexes of chlorophylls (E 141(i)) and chlorophyllins (E 141(ii)) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4151",
+"year": "2015"
+},
+"name": "Copper complexes of chlorophylls and chlorophyllins",
+"purpose": [
+"colour"
+]
+},
+"e141(i)": {
+"also": [
+"Copper Chlorophyll"
+],
+"code": "E141(i)",
+"efsa": {
+"title": "Scientific Opinion on re-evaluation of copper complexes of chlorophylls (E 141(i)) and chlorophyllins (E 141(ii)) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4151",
+"year": "2015"
+},
+"name": "Copper complexes of chlorophylls",
+"purpose": [
+"colour"
+]
+},
+"e141(ii)": {
+"also": [
+"Sodium Copper Chlorophyllin",
+"Potassium Copper Chlorophyllin",
+"Copper Chlorophyllin"
+],
+"code": "E141(ii)",
+"efsa": {
+"title": "Scientific Opinion on re-evaluation of copper complexes of chlorophylls (E 141(i)) and chlorophyllins (E 141(ii)) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4151",
+"year": "2015"
+},
+"name": "Copper complexes of chlorophyllins",
+"purpose": [
+"colour"
+]
+},
+"e1410": {
+"code": "E1410",
+"name": "Monostarch phosphate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1411": {
+"code": "E1411",
+"name": "Distarch glycerol",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1412": {
+"code": "E1412",
+"name": "Distarch phosphate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1413": {
+"code": "E1413",
+"name": "Phosphated distarch phosphate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1414": {
+"code": "E1414",
+"name": "Acetylated distarch phosphate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e142": {
+"also": [
+"CI Food Green 4"
+],
+"code": "E142",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of Green S (E 142) as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2010.1851",
+"year": "2010"
+},
+"name": "Green s",
+"risk": "moderate"
+},
+"e1420": {
+"code": "E1420",
+"name": "Acetylated starch",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1421": {
+"also": [
+"Starch acetate esterified with vinyl acetate"
+],
+"code": "E1421",
+"name": "mono starch acetate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1422": {
+"code": "E1422",
+"name": "Acetylated distarch adipate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1423": {
+"code": "E1423",
+"name": "Acetylated distarch glycerol",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e143": {
+"also": [
+"Food green 3",
+"C.I. 42053",
+"Solid Green FCF",
+"Green 1724",
+"FD&C Green No. 3",
+"Green 3"
+],
+"code": "E143",
+"name": "Fast Green FCF",
+"purpose": [
+"colour"
+]
+},
+"e1430": {
+"code": "E1430",
+"name": "Distarch glycerine",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1440": {
+"code": "E1440",
+"name": "Hydroxypropyl starch",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1441": {
+"code": "E1441",
+"name": "Hydroxy propyl distarch glycerine",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1442": {
+"code": "E1442",
+"name": "Hydroxypropyl distarch phosphate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1443": {
+"code": "E1443",
+"name": "Hydroxy propyl distarch glycerol",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1450": {
+"code": "E1450",
+"name": "Starch sodium octenyl succinate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1451": {
+"code": "E1451",
+"name": "Acetylated oxidised starch",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e1452": {
+"code": "E1452",
+"name": "Starch aluminium octenyl succinate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e14xx": {
+"code": "E14XX",
+"name": "Modified Starch",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e150": {
+"code": "E150",
+"efsa": {
+"title": "Refined exposure assessment for caramel colours (E 150a, c, d)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2012.3030",
+"year": "2012"
+},
+"name": "Caramel"
+},
+"e1503": {
+"code": "E1503",
+"name": "Castor oil",
+"purpose": [
+"carrier",
+"emulsifier"
+]
+},
+"e1504": {
+"also": [
+"ethyl ethanoate"
+],
+"code": "E1504",
+"name": "ethyl acetate",
+"purpose": [
+"carrier"
+]
+},
+"e1505": {
+"also": [
+"triethyl 2-hydroxypropane-1\\"
+],
+"code": "E1505",
+"name": "Triethyl citrate",
+"purpose": [
+"carrier",
+"emulsifier",
+"sequestrant",
+"stabiliser"
+]
+},
+"e150a": {
+"also": [
+"caramel color",
+"caramel coloring"
+],
+"code": "E150a",
+"efsa": {
+"title": "Refined exposure assessment for caramel colours (E 150a, c, d)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2012.3030",
+"year": "2012"
+},
+"name": "Plain caramel",
+"purpose": [
+"colour"
+],
+"risk": "no"
+},
+"e150b": {
+"also": [
+"caramel E150b"
+],
+"code": "E150b",
+"efsa": {
+"title": "Scientific opinion on the re-evaluation of caramel colours (E 150 a,b,c,d) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2011.2004",
+"year": "2011"
+},
+"name": "Caustic sulphite caramel",
+"purpose": [
+"colour"
+],
+"risk": "no"
+},
+"e150c": {
+"also": [
+"baker's caramel",
+"confectioner's caramel",
+"beer caramel",
+"Caramel Color Ammonia",
+"Ammonia caramel"
+],
+"code": "E150c",
+"efsa": {
+"title": "Refined exposure assessment for caramel colours (E 150a, c, d)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2012.3030",
+"year": "2012"
+},
+"name": "Ammonia caramel",
+"purpose": [
+"colour"
+],
+"risk": "moderate"
+},
+"e150d": {
+"also": [
+"Sulfite ammonia caramel",
+"Caramel Colour Ammonium Sulphite Process",
+"Colour Sulphite Ammonia Caramel",
+"Sulfite ammonia caramel",
+"Colour E150d",
+"Food Colour 150d",
+"CAS 8028-89-5",
+"acid-proof caramel",
+"soft-drink caramel"
+],
+"code": "E150d",
+"efsa": {
+"title": "Refined exposure assessment for caramel colours (E 150a, c, d)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2012.3030",
+"year": "2012"
+},
+"name": "Sulphite ammonia caramel",
+"purpose": [
+"colour"
+],
+"risk": "no"
+},
+"e151": {
+"also": [
+"black pn",
+"C.I. 28440",
+"Brilliant Black PN",
+"Food Black 1",
+"Naphthol Black",
+"C.I. Food Brown 1",
+"Brilliant Black A"
+],
+"code": "E151",
+"efsa": {
+"title": "Refined exposure assessment for Brilliant Black BN (E 151)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.3960",
+"year": "2015"
+},
+"name": "Brilliant black bn",
+"purpose": [
+"colour"
+],
+"risk": "no"
+},
+"e1510": {
+"also": [
+"ethyl alcohol",
+"Methylcarbinol",
+"Ethyl hydroxide",
+"Ethyl hydrate"
+],
+"code": "E1510",
+"name": "Ethanol"
+},
+"e1517": {
+"code": "E1517",
+"name": "Glyceryl diacetate"
+},
+"e1518": {
+"also": [
+"Triacetin",
+"glycerin triacetate"
+],
+"code": "E1518",
+"name": "Glyceryl triacetate",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant"
+]
+},
+"e1519": {
+"also": [
+"Phenylcarbinol",
+"Phenylmethyl alcohol",
+"Benzenemethanol"
+],
+"code": "E1519",
+"name": "Benzyl alcohol"
+},
+"e152": {
+"also": [
+"Food Black 2",
+"carbon black"
+],
+"code": "E152",
+"name": "Black 7984"
+},
+"e1520": {
+"also": [
+"Propane-1\\",
+"Propan-1\\",
+"α-propylene glycol",
+"methyl ethyl glycol",
+"methylethylene glycol"
+],
+"code": "E1520",
+"efsa": {
+"title": "Re‐evaluation of propane‐1,2‐diol (E 1520) as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2018.5235",
+"year": "2018"
+},
+"name": "Propylene glycol",
+"purpose": [
+"emulsifier",
+"humectant"
+],
+"risk": "no"
+},
+"e1521": {
+"code": "E1521",
+"efsa": {
+"title": "Refined exposure assessment of polyethylene glycol (E 1521) from its use as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2018.5293",
+"year": "2018"
+},
+"name": "Polyethylene glycol"
+},
+"e153": {
+"code": "E153",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of vegetable carbon (E 153) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2012.2592",
+"year": "2012"
+},
+"name": "Vegetable carbon"
+},
+"e154": {
+"also": [
+"Kipper Brown"
+],
+"code": "E154",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluationof Brown FK (E 154) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1535",
+"year": "2010"
+},
+"name": "Brown FK"
+},
+"e155": {
+"also": [
+"Chocolate brown HT"
+],
+"code": "E155",
+"efsa": {
+"title": "Refined exposure assessment of Brown HT (E 155)",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2014.3719",
+"year": "2014"
+},
+"name": "Brown ht",
+"purpose": [
+"colour"
+],
+"risk": "high"
+},
+"e15x": {
+"code": "E15x",
+"name": "E15x"
+},
+"e160": {
+"code": "E160",
+"efsa": {
+"title": "Scientific Opinion on the reconsideration of the ADI and a refined exposure assessment of beta-apo-8'-carotenal (E 160e)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3492",
+"year": "2014"
+},
+"name": "Carotenoids"
+},
+"e160a": {
+"also": [
+"carotene color"
+],
+"code": "E160a",
+"efsa": {
+"title": "Safety of the proposed extension of use of synthetic Beta-carotene [E 160a(ii)] in foods for special medical purposes in young children",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4434",
+"year": "2016"
+},
+"name": "carotene",
+"purpose": [
+"colour"
+]
+},
+"e160a(i)": {
+"also": [
+"b-carotene",
+"beta-carotene color"
+],
+"code": "E160a(i)",
+"efsa": {
+"title": "Safety of the proposed extension of use of synthetic Beta-carotene [E 160a(ii)] in foods for special medical purposes in young children",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4434",
+"year": "2016"
+},
+"name": "Beta-carotene",
+"purpose": [
+"colour"
+]
+},
+"e160a(ii)": {
+"code": "E160a(ii)",
+"efsa": {
+"title": "Safety of the proposed extension of use of synthetic Beta-carotene [E 160a(ii)] in foods for special medical purposes in young children",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4434",
+"year": "2016"
+},
+"name": "Plant carotenes",
+"purpose": [
+"colour"
+]
+},
+"e160a(iii)": {
+"code": "E160a(iii)",
+"efsa": {
+"title": "Safety of the proposed extension of use of synthetic Beta-carotene [E 160a(ii)] in foods for special medical purposes in young children",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4434",
+"year": "2016"
+},
+"name": "Beta-carotene from blakeslea trispora",
+"purpose": [
+"colour"
+]
+},
+"e160a(iv)": {
+"code": "E160a(iv)",
+"efsa": {
+"title": "Safety of the proposed extension of use of synthetic Beta-carotene [E 160a(ii)] in foods for special medical purposes in young children",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4434",
+"year": "2016"
+},
+"name": "Algal carotenes",
+"purpose": [
+"colour"
+]
+},
+"e160b": {
+"also": [
+"roucou",
+"achiote",
+"Orlean",
+"Terre orellana",
+"L. Orange",
+"CI Natural Orange 4",
+"annatto color"
+],
+"code": "E160b",
+"efsa": {
+"title": "The safety of annatto extracts (E 160b) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4544",
+"year": "2016"
+},
+"name": "Annatto",
+"purpose": [
+"colour"
+]
+},
+"e160b(i)": {
+"also": [
+"Bixin"
+],
+"code": "E160b(i)",
+"name": "Annatto bixin",
+"purpose": [
+"colour"
+]
+},
+"e160b(ii)": {
+"also": [
+"Norbixin"
+],
+"code": "E160b(ii)",
+"name": "Annatto norbixin",
+"purpose": [
+"colour"
+]
+},
+"e160b(iii)": {
+"code": "E160b(iii)",
+"name": "Oil-extracted annatto"
+},
+"e160c": {
+"also": [
+"capsanthin",
+"capsorubin",
+"Paprika oleoresin",
+"oleoresin of paprika",
+"oleoresin paprika",
+"paprika color",
+"colored with paprika",
+"paprika oleoresin color",
+"oleoresin paprika color"
+],
+"code": "E160c",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of paprika extract (E 160c) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4320",
+"year": "2015"
+},
+"name": "Paprika extract",
+"purpose": [
+"colour"
+]
+},
+"e160c(i)": {
+"code": "E160c(i)",
+"name": "E160c(i)"
+},
+"e160c(ii)": {
+"code": "E160c(ii)",
+"name": "E160c(ii)"
+},
+"e160d": {
+"code": "E160d",
+"efsa": {
+"title": "Scientific Opinion on the reconsideration of the ADI and a refined exposure assessment of beta-apo-8'-carotenal (E 160e)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3492",
+"year": "2014"
+},
+"name": "Lycopene",
+"purpose": [
+"colour"
+]
+},
+"e160d(i)": {
+"also": [
+"synthetic"
+],
+"code": "E160d(i)",
+"name": "Lycopene\\"
+},
+"e160d(ii)": {
+"also": [
+"tomato"
+],
+"code": "E160d(ii)",
+"name": "Lycopene\\"
+},
+"e160d(iii)": {
+"also": [
+"Blakeslea trispora"
+],
+"code": "E160d(iii)",
+"name": "Lycopene\\"
+},
+"e160e": {
+"also": [
+"Apocarotenal",
+"Beta-apo-8'-carotenal",
+"C.I. Food orange 6",
+"E number 160E",
+"Trans-beta-apo-8'-carotenal",
+"C30H40O",
+"apo carotenal",
+"apocarotenal color"
+],
+"code": "E160e",
+"efsa": {
+"title": "Scientific Opinion on the reconsideration of the ADI and a refined exposure assessment of beta-apo-8'-carotenal (E 160e)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3492",
+"year": "2014"
+},
+"name": "Beta-apo-8′-carotenal (c30)",
+"purpose": [
+"colour"
+]
+},
+"e160f": {
+"also": [
+"Ethyl ester of beta-apo-8'-carotenic acid",
+"Food orange 7"
+],
+"code": "E160f",
+"efsa": {
+"title": "Scientific Opinion on the reconsideration of the ADI and a refined exposure assessment of beta-apo-8'-carotenal (E 160e)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3492",
+"year": "2014"
+},
+"name": "Ethyl ester of beta-apo-8'-carotenic acid (C 30)",
+"purpose": [
+"colour"
+]
+},
+"e161": {
+"code": "E161",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Xanthophylls"
+},
+"e161a": {
+"code": "E161a",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Flavoxanthin"
+},
+"e161b": {
+"also": [
+"Mixed Carotenoids",
+"Xanthophyll",
+"tagete extract"
+],
+"code": "E161b",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of lutein (E 161b) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1678",
+"year": "2010"
+},
+"name": "Lutein",
+"purpose": [
+"colour"
+]
+},
+"e161b(i)": {
+"code": "E161b(i)",
+"name": "Lutein from Tagetes erecta"
+},
+"e161b(ii)": {
+"code": "E161b(ii)",
+"name": "E161b(ii)"
+},
+"e161b(iii)": {
+"code": "E161b(iii)",
+"name": "Lutein esters from Tagetes erecta"
+},
+"e161c": {
+"also": [
+"Cryptoxanthin"
+],
+"code": "E161c",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Cryptoaxanthin"
+},
+"e161d": {
+"code": "E161d",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Rubixanthin"
+},
+"e161e": {
+"code": "E161e",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Violaxanthin"
+},
+"e161f": {
+"code": "E161f",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Rhodoxanthin"
+},
+"e161g": {
+"code": "E161g",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Canthaxanthin",
+"purpose": [
+"colour"
+]
+},
+"e161h": {
+"code": "E161h",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Zeaxanthin",
+"purpose": [
+"colour"
+]
+},
+"e161h(i)": {
+"also": [
+"synthetic"
+],
+"code": "E161h(i)",
+"name": "Zeaxanthin\\"
+},
+"e161h(ii)": {
+"code": "E161h(ii)",
+"name": "E161h(ii)"
+},
+"e161i": {
+"code": "E161i",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Citranaxanthin"
+},
+"e161j": {
+"code": "E161j",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of canthaxanthin (E 161 g) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1852",
+"year": "2010"
+},
+"name": "Astaxanthin"
+},
+"e162": {
+"also": [
+"betanin"
+],
+"code": "E162",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of beetroot red (E 162) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4318",
+"year": "2015"
+},
+"name": "Beetroot red",
+"purpose": [
+"colour"
+]
+},
+"e163": {
+"also": [
+"Anthocyanin"
+],
+"code": "E163",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of anthocyanins (E 163) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3145",
+"year": "2013"
+},
+"name": "Anthocyanins",
+"purpose": [
+"colour"
+]
+},
+"e163(ii)": {
+"code": "E163(ii)",
+"name": "E163(ii)"
+},
+"e163(iii)": {
+"code": "E163(iii)",
+"name": "E163(iii)"
+},
+"e163(iv)": {
+"code": "E163(iv)",
+"name": "E163(iv)"
+},
+"e163(ix)": {
+"code": "E163(ix)",
+"name": "E163(ix)"
+},
+"e163(v)": {
+"code": "E163(v)",
+"name": "E163(v)"
+},
+"e163(vi)": {
+"code": "E163(vi)",
+"name": "E163(vi)"
+},
+"e163(vii)": {
+"code": "E163(vii)",
+"name": "E163(vii)"
+},
+"e163(viii)": {
+"code": "E163(viii)",
+"name": "E163(viii)"
+},
+"e163(x)": {
+"code": "E163(x)",
+"name": "E163(x)"
+},
+"e163(xi)": {
+"code": "E163(xi)",
+"name": "E163(xi)"
+},
+"e163a": {
+"code": "E163a",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of anthocyanins (E 163) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3145",
+"year": "2013"
+},
+"name": "Cyanidin",
+"purpose": [
+"colour"
+]
+},
+"e163b": {
+"code": "E163b",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of anthocyanins (E 163) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3145",
+"year": "2013"
+},
+"name": "Delphinidin",
+"purpose": [
+"colour"
+]
+},
+"e163c": {
+"code": "E163c",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of anthocyanins (E 163) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3145",
+"year": "2013"
+},
+"name": "Malvidin",
+"purpose": [
+"colour"
+]
+},
+"e163d": {
+"code": "E163d",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of anthocyanins (E 163) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3145",
+"year": "2013"
+},
+"name": "Pelargonidin",
+"purpose": [
+"colour"
+]
+},
+"e163e": {
+"code": "E163e",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of anthocyanins (E 163) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3145",
+"year": "2013"
+},
+"name": "Peonidin",
+"purpose": [
+"colour"
+]
+},
+"e163f": {
+"code": "E163f",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of anthocyanins (E 163) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3145",
+"year": "2013"
+},
+"name": "Petunidin",
+"purpose": [
+"colour"
+]
+},
+"e164": {
+"also": [
+"Gardenia Yellow"
+],
+"code": "E164",
+"name": "saffron"
+},
+"e165": {
+"code": "E165",
+"name": "Gardenia Blue"
+},
+"e166": {
+"code": "E166",
+"name": "Sandalwood"
+},
+"e170": {
+"code": "E170",
+"name": "Calcium carbonates"
+},
+"e170(i)": {
+"also": [
+"CI Pigment White 18",
+"Chalk"
+],
+"code": "E170(i)",
+"efsa": {
+"title": "Scientific Opinion on re‐evaluation of calcium carbonate (E 170) as a food additive",
+"url": "http://www.efsa.europa.eu/fr/efsajournal/doc/2318.pdf",
+"year": "2011"
+},
+"name": "Calcium carbonate",
+"purpose": [
+"colour",
+"stabiliser"
+],
+"risk": "no"
+},
+"e170(ii)": {
+"also": [
+"Calcium bicarbonate",
+"Calcium acid carbonate"
+],
+"code": "E170(ii)",
+"name": "Calcium hydrogen carbonate"
+},
+"e171": {
+"also": [
+"titanium dioxide color"
+],
+"code": "E171",
+"efsa": {
+"title": "Re-evaluation of titanium dioxide (E 171) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4545",
+"year": "2016"
+},
+"name": "Titanium dioxide",
+"purpose": [
+"colour"
+]
+},
+"e172": {
+"code": "E172",
+"name": "Iron oxides and iron hydroxides",
+"purpose": [
+"colour"
+]
+},
+"e172(i)": {
+"code": "E172(i)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of iron oxides and hydroxides (E 172) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4317",
+"year": "2015"
+},
+"name": "Black iron oxide",
+"purpose": [
+"colour"
+]
+},
+"e172(ii)": {
+"also": [
+"iron(III) oxide",
+"ferric oxide"
+],
+"code": "E172(ii)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of iron oxides and hydroxides (E 172) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4317",
+"year": "2015"
+},
+"name": "Red iron oxide",
+"purpose": [
+"colour"
+]
+},
+"e172(iii)": {
+"code": "E172(iii)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of iron oxides and hydroxides (E 172) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4317",
+"year": "2015"
+},
+"name": "Yellow iron oxide",
+"purpose": [
+"colour"
+]
+},
+"e173": {
+"also": [
+"Aluminum",
+"element 13"
+],
+"code": "E173",
+"name": "Aluminium"
+},
+"e174": {
+"also": [
+"element 47"
+],
+"code": "E174",
+"efsa": {
+"title": "Scientific opinion on the re-evaluation of silver (E 174) as food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4364",
+"year": "2016"
+},
+"name": "Silver"
+},
+"e175": {
+"also": [
+"Pigment Metal 3",
+"element 79"
+],
+"code": "E175",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of gold (E 175) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4362",
+"year": "2016"
+},
+"name": "Gold"
+},
+"e180": {
+"also": [
+"CI Pigment Red 57",
+"Rubinpigment",
+"Pigment Rubine",
+"Lithol rubine bk"
+],
+"code": "E180",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of Litholrubine BK (E 180) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1586",
+"year": "2010"
+},
+"name": "Litholrubine bk"
+},
+"e181": {
+"code": "E181",
+"name": "Tannin",
+"purpose": [
+"colour",
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e182": {
+"code": "E182",
+"name": "Orcein"
+},
+"e200": {
+"code": "E200",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of sorbic acid (E 200), potassium sorbate (E 202) and calcium sorbate (E 203) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2015.4144",
+"year": "2015"
+},
+"name": "Sorbic acid",
+"purpose": [
+"preservative"
+],
+"risk": "high"
+},
+"e201": {
+"also": [
+"sodium (E\\",
+"E)-hexa-2\\"
+],
+"code": "E201",
+"name": "Sodium sorbate",
+"purpose": [
+"preservative"
+]
+},
+"e202": {
+"code": "E202",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of sorbic acid (E 200), potassium sorbate (E 202) and calcium sorbate (E 203) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2015.4144",
+"year": "2015"
+},
+"name": "Potassium sorbate",
+"purpose": [
+"preservative"
+],
+"risk": "high"
+},
+"e203": {
+"code": "E203",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sorbic acid (E 200), potassium sorbate (E 202) and calcium sorbate (E 203) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4144",
+"year": "2015"
+},
+"name": "Calcium sorbate",
+"purpose": [
+"preservative"
+]
+},
+"e209": {
+"code": "E209",
+"name": "Heptylparaben"
+},
+"e210": {
+"code": "E210",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of benzoic acid (E 210), sodium benzoate (E 211), potassium benzoate (E 212) and calcium benzoate (E 213) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4433",
+"year": "2016"
+},
+"name": "Benzoic acid",
+"purpose": [
+"preservative"
+],
+"risk": "high"
+},
+"e211": {
+"code": "E211",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of benzoic acid (E 210), sodium benzoate (E 211), potassium benzoate (E 212) and calcium benzoate (E 213) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4433",
+"year": "2016"
+},
+"name": "Sodium benzoate",
+"purpose": [
+"preservative"
+],
+"risk": "high"
+},
+"e212": {
+"code": "E212",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of benzoic acid (E 210), sodium benzoate (E 211), potassium benzoate (E 212) and calcium benzoate (E 213) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4433",
+"year": "2016"
+},
+"name": "Potassium benzoate",
+"purpose": [
+"preservative"
+],
+"risk": "high"
+},
+"e213": {
+"code": "E213",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of benzoic acid (E 210), sodium benzoate (E 211), potassium benzoate (E 212) and calcium benzoate (E 213) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4433",
+"year": "2016"
+},
+"name": "Calcium benzoate",
+"purpose": [
+"preservative"
+],
+"risk": "high"
+},
+"e214": {
+"also": [
+"Ethylparaben",
+"ethyl para-hydroxybenzoate"
+],
+"code": "E214",
+"efsa": {
+"title": "Opinion of the Scientific Panel on Food Additives, Flavourings, Processing Aids and Materials in Contact with Food on a Request from the Commission related to para hydroxybenzoates (E 214-219)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2004.83",
+"year": "2004"
+},
+"name": "Ethyl p-hydroxybenzoate",
+"purpose": [
+"preservative"
+]
+},
+"e215": {
+"also": [
+"Sodium ethyl p-hydroxybenzoate"
+],
+"code": "E215",
+"name": "Sodium ethyl p-hydroxybenzoate"
+},
+"e216": {
+"also": [
+"Sodium Salt of Propyl-p-hydroxy Benzoic Acid",
+"Propylparaben",
+"propyl paraben"
+],
+"code": "E216",
+"name": "Propyl para-hydroxybenzoate"
+},
+"e217": {
+"code": "E217",
+"name": "Sodium propyl para-hydroxybenzoate"
+},
+"e218": {
+"also": [
+"Methylparaben",
+"methyl 4-hydroxybenzoate",
+"methyl paraben"
+],
+"code": "E218",
+"name": "Methyl p-hydroxybenzoate",
+"purpose": [
+"preservative"
+]
+},
+"e219": {
+"also": [
+"sodium methylparaben"
+],
+"code": "E219",
+"name": "Sodium methyl p-hydroxybenzoate"
+},
+"e220": {
+"also": [
+"Sulfur dioxide"
+],
+"code": "E220",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sulfur dioxide (E 220), sodium sulfite (E 221), sodium bisulfite (E 222), sodium metabisulfite (E 223), potassium metabisulfite (E 224), calcium sulfite (E 226), calcium bisulfite (E 227) and potassium bisulfite (E 228) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4438",
+"year": "2016"
+},
+"name": "Sulphur dioxide",
+"purpose": [
+"antioxidant",
+"preservative"
+],
+"risk": "high"
+},
+"e221": {
+"also": [
+"Sodium sulfite"
+],
+"code": "E221",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sulfur dioxide (E 220), sodium sulfite (E 221), sodium bisulfite (E 222), sodium metabisulfite (E 223), potassium metabisulfite (E 224), calcium sulfite (E 226), calcium bisulfite (E 227) and potassium bisulfite (E 228) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4438",
+"year": "2016"
+},
+"name": "Sodium sulphite",
+"purpose": [
+"antioxidant",
+"preservative"
+],
+"risk": "high"
+},
+"e222": {
+"also": [
+"Sodium bisulfite"
+],
+"code": "E222",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sulfur dioxide (E 220), sodium sulfite (E 221), sodium bisulfite (E 222), sodium metabisulfite (E 223), potassium metabisulfite (E 224), calcium sulfite (E 226), calcium bisulfite (E 227) and potassium bisulfite (E 228) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4438",
+"year": "2016"
+},
+"name": "Sodium bisulphite",
+"purpose": [
+"antioxidant",
+"preservative"
+],
+"risk": "high"
+},
+"e223": {
+"also": [
+"Pyrosulphite",
+"Sodium metabisulfite",
+"Pyrosulfite"
+],
+"code": "E223",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sulfur dioxide (E 220), sodium sulfite (E 221), sodium bisulfite (E 222), sodium metabisulfite (E 223), potassium metabisulfite (E 224), calcium sulfite (E 226), calcium bisulfite (E 227) and potassium bisulfite (E 228) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4438",
+"year": "2016"
+},
+"name": "Sodium metabisulphite",
+"purpose": [
+"antioxidant",
+"preservative"
+],
+"risk": "high"
+},
+"e224": {
+"also": [
+"Potassium metabisulfite"
+],
+"code": "E224",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sulfur dioxide (E 220), sodium sulfite (E 221), sodium bisulfite (E 222), sodium metabisulfite (E 223), potassium metabisulfite (E 224), calcium sulfite (E 226), calcium bisulfite (E 227) and potassium bisulfite (E 228) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4438",
+"year": "2016"
+},
+"name": "Potassium metabisulphite",
+"purpose": [
+"antioxidant",
+"preservative"
+],
+"risk": "high"
+},
+"e225": {
+"also": [
+"Calcium Disulfite",
+"Calcium Pyrosulphite",
+"Calcium Pyrosulfite",
+"Potassium sulfite",
+"Potassium sulphite"
+],
+"code": "E225",
+"name": "Calcium Disulphite",
+"purpose": [
+"antioxidant",
+"preservative"
+]
+},
+"e226": {
+"also": [
+"Calcium sulfite"
+],
+"code": "E226",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sulfur dioxide (E 220), sodium sulfite (E 221), sodium bisulfite (E 222), sodium metabisulfite (E 223), potassium metabisulfite (E 224), calcium sulfite (E 226), calcium bisulfite (E 227) and potassium bisulfite (E 228) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4438",
+"year": "2016"
+},
+"name": "Calcium sulphite",
+"risk": "high"
+},
+"e227": {
+"also": [
+"Calcium bisulfite"
+],
+"code": "E227",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sulfur dioxide (E 220), sodium sulfite (E 221), sodium bisulfite (E 222), sodium metabisulfite (E 223), potassium metabisulfite (E 224), calcium sulfite (E 226), calcium bisulfite (E 227) and potassium bisulfite (E 228) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4438",
+"year": "2016"
+},
+"name": "Calcium bisulphite",
+"risk": "high"
+},
+"e228": {
+"also": [
+"Potassium bisulfite"
+],
+"code": "E228",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sulfur dioxide (E 220), sodium sulfite (E 221), sodium bisulfite (E 222), sodium metabisulfite (E 223), potassium metabisulfite (E 224), calcium sulfite (E 226), calcium bisulfite (E 227) and potassium bisulfite (E 228) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4438",
+"year": "2016"
+},
+"name": "Potassium bisulphite",
+"risk": "high"
+},
+"e230": {
+"also": [
+"diphenyl",
+"(C6H5)2"
+],
+"code": "E230",
+"name": "Biphenyl",
+"purpose": [
+"preservative"
+]
+},
+"e231": {
+"code": "E231",
+"name": "Orthophenyl phenol",
+"purpose": [
+"preservative"
+]
+},
+"e232": {
+"code": "E232",
+"name": "Sodium orthophenyl phenol",
+"purpose": [
+"preservative"
+]
+},
+"e233": {
+"code": "E233",
+"name": "Thiabendazole"
+},
+"e234": {
+"code": "E234",
+"efsa": {
+"title": "Opinion of the Scientific Panel on Food Additives, Flavourings, Processing Aids and Materials in Contact with Food on a request from the Commission related to The use of nisin (E 234) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2006.314",
+"year": "2006"
+},
+"name": "Nisin",
+"purpose": [
+"preservative"
+]
+},
+"e235": {
+"also": [
+"Pimaracin"
+],
+"code": "E235",
+"efsa": {
+"title": "Scientific Opinion on the use of natamycin (E 235) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2009.1412",
+"year": "2009"
+},
+"name": "Natamycin",
+"purpose": [
+"preservative"
+]
+},
+"e236": {
+"also": [
+"methanoic acid"
+],
+"code": "E236",
+"name": "Formic acid"
+},
+"e237": {
+"also": [
+"Sodium formate"
+],
+"code": "E237",
+"name": "Sodium formiate"
+},
+"e238": {
+"also": [
+"calcium formate"
+],
+"code": "E238",
+"name": "Calcium formiate"
+},
+"e239": {
+"also": [
+"Hexamine",
+"hexamethylenetetramine"
+],
+"code": "E239",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of hexamethylene tetramine (E 239) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3696",
+"year": "2014"
+},
+"name": "Hexamethylene tetramine",
+"purpose": [
+"preservative"
+]
+},
+"e240": {
+"also": [
+"methanal"
+],
+"code": "E240",
+"name": "Formaldehyde"
+},
+"e241": {
+"code": "E241",
+"name": "Gum Guaicum"
+},
+"e242": {
+"also": [
+"DMDC",
+"methoxycarbonyl methyl carbonate",
+"dicarbonic acid dimethyl ester",
+"Velcorin"
+],
+"code": "E242",
+"efsa": {
+"title": "Scientific opinion on the re-evaluation of dimethyl dicarbonate (DMDC, E 242) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4319",
+"year": "2015"
+},
+"name": "Dimethyl dicarbonate",
+"purpose": [
+"preservative"
+]
+},
+"e243": {
+"code": "E243",
+"efsa": {
+"title": "Safety of ethyl lauroyl arginate (E 243) as a food additive in the light of the new information provided and the proposed extension of use",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5621",
+"year": "2019"
+},
+"name": "Ethyl lauroyl arginate",
+"purpose": [
+"preservative"
+]
+},
+"e246": {
+"code": "E246",
+"name": "Glycolipids"
+},
+"e249": {
+"code": "E249",
+"name": "Potassium nitrite",
+"purpose": [
+"preservative"
+]
+},
+"e250": {
+"also": [
+"NaNO2"
+],
+"code": "E250",
+"efsa": {
+"title": "Re-evaluation of potassium nitrite (E 249) and sodium nitrite (E 250) as food additives",
+"url": "https://zenodo.org/record/1252752/files/EFSAOutputs_KJ_2018.xlsx",
+"year": "2017"
+},
+"name": "Sodium nitrite",
+"purpose": [
+"preservative"
+],
+"risk": "high"
+},
+"e251": {
+"code": "E251",
+"efsa": {
+"title": "Re‐evaluation of sodium nitrate (E 251) and potassium nitrate (E 252) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2017.4787",
+"year": "2017"
+},
+"name": "Sodium nitrate",
+"purpose": [
+"preservative"
+],
+"risk": "high"
+},
+"e252": {
+"code": "E252",
+"efsa": {
+"title": "Re‐evaluation of sodium nitrate (E 251) and potassium nitrate (E 252) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2017.4787",
+"year": "2017"
+},
+"name": "Potassium nitrate",
+"purpose": [
+"preservative"
+],
+"risk": "high"
+},
+"e260": {
+"also": [
+"ethanoic acid"
+],
+"code": "E260",
+"name": "Acetic acid",
+"purpose": [
+"preservative"
+]
+},
+"e261": {
+"also": [
+"potassium acetate"
+],
+"code": "E261",
+"name": "Potassium acetates",
+"purpose": [
+"preservative"
+]
+},
+"e261(i)": {
+"code": "E261(i)",
+"name": "E261(i)"
+},
+"e261(ii)": {
+"code": "E261(ii)",
+"name": "Potassium diacetate"
+},
+"e262": {
+"code": "E262",
+"name": "Sodium acetates",
+"purpose": [
+"preservative",
+"sequestrant"
+]
+},
+"e262(i)": {
+"code": "E262(i)",
+"name": "Sodium acetate",
+"purpose": [
+"preservative",
+"sequestrant"
+]
+},
+"e262(ii)": {
+"code": "E262(ii)",
+"name": "Sodium diacetate",
+"purpose": [
+"preservative",
+"sequestrant"
+]
+},
+"e263": {
+"code": "E263",
+"name": "Calcium acetate",
+"purpose": [
+"preservative",
+"stabiliser"
+]
+},
+"e264": {
+"code": "E264",
+"name": "Ammonium acetate"
+},
+"e265": {
+"code": "E265",
+"name": "Dehydroacetic acid"
+},
+"e266": {
+"code": "E266",
+"name": "Sodium dehydroacetate"
+},
+"e267": {
+"code": "E267",
+"name": "Buffered vinegar"
+},
+"e270": {
+"also": [
+"milk acid"
+],
+"code": "E270",
+"name": "Lactic acid"
+},
+"e280": {
+"also": [
+"Propionic acid",
+"Propanoic acid",
+"CH3CH2COOH"
+],
+"code": "E280",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of propionic acid (E 280), sodium propionate (E 281), calcium propionate (E 282) and potassium propionate (E 283) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3779",
+"year": "2014"
+},
+"name": "Propionic acid",
+"purpose": [
+"preservative"
+]
+},
+"e281": {
+"code": "E281",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of propionic acid (E 280), sodium propionate (E 281), calcium propionate (E 282) and potassium propionate (E 283) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3779",
+"year": "2014"
+},
+"name": "Sodium propionate",
+"purpose": [
+"preservative"
+]
+},
+"e282": {
+"also": [
+"calcium propanoate",
+"cal. pro.",
+"cal.pro."
+],
+"code": "E282",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of propionic acid (E 280), sodium propionate (E 281), calcium propionate (E 282) and potassium propionate (E 283) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3779",
+"year": "2014"
+},
+"name": "calcium propionate",
+"purpose": [
+"preservative"
+]
+},
+"e283": {
+"also": [
+"Potassium propionate",
+"Potassium propanoate"
+],
+"code": "E283",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of propionic acid (E 280), sodium propionate (E 281), calcium propionate (E 282) and potassium propionate (E 283) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3779",
+"year": "2014"
+},
+"name": "Potassium propionate",
+"purpose": [
+"preservative"
+]
+},
+"e284": {
+"also": [
+"Boracic acid",
+"Orthoboric acid"
+],
+"code": "E284",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of boric acid (E 284) and sodium tetraborate (borax) (E 285) as food additives.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3407",
+"year": "2013"
+},
+"name": "Boric acid"
+},
+"e285": {
+"also": [
+"borax",
+"sodium borate",
+"sodium tetraborate",
+"disodium tetraborate"
+],
+"code": "E285",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of boric acid (E 284) and sodium tetraborate (borax) (E 285) as food additives.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3407",
+"year": "2013"
+},
+"name": "Sodium tetraborate (borax)"
+},
+"e290": {
+"also": [
+"Carbonic acid gas"
+],
+"code": "E290",
+"name": "Carbon dioxide",
+"purpose": [
+"preservative",
+"propellent gas"
+]
+},
+"e296": {
+"also": [
+"hydroxybutanedioic acid",
+"l-malic acid"
+],
+"code": "E296",
+"name": "Malic acid"
+},
+"e297": {
+"also": [
+"trans-Butenedioic acid"
+],
+"code": "E297",
+"name": "Fumaric acid"
+},
+"e300": {
+"also": [
+"l-ascorbic acid",
+"Synonyms L-xylo-Ascorbic acid"
+],
+"code": "E300",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of ascorbic acid (E 300), sodium ascorbate (E 301) and calcium ascorbate (E 302) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2015.4087",
+"year": "2015"
+},
+"name": "Ascorbic acid",
+"purpose": [
+"antioxidant",
+"sequestrant"
+]
+},
+"e301": {
+"also": [
+"Sodium L-ascorbate"
+],
+"code": "E301",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of ascorbic acid (E 300), sodium ascorbate (E 301) and calcium ascorbate (E 302) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2015.4087",
+"year": "2015"
+},
+"name": "Sodium ascorbate",
+"purpose": [
+"antioxidant"
+]
+},
+"e302": {
+"code": "E302",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of ascorbic acid (E 300), sodium ascorbate (E 301) and calcium ascorbate (E 302) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2015.4087",
+"year": "2015"
+},
+"name": "Calcium ascorbate",
+"purpose": [
+"antioxidant"
+]
+},
+"e303": {
+"code": "E303",
+"name": "Potassium ascorbate"
+},
+"e304": {
+"also": [
+"ascorbic acid esters of fatty acid"
+],
+"code": "E304",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of ascorbyl palmitate (E 304(i)) and ascorbyl stearate (E 304(ii)) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4289",
+"year": "2015"
+},
+"name": "Fatty acid esters of ascorbic acid",
+"purpose": [
+"antioxidant"
+]
+},
+"e304(i)": {
+"also": [
+"L-Ascorbyl Palmitate"
+],
+"code": "E304(i)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of ascorbyl palmitate (E 304(i)) and ascorbyl stearate (E 304(ii)) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4289",
+"year": "2015"
+},
+"name": "Ascorbyl palmitate",
+"purpose": [
+"antioxidant"
+]
+},
+"e304(ii)": {
+"code": "E304(ii)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of ascorbyl palmitate (E 304(i)) and ascorbyl stearate (E 304(ii)) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4289",
+"year": "2015"
+},
+"name": "Ascorbyl stearate",
+"purpose": [
+"antioxidant"
+]
+},
+"e306": {
+"also": [
+"Tocopherols",
+"natural tocopherols",
+"mixed tocopherols",
+"natural mixed tocopherols"
+],
+"code": "E306",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of tocopherol-rich extract (E 306), alpha-tocopherol (E 307), gamma-tocopherol (E 308) and delta-tocopherol (E 309) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4247",
+"year": "2015"
+},
+"name": "Tocopherol-rich extract"
+},
+"e307": {
+"code": "E307",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of tocopherol-rich extract (E 306), alpha-tocopherol (E 307), gamma-tocopherol (E 308) and delta-tocopherol (E 309) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4247",
+"year": "2015"
+},
+"name": "Alpha-tocopherol"
+},
+"e307a": {
+"code": "E307a",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of tocopherol-rich extract (E 306), alpha-tocopherol (E 307), gamma-tocopherol (E 308) and delta-tocopherol (E 309) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4247",
+"year": "2015"
+},
+"name": "D-Alpha-tocopherol",
+"purpose": [
+"antioxidant"
+]
+},
+"e307b": {
+"code": "E307b",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of tocopherol-rich extract (E 306), alpha-tocopherol (E 307), gamma-tocopherol (E 308) and delta-tocopherol (E 309) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4247",
+"year": "2015"
+},
+"name": "concentrated tocopherol",
+"purpose": [
+"antioxidant"
+]
+},
+"e307c": {
+"code": "E307c",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of tocopherol-rich extract (E 306), alpha-tocopherol (E 307), gamma-tocopherol (E 308) and delta-tocopherol (E 309) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4247",
+"year": "2015"
+},
+"name": "DL-Alpha-tocopherol",
+"purpose": [
+"antioxidant"
+]
+},
+"e308": {
+"also": [
+"gamma-Tocopherol"
+],
+"code": "E308",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of tocopherol-rich extract (E 306), alpha-tocopherol (E 307), gamma-tocopherol (E 308) and delta-tocopherol (E 309) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4247",
+"year": "2015"
+},
+"name": "Gamme-tocopherol"
+},
+"e309": {
+"also": [
+"δ-tocopherol"
+],
+"code": "E309",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of tocopherol-rich extract (E 306), alpha-tocopherol (E 307), gamma-tocopherol (E 308) and delta-tocopherol (E 309) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4247",
+"year": "2015"
+},
+"name": "Delta-tocopherol"
+},
+"e310": {
+"also": [
+"Propyl gallate",
+"Propyl ester of gallic acid"
+],
+"code": "E310",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of propyl gallate (E 310) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3642",
+"year": "2014"
+},
+"name": "Propyl gallate",
+"purpose": [
+"antioxidant"
+]
+},
+"e311": {
+"also": [
+"Octyl gallate",
+"Octyl ester of gallic acid"
+],
+"code": "E311",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of octyl gallate (E 311) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4248",
+"year": "2015"
+},
+"name": "Octyl gallate"
+},
+"e312": {
+"code": "E312",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of dodecyl gallate (E 312) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4086",
+"year": "2015"
+},
+"name": "Dodecyl gallate"
+},
+"e313": {
+"code": "E313",
+"name": "Ethyl gallate"
+},
+"e314": {
+"code": "E314",
+"name": "Guaiacum",
+"purpose": [
+"antioxidant"
+]
+},
+"e315": {
+"also": [
+"Isoascorbic acid"
+],
+"code": "E315",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of erythorbic acid (E 315) and sodium erythorbate (E 316) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2016.4360",
+"year": "2016"
+},
+"name": "Erythorbic acid",
+"purpose": [
+"antioxidant"
+],
+"risk": "no"
+},
+"e316": {
+"code": "E316",
+"efsa": {
+"title": "Scientific Opinion on the re‐evaluation of erythorbic acid (E 315) and sodium erythorbate (E 316) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2016.4360",
+"year": "2016"
+},
+"name": "sodium erythorbate",
+"purpose": [
+"antioxidant"
+],
+"risk": "no"
+},
+"e317": {
+"code": "E317",
+"name": "Erythorbin acid"
+},
+"e318": {
+"code": "E318",
+"name": "Calcium erythorbin"
+},
+"e319": {
+"also": [
+"Tert-butyl-1\\",
+"Butylhydroxinon",
+"TBHQ",
+"Tert-Butylhydroquinone",
+"tertiary butylhydroquinone"
+],
+"code": "E319",
+"efsa": {
+"title": "Statement on the refined exposure assessment of tertiary-butyl hydroquinone (E 319)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4363",
+"year": "2016"
+},
+"name": "Tertiary-butylhydroquinone (tbhq)",
+"purpose": [
+"antioxidant"
+]
+},
+"e320": {
+"also": [
+"Butylated hydroxyanisole",
+"BHA"
+],
+"code": "E320",
+"efsa": {
+"title": "Statement on the safety assessment of the exposure to butylated ydroxyanisole E 320 (BHA) by applying a new exposure assessment methodology",
+"url": "http://dx.doi.org/10.2903/j.efsa.2012.2759",
+"year": "2012"
+},
+"name": "Butylated hydroxyanisole (bha)",
+"purpose": [
+"antioxidant"
+]
+},
+"e321": {
+"also": [
+"BHT",
+"Butylated hydroxytoluene",
+"bht added to preserve freshness"
+],
+"code": "E321",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of butylated hydroxytoluene BHT (E 321) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2012.2588",
+"year": "2012"
+},
+"name": "Butylated hydroxytoluene",
+"purpose": [
+"antioxidant"
+]
+},
+"e322": {
+"also": [
+"Phosphatides"
+],
+"code": "E322",
+"name": "Lecithins",
+"purpose": [
+"antioxidant",
+"emulsifier"
+]
+},
+"e322(i)": {
+"code": "E322(i)",
+"name": "Lecithin",
+"purpose": [
+"antioxidant",
+"emulsifier"
+]
+},
+"e322(ii)": {
+"code": "E322(ii)",
+"name": "Partially hydrolyzed lecithin",
+"purpose": [
+"antioxidant",
+"emulsifier"
+]
+},
+"e322(iii)": {
+"also": [
+"hydroxylated"
+],
+"code": "E322(iii)",
+"name": "Lecithin\\"
+},
+"e322a": {
+"code": "E322a",
+"name": "Oat lecithin"
+},
+"e323": {
+"code": "E323",
+"name": "Anoxomer"
+},
+"e324": {
+"code": "E324",
+"name": "Ethoxyquin"
+},
+"e325": {
+"code": "E325",
+"name": "sodium lactate",
+"purpose": [
+"antioxidant",
+"emulsifier",
+"humectant",
+"thickener"
+]
+},
+"e326": {
+"code": "E326",
+"name": "potassium lactate",
+"purpose": [
+"antioxidant",
+"emulsifier",
+"humectant"
+]
+},
+"e327": {
+"code": "E327",
+"name": "calcium lactate",
+"purpose": [
+"thickener"
+]
+},
+"e328": {
+"code": "E328",
+"name": "ammonium lactate"
+},
+"e329": {
+"code": "E329",
+"name": "Magnesium lactate"
+},
+"e330": {
+"code": "E330",
+"efsa": {
+"title": "Scientific Opinion on the safety evaluation of the active substances citric acid (E330) and sodium hydrogen carbonate (E500ii), used as carbon dioxide generators, together with liquid absorbers cellulose and polyacrylic acid sodium salt crosslinked, in active food contact materials.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3152",
+"year": "2013"
+},
+"name": "Citric acid",
+"purpose": [
+"antioxidant",
+"sequestrant"
+]
+},
+"e331": {
+"code": "E331",
+"name": "Sodium citrates",
+"purpose": [
+"emulsifier",
+"sequestrant",
+"stabiliser"
+]
+},
+"e331(i)": {
+"code": "E331(i)",
+"name": "Monosodium citrate",
+"purpose": [
+"emulsifier",
+"sequestrant",
+"stabiliser"
+]
+},
+"e331(ii)": {
+"code": "E331(ii)",
+"name": "Disodium citrate",
+"purpose": [
+"emulsifier",
+"sequestrant",
+"stabiliser"
+]
+},
+"e331(iii)": {
+"also": [
+"tri sodium citrate",
+"tri-sodium citrate"
+],
+"code": "E331(iii)",
+"name": "Trisodium citrate"
+},
+"e332": {
+"code": "E332",
+"name": "Potassium citrates",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e332(i)": {
+"code": "E332(i)",
+"name": "Monopotassium citrate",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e332(ii)": {
+"also": [
+"tri-potassium citrate",
+"tri potassium citrate",
+"potassium citrate"
+],
+"code": "E332(ii)",
+"name": "Tripotassium citrate",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e333": {
+"also": [
+"Calcium citrate",
+"Calcium salts of citric acid"
+],
+"code": "E333",
+"name": "Calcium citrates",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e333(i)": {
+"code": "E333(i)",
+"name": "Monocalcium citrate",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e333(ii)": {
+"code": "E333(ii)",
+"name": "Dicalcium citrate",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e333(iii)": {
+"also": [
+"tri-calciumcitrate"
+],
+"code": "E333(iii)",
+"name": "Tricalcium citrate",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e334": {
+"also": [
+"tartaric acid",
+"threaric acid",
+"racemic acid",
+"uvic acid",
+"paratartaric acid"
+],
+"code": "E334",
+"name": "L(+)-tartaric acid",
+"purpose": [
+"antioxidant",
+"sequestrant"
+]
+},
+"e335": {
+"code": "E335",
+"name": "Sodium tartrates",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e335(i)": {
+"code": "E335(i)",
+"name": "Monosodium tartrate",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e335(ii)": {
+"code": "E335(ii)",
+"name": "Disodium tartrate",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e336": {
+"code": "E336",
+"name": "Potassium tartrates"
+},
+"e336(i)": {
+"also": [
+"monopotassic tartrate",
+"Potassium bitartrate",
+"potassium hydrogen tartrate",
+"cream of tartar"
+],
+"code": "E336(i)",
+"name": "Monopotassium tartrate"
+},
+"e336(ii)": {
+"also": [
+"dipotassic tartrate",
+"Potassium tartrate"
+],
+"code": "E336(ii)",
+"name": "Dipotassium tartrate"
+},
+"e337": {
+"code": "E337",
+"name": "Potassium sodium tartrate",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e338": {
+"also": [
+"Orthophosphoric acid",
+"phosphoric(V) acid"
+],
+"code": "E338",
+"efsa": {
+"title": "Re‐evaluation of phosphoric acid–phosphates – di‐, tri‐ and polyphosphates (E 338–341, E 343, E 450–452) as food additives and the safety of proposed extension of use",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5674",
+"year": "2019"
+},
+"name": "Phosphoric acid",
+"purpose": [
+"antioxidant",
+"sequestrant"
+],
+"risk": "high"
+},
+"e339": {
+"also": [
+"sodium phosphate"
+],
+"code": "E339",
+"efsa": {
+"title": "Re‐evaluation of phosphoric acid–phosphates – di‐, tri‐ and polyphosphates (E 338–341, E 343, E 450–452) as food additives and the safety of proposed extension of use",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5674",
+"year": "2019"
+},
+"name": "Sodium phosphates",
+"purpose": [
+"emulsifier",
+"humectant",
+"preservative",
+"sequestrant",
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e339(i)": {
+"also": [
+"Monosodium monophosphate",
+"Acid monosodium monophosphate",
+"Monosodium orthophosphate",
+"Monobasic sodium phosphate"
+],
+"code": "E339(i)",
+"name": "Monosodium phosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"preservative",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e339(ii)": {
+"also": [
+"Disodium monophosphate",
+"Secondary sodium phosphate"
+],
+"code": "E339(ii)",
+"name": "Disodium phosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"preservative",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e339(iii)": {
+"also": [
+"Tribasic sodium phosphate"
+],
+"code": "E339(iii)",
+"name": "Trisodium phosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"preservative",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e340": {
+"also": [
+"potassium phosphate",
+"E-340"
+],
+"code": "E340",
+"efsa": {
+"title": "Re‐evaluation of phosphoric acid–phosphates – di‐, tri‐ and polyphosphates (E 338–341, E 343, E 450–452) as food additives and the safety of proposed extension of use",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5674",
+"year": "2019"
+},
+"name": "Potassium phosphates",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e340(i)": {
+"also": [
+"Monobasic potassium phosphate",
+"Monopotassium monophosphate",
+"E-340i"
+],
+"code": "E340(i)",
+"name": "Monopotassium phosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e340(ii)": {
+"also": [
+"Dipotassium monophosphate",
+"Secondary potassium phosphate",
+"Dipotassium orthophosphate",
+"E-340ii"
+],
+"code": "E340(ii)",
+"name": "Dipotassium phosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e340(iii)": {
+"also": [
+"tripotassium phosphate",
+"E-340iii",
+"Tribasic potassium phosphate"
+],
+"code": "E340(iii)",
+"name": "Tripotassium phosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e341": {
+"also": [
+"calcium phosphate",
+"calcium phosphates",
+"E-341"
+],
+"code": "E341",
+"efsa": {
+"title": "Re‐evaluation of phosphoric acid–phosphates – di‐, tri‐ and polyphosphates (E 338–341, E 343, E 450–452) as food additives and the safety of proposed extension of use",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5674",
+"year": "2019"
+},
+"name": "Calcium phosphates",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e341(i)": {
+"also": [
+"Monobasic calcium phosphate",
+"mono-calcium phosphate",
+"monocalcium phosphate",
+"E-341i"
+],
+"code": "E341(i)",
+"name": "Monocalcium phosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e341(ii)": {
+"also": [
+"Dibasic calcium phosphate",
+"di-calcium phosphate",
+"dicalcium phosphate",
+"E-341ii"
+],
+"code": "E341(ii)",
+"name": "Dicalcium phosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e341(iii)": {
+"also": [
+"Tricalciumphosphate",
+"tri-calcium phosphate",
+"tricalcium phosphate",
+"E-341iii"
+],
+"code": "E341(iii)",
+"name": "Tricalcium phosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e342": {
+"also": [
+"monoammonium phosphate",
+"diammonium phosphate"
+],
+"code": "E342",
+"name": "Ammonium phosphate",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e342(i)": {
+"code": "E342(i)",
+"name": "Ammonium dihydrogen phosphate"
+},
+"e342(ii)": {
+"code": "E342(ii)",
+"name": "Diammonium hydrogen phosphate"
+},
+"e343": {
+"also": [
+"magnesium phosphates",
+"E-343"
+],
+"code": "E343",
+"efsa": {
+"title": "Re‐evaluation of phosphoric acid–phosphates – di‐, tri‐ and polyphosphates (E 338–341, E 343, E 450–452) as food additives and the safety of proposed extension of use",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5674",
+"year": "2019"
+},
+"name": "Magnesium phosphates",
+"purpose": [
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e343(i)": {
+"also": [
+"Magnesiumdihydrogenphosphate",
+"Magnesiumphosphate",
+"monobasic",
+"magnesium phosphate"
+],
+"code": "E343(i)",
+"name": "Monomagnesium phosphate",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e343(ii)": {
+"also": [
+"Magnesiumhydrogenphosphate",
+"Magnesiumphosphate - dibasic",
+"Dimagnesium orthophosphate",
+"magnesium hydrogen phosphate",
+"dimagnesium phosphate",
+"E-343ii"
+],
+"code": "E343(ii)",
+"name": "Dimagnesium phosphate",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e343(iii)": {
+"code": "E343(iii)",
+"name": "Trimagnesium phosphate"
+},
+"e344": {
+"code": "E344",
+"name": "Lecithin citrate"
+},
+"e345": {
+"code": "E345",
+"name": "Magnesium citrate"
+},
+"e349": {
+"code": "E349",
+"name": "ammonium malate"
+},
+"e350": {
+"code": "E350",
+"name": "Sodium malates",
+"purpose": [
+"humectant"
+]
+},
+"e350(i)": {
+"code": "E350(i)",
+"name": "Sodium malate",
+"purpose": [
+"humectant"
+]
+},
+"e350(ii)": {
+"code": "E350(ii)",
+"name": "Sodium hydrogen malate",
+"purpose": [
+"humectant"
+]
+},
+"e351": {
+"code": "E351",
+"name": "Potassium malate"
+},
+"e351(i)": {
+"code": "E351(i)",
+"name": "Potassium hydrogen malate"
+},
+"e351(ii)": {
+"code": "E351(ii)",
+"name": "E351(ii)"
+},
+"e352": {
+"code": "E352",
+"name": "Calcium malates"
+},
+"e352(i)": {
+"code": "E352(i)",
+"name": "Calcium malate"
+},
+"e352(ii)": {
+"code": "E352(ii)",
+"name": "Calcium hydrogen malate"
+},
+"e353": {
+"code": "E353",
+"name": "Metatartaric acid"
+},
+"e354": {
+"code": "E354",
+"name": "Calcium tartrate"
+},
+"e355": {
+"also": [
+"Hexanedioic acid"
+],
+"code": "E355",
+"name": "Adipic acid"
+},
+"e356": {
+"code": "E356",
+"name": "Sodium adipate"
+},
+"e357": {
+"code": "E357",
+"name": "Potassium adipate"
+},
+"e359": {
+"code": "E359",
+"name": "ammonium adipate"
+},
+"e363": {
+"also": [
+"Asuccin",
+"Amber acid",
+"Butanedioic acid",
+"Bernsteinsaeure",
+"Ethylenesuccinic acid",
+"Spirit of amber",
+"Butanedionic acid",
+"Bernsteinsaure",
+"Succinate",
+"Butandisaeure",
+"Dihydrofumaric acid",
+"Acidum succinicum",
+"Acide butanedioique",
+"Acide succinique"
+],
+"code": "E363",
+"name": "Succinic acid"
+},
+"e364": {
+"code": "E364",
+"name": "Sodium succinates"
+},
+"e364(i)": {
+"code": "E364(i)",
+"name": "Monosodium succinate"
+},
+"e364(ii)": {
+"code": "E364(ii)",
+"name": "Disodium succinate"
+},
+"e365": {
+"code": "E365",
+"name": "Sodium fumarate"
+},
+"e366": {
+"code": "E366",
+"name": "Potassium fumarate"
+},
+"e367": {
+"code": "E367",
+"name": "Calcium fumarate"
+},
+"e368": {
+"code": "E368",
+"name": "ammonium fumarate"
+},
+"e369": {
+"code": "E369",
+"name": "Alanin"
+},
+"e370": {
+"code": "E370",
+"name": "E370"
+},
+"e375": {
+"also": [
+"Niacin",
+"Nicotinamide"
+],
+"code": "E375",
+"name": "Nicotinic acid"
+},
+"e380": {
+"code": "E380",
+"name": "Triammonium citrate"
+},
+"e381": {
+"also": [
+"ammonium ferric citrate"
+],
+"code": "E381",
+"name": "ferric ammonium citrate"
+},
+"e383": {
+"code": "E383",
+"name": "calcium glycerophosphate"
+},
+"e384": {
+"code": "E384",
+"name": "Isopropyl citrates",
+"purpose": [
+"antioxidant",
+"preservative",
+"sequestrant"
+]
+},
+"e385": {
+"also": [
+"Calcium disodium EDTA",
+"Calcium disodium ethylene diamine tetra-acetate",
+"calcium disodium EDTA",
+"calcium-dinatrium-EDTA",
+"Calcium disodium ethylenediaminetetraacetate",
+"E-385"
+],
+"code": "E385",
+"name": "Calcium disodium ethylenediaminetetraacetate",
+"purpose": [
+"antioxidant",
+"preservative",
+"sequestrant"
+]
+},
+"e386": {
+"code": "E386",
+"name": "E386",
+"purpose": [
+"antioxidant",
+"preservative",
+"sequestrant",
+"stabiliser"
+]
+},
+"e387": {
+"code": "E387",
+"name": "E387"
+},
+"e388": {
+"code": "E388",
+"name": "Thiodipropionic acid",
+"purpose": [
+"antioxidant"
+]
+},
+"e389": {
+"code": "E389",
+"name": "E389",
+"purpose": [
+"antioxidant"
+]
+},
+"e390": {
+"code": "E390",
+"name": "E390"
+},
+"e391": {
+"code": "E391",
+"name": "Phytic acid"
+},
+"e392": {
+"also": [
+"rosemary extract"
+],
+"code": "E392",
+"efsa": {
+"title": "Extension of use of extracts of rosemary (E 392) in fat-based spreads",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4090",
+"year": "2015"
+},
+"name": "Extracts of rosemary"
+},
+"e399": {
+"code": "E399",
+"name": "Calcium lactobionate"
+},
+"e400": {
+"code": "E400",
+"efsa": {
+"title": "Re‐evaluation of alginic acid and its sodium, potassium, ammonium and calcium salts (E 400–E 404) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.5049",
+"year": "2017"
+},
+"name": "Alginic acid",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e401": {
+"code": "E401",
+"efsa": {
+"title": "Re‐evaluation of alginic acid and its sodium, potassium, ammonium and calcium salts (E 400–E 404) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.5049",
+"year": "2017"
+},
+"name": "sodium alginate",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e402": {
+"code": "E402",
+"efsa": {
+"title": "Re‐evaluation of alginic acid and its sodium, potassium, ammonium and calcium salts (E 400–E 404) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.5049",
+"year": "2017"
+},
+"name": "Potassium alginate",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e403": {
+"code": "E403",
+"efsa": {
+"title": "Re‐evaluation of alginic acid and its sodium, potassium, ammonium and calcium salts (E 400–E 404) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.5049",
+"year": "2017"
+},
+"name": "Ammonium alginate",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e404": {
+"code": "E404",
+"efsa": {
+"title": "Re‐evaluation of alginic acid and its sodium, potassium, ammonium and calcium salts (E 400–E 404) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.5049",
+"year": "2017"
+},
+"name": "Calcium alginate",
+"purpose": [
+"carrier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e405": {
+"also": [
+"Propylene glycol alginate"
+],
+"code": "E405",
+"name": "Propane-1\\",
+"purpose": [
+"carrier",
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e406": {
+"also": [
+"Gelose",
+"Kanten",
+"Bengal",
+"Ceylon",
+"Chinese or Japanese isinglass",
+"agar-agar",
+"agar agar"
+],
+"code": "E406",
+"name": "Agar",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+]
+},
+"e407": {
+"also": [
+"e407 stabilizer"
+],
+"code": "E407",
+"efsa": {
+"title": "Re‐evaluation of carrageenan (E 407) and processed Eucheuma seaweed (E 407a) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2018.5238",
+"year": "2018"
+},
+"name": "Carrageenan",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e407a": {
+"code": "E407a",
+"efsa": {
+"title": "Re‐evaluation of carrageenan (E 407) and processed Eucheuma seaweed (E 407a) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2018.5238",
+"year": "2018"
+},
+"name": "Processed eucheuma seaweed",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e408": {
+"code": "E408",
+"name": "Bakers yeast glycan"
+},
+"e409": {
+"code": "E409",
+"name": "Arabinogalactan"
+},
+"e410": {
+"also": [
+"Carob bean gum",
+"Carob gum",
+"garrofin gum",
+"peruvian carob gum"
+],
+"code": "E410",
+"efsa": {
+"title": "Re‐evaluation of locust bean gum (E 410) as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4646",
+"year": "2017"
+},
+"name": "Locust bean gum",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e411": {
+"code": "E411",
+"name": "E411"
+},
+"e412": {
+"also": [
+"Gum cyamopsis",
+"guar flour"
+],
+"code": "E412",
+"name": "Guar gum",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e413": {
+"also": [
+"Tragacanth gum"
+],
+"code": "E413",
+"efsa": {
+"title": "Re‐evaluation of tragacanth (E 413) as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4789",
+"year": "2017"
+},
+"name": "Tragacanth",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e414": {
+"also": [
+"gum arabic",
+"gum acacia",
+"arabic gum",
+"Gum arabic",
+"E-414"
+],
+"code": "E414",
+"name": "Acacia gum",
+"purpose": [
+"carrier",
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e414a": {
+"code": "E414a",
+"name": "E414a",
+"purpose": [
+"carrier",
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e415": {
+"also": [
+"xanthan",
+"E-415",
+"e 415"
+],
+"code": "E415",
+"efsa": {
+"title": "Re‐evaluation of xanthan gum (E 415) as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4909",
+"year": "2017"
+},
+"name": "Xanthan gum",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e416": {
+"also": [
+"Katilo",
+"Kadaya",
+"Gum sterculia",
+"Sterculia",
+"Karaya",
+"gum karaya",
+"Kullo"
+],
+"code": "E416",
+"efsa": {
+"title": "Re-evaluation of karaya gum (E 416) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4598",
+"year": "2016"
+},
+"name": "Karaya-gum",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e417": {
+"code": "E417",
+"efsa": {
+"title": "Re‐evaluation of tara gum (E 417) as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4863",
+"year": "2017"
+},
+"name": "Tara gum",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e418": {
+"also": [
+"gellan",
+"E-418",
+"INS-418"
+],
+"code": "E418",
+"efsa": {
+"title": "Re‐evaluation of gellan gum (E 418) as food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2018.5296",
+"year": "2018"
+},
+"name": "Gellan gum",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e418(i)": {
+"code": "E418(i)",
+"name": "E418(i)"
+},
+"e418(ii)": {
+"code": "E418(ii)",
+"name": "Low-acyl clarified gellan gum"
+},
+"e419": {
+"code": "E419",
+"name": "Gum ghatti",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e420": {
+"also": [
+"glucitol"
+],
+"code": "E420",
+"name": "Sorbitol",
+"purpose": [
+"humectant",
+"sequestrant",
+"stabiliser",
+"sweetener",
+"thickener"
+]
+},
+"e420(i)": {
+"also": [
+"D-glucitol"
+],
+"code": "E420(i)",
+"name": "D-sorbitol",
+"purpose": [
+"humectant",
+"sequestrant",
+"stabiliser",
+"sweetener",
+"thickener"
+]
+},
+"e420(ii)": {
+"code": "E420(ii)",
+"name": "Sorbitol syrup",
+"purpose": [
+"humectant",
+"sequestrant",
+"stabiliser",
+"sweetener",
+"thickener"
+]
+},
+"e421": {
+"code": "E421",
+"name": "Mannitol",
+"purpose": [
+"humectant",
+"stabiliser",
+"sweetener",
+"thickener"
+]
+},
+"e422": {
+"also": [
+"Glycerin",
+"Glycerine",
+"vegetable glycerine",
+"vegetable glycerin"
+],
+"code": "E422",
+"name": "Glycerol",
+"purpose": [
+"humectant",
+"thickener"
+]
+},
+"e424": {
+"code": "E424",
+"name": "Curdlan",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e425": {
+"code": "E425",
+"name": "Konjac",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+]
+},
+"e425(i)": {
+"also": [
+"Konjak gum"
+],
+"code": "E425(i)",
+"name": "Konjac gum",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+]
+},
+"e425(ii)": {
+"code": "E425(ii)",
+"name": "Konjac glucomannan",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+]
+},
+"e426": {
+"code": "E426",
+"name": "Soybean hemicellulose"
+},
+"e427": {
+"code": "E427",
+"name": "Cassia gum",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e428": {
+"also": [
+"gelatin"
+],
+"code": "E428",
+"name": "Gelatine"
+},
+"e429": {
+"also": [
+"tryptone"
+],
+"code": "E429",
+"name": "peptone"
+},
+"e430": {
+"code": "E430",
+"name": "Polyoxyethylene (8) stearate",
+"purpose": [
+"emulsifier"
+]
+},
+"e431": {
+"also": [
+"Polyoxyl (40) stearate"
+],
+"code": "E431",
+"name": "Polyoxyethylene (40) stearate",
+"purpose": [
+"emulsifier"
+]
+},
+"e432": {
+"also": [
+"Polysorbate 20",
+"Alkest TW 20",
+"Tween 20",
+"PEG(20)sorbitan monolaurate"
+],
+"code": "E432",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of polyoxyethylene sorbitan monolaurate (E 432), polyoxyethylene sorbitan monooleate (E 433), polyoxyethylene sorbitan monopalmitate (E 434), polyoxyethylene sorbitan monostearate (E 435) and polyoxyethylene sorbitan tristearate (E 436) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4152",
+"year": "2015"
+},
+"name": "Polyoxyethylene sorbitan monolaurate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "moderate"
+},
+"e433": {
+"also": [
+"Polysorbate 80"
+],
+"code": "E433",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of polyoxyethylene sorbitan monolaurate (E 432), polyoxyethylene sorbitan monooleate (E 433), polyoxyethylene sorbitan monopalmitate (E 434), polyoxyethylene sorbitan monostearate (E 435) and polyoxyethylene sorbitan tristearate (E 436) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4152",
+"year": "2015"
+},
+"name": "Polyoxyethylene sorbitan monooleate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "moderate"
+},
+"e434": {
+"also": [
+"Polysorbate 40"
+],
+"code": "E434",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of polyoxyethylene sorbitan monolaurate (E 432), polyoxyethylene sorbitan monooleate (E 433), polyoxyethylene sorbitan monopalmitate (E 434), polyoxyethylene sorbitan monostearate (E 435) and polyoxyethylene sorbitan tristearate (E 436) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4152",
+"year": "2015"
+},
+"name": "Polyoxyethylene sorbitan monopalmitate",
+"purpose": [
+"emulsifier"
+],
+"risk": "moderate"
+},
+"e435": {
+"also": [
+"Polysorbate 60"
+],
+"code": "E435",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of polyoxyethylene sorbitan monolaurate (E 432), polyoxyethylene sorbitan monooleate (E 433), polyoxyethylene sorbitan monopalmitate (E 434), polyoxyethylene sorbitan monostearate (E 435) and polyoxyethylene sorbitan tristearate (E 436) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4152",
+"year": "2015"
+},
+"name": "Polyoxyethylene sorbitan monostearate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "moderate"
+},
+"e436": {
+"also": [
+"Polysorbate 65"
+],
+"code": "E436",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of polyoxyethylene sorbitan monolaurate (E 432), polyoxyethylene sorbitan monooleate (E 433), polyoxyethylene sorbitan monopalmitate (E 434), polyoxyethylene sorbitan monostearate (E 435) and polyoxyethylene sorbitan tristearate (E 436) as food additives",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4152",
+"year": "2015"
+},
+"name": "Polyoxyethylene sorbitan tristearate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "moderate"
+},
+"e440": {
+"also": [
+"pectin"
+],
+"code": "E440",
+"name": "Pectins",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e440(i)": {
+"also": [
+"non-amidated pectines"
+],
+"code": "E440(i)",
+"name": "non-amidated pectin",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e440(ii)": {
+"also": [
+"pectin amide"
+],
+"code": "E440(ii)",
+"name": "Amidated pectin",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e440a": {
+"code": "E440a",
+"name": "E440a",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e440a(ii)": {
+"code": "E440a(ii)",
+"name": "Sodium pectate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e440a(iii)": {
+"code": "E440a(iii)",
+"name": "Potassium pectate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e440a(iv)": {
+"code": "E440a(iv)",
+"name": "Ammonium Pectate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e440b": {
+"code": "E440b",
+"name": "E440b",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e441": {
+"also": [
+"Hydrogenated rapeseed oil superglycerinated",
+"Superglycerinated fully hydrogenated rapeseed oil"
+],
+"code": "E441",
+"name": "Superglycerinated hydrogenated rapeseed oil"
+},
+"e442": {
+"also": [
+"Mixed ammonium salts of phosphorylated glycerides",
+"Emulsifier YN",
+"Ammonium phosphatide"
+],
+"code": "E442",
+"name": "Ammonium phosphatides",
+"purpose": [
+"emulsifier"
+]
+},
+"e443": {
+"code": "E443",
+"name": "Brominated vegetable oil"
+},
+"e444": {
+"code": "E444",
+"efsa": {
+"title": "Re-evaluation of sucrose acetate isobutyrate (E 444) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4489",
+"year": "2016"
+},
+"name": "Sucrose acetate isobutyrate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+]
+},
+"e445": {
+"also": [
+"Glycerol ester of wood rosin",
+"glyceryl abietate",
+"ester gum"
+],
+"code": "E445",
+"name": "Glycerol esters of wood rosin",
+"purpose": [
+"emulsifier",
+"stabiliser"
+]
+},
+"e445(i)": {
+"code": "E445(i)",
+"name": "Glycerol ester of gum rosin"
+},
+"e445(ii)": {
+"code": "E445(ii)",
+"name": "Glycerol ester of tall oil rosin"
+},
+"e445(iii)": {
+"code": "E445(iii)",
+"name": "E445(iii)"
+},
+"e446": {
+"code": "E446",
+"name": "Succistearin"
+},
+"e450": {
+"also": [
+"Pyrophosphate",
+"diphosphate",
+"E-450",
+"e 450",
+"e450 stabilizer"
+],
+"code": "E450",
+"efsa": {
+"title": "Re‐evaluation of phosphoric acid–phosphates – di‐, tri‐ and polyphosphates (E 338–341, E 343, E 450–452) as food additives and the safety of proposed extension of use",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5674",
+"year": "2019"
+},
+"name": "Diphosphates",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e450(i)": {
+"also": [
+"Sodium Acid Pyrophosphate",
+"sapp",
+"disodium dihydrogen pyrophosphate",
+"disodium pyrophosphate",
+"sodium acid pyrophosphate",
+"disodium diphosphate",
+"disodium dihydrogen diphosphate"
+],
+"code": "E450(i)",
+"name": "Disodium diphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e450(ii)": {
+"also": [
+"e450ii"
+],
+"code": "E450(ii)",
+"name": "Trisodium diphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e450(iii)": {
+"also": [
+"Tetrasodium pyrophosphate",
+"Tetrasodiumpyrophosphate",
+"Tetrasodium disphosphate",
+"Tetrasodium diphosphate",
+"sodium pyrophosphate",
+"TSPP",
+"e450iii"
+],
+"code": "E450(iii)",
+"name": "Tetrasodium diphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e450(iv)": {
+"also": [
+"E-450iv"
+],
+"code": "E450(iv)",
+"name": "dipotassium dihydrogenpyrophosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e450(ix)": {
+"code": "E450(ix)",
+"name": "Magnesium dihydrogen diphosphate"
+},
+"e450(v)": {
+"also": [
+"tetrapotassium pyrophosphate",
+"e450v"
+],
+"code": "E450(v)",
+"name": "Tetrapotassium diphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e450(vi)": {
+"also": [
+"dicalcium pyrophosphate",
+"e450vi"
+],
+"code": "E450(vi)",
+"name": "Dicalcium diphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e450(vii)": {
+"also": [
+"Acid calcium pyrophosphate"
+],
+"code": "E450(vii)",
+"name": "Calcium dihydrogen diphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e450(viii)": {
+"code": "E450(viii)",
+"name": "E450(viii)",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e451": {
+"also": [
+"triphosphate",
+"e-451"
+],
+"code": "E451",
+"efsa": {
+"title": "Re‐evaluation of phosphoric acid–phosphates – di‐, tri‐ and polyphosphates (E 338–341, E 343, E 450–452) as food additives and the safety of proposed extension of use",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5674",
+"year": "2019"
+},
+"name": "Triphosphates",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e451(i)": {
+"also": [
+"Pentasodium tripolyphosphate",
+"Sodium triphosphate"
+],
+"code": "E451(i)",
+"name": "Pentasodium triphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e451(ii)": {
+"also": [
+"potassium triphosphate",
+"potassium tripolyphosphate",
+"KTPP"
+],
+"code": "E451(ii)",
+"name": "Pentapotassium triphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e451(iii)": {
+"code": "E451(iii)",
+"name": "Sodium potassium triphosphate"
+},
+"e452": {
+"also": [
+"Polyphosphate E452"
+],
+"code": "E452",
+"efsa": {
+"title": "Re‐evaluation of phosphoric acid–phosphates – di‐, tri‐ and polyphosphates (E 338–341, E 343, E 450–452) as food additives and the safety of proposed extension of use",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5674",
+"year": "2019"
+},
+"name": "Polyphosphates",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e452(i)": {
+"also": [
+"sodium hexametaphosphate",
+"sodium polymetaphosphate"
+],
+"code": "E452(i)",
+"name": "Sodium polyphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e452(ii)": {
+"also": [
+"Potassium metaphosphate",
+"Potassium polymetaphosphate"
+],
+"code": "E452(ii)",
+"name": "Potassium polyphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e452(iii)": {
+"also": [
+"Sodium calcium polyphosphate"
+],
+"code": "E452(iii)",
+"name": "Sodium calcium polyphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e452(iv)": {
+"also": [
+"Calcium metaphosphate"
+],
+"code": "E452(iv)",
+"name": "Calcium polyphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e452(v)": {
+"code": "E452(v)",
+"name": "Ammonium polyphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e452(vi)": {
+"code": "E452(vi)",
+"name": "Sodium tripolyphosphate",
+"purpose": [
+"emulsifier",
+"humectant",
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e457": {
+"code": "E457",
+"name": "Alpha-Cyclodextrine",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e458": {
+"code": "E458",
+"name": "Gamma-Cyclodextrine",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e459": {
+"code": "E459",
+"efsa": {
+"title": "Re-evaluation of Beta-cyclodextrin (E 459) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4628",
+"year": "2016"
+},
+"name": "Beta-cyclodextrine",
+"purpose": [
+"carrier",
+"stabiliser",
+"thickener"
+],
+"risk": "high"
+},
+"e460": {
+"also": [
+"cellulose powder to prevent caking",
+"cellulose powder added to prevent caking"
+],
+"code": "E460",
+"name": "Cellulose",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+]
+},
+"e460(i)": {
+"also": [
+"Cellulose gel"
+],
+"code": "E460(i)",
+"name": "Microcrystalline cellulose",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+]
+},
+"e460(ii)": {
+"also": [
+"Purified cellulose"
+],
+"code": "E460(ii)",
+"name": "Powdered cellulose",
+"purpose": [
+"carrier",
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+]
+},
+"e461": {
+"also": [
+"methylcellulose"
+],
+"code": "E461",
+"name": "methyl cellulose",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e462": {
+"also": [
+"Ethylcellulose"
+],
+"code": "E462",
+"name": "Ethyl cellulose",
+"purpose": [
+"carrier",
+"thickener"
+]
+},
+"e463": {
+"also": [
+"Hydroxypropylcellulose"
+],
+"code": "E463",
+"name": "Hydroxypropyl cellulose",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e464": {
+"also": [
+"hypromellose",
+"hydroxypropyl methylcellulose",
+"HPMC",
+"hydroxypropylmethylcellulose",
+"hydroxy propyl methyl cellulose"
+],
+"code": "E464",
+"efsa": {
+"title": "Safety of a change in specifications for the food additive hydroxypropyl methyl cellulose (E 464)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4088",
+"year": "2015"
+},
+"name": "Hydroxypropyl methyl cellulose",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e465": {
+"also": [
+"Ethylmethylcellulose"
+],
+"code": "E465",
+"name": "Ethyl methyl cellulose",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e466": {
+"also": [
+"sodium carboxymethylcellulose",
+"carboxy methyl cellulose",
+"Carboxymethylcellulose",
+"cellulose gum",
+"carboxymethyl cellulose",
+"CMC",
+"NaCMC"
+],
+"code": "E466",
+"name": "Sodium carboxy methyl cellulose",
+"purpose": [
+"emulsifier",
+"humectant",
+"stabiliser",
+"thickener"
+]
+},
+"e467": {
+"code": "E467",
+"name": "Ethulose",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e468": {
+"also": [
+"cross-linked cellulose gum",
+"Crosslinked sodium carboxy methyl cellulose"
+],
+"code": "E468",
+"name": "Cross-linked sodium carboxymethylcellulose",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e469": {
+"also": [
+"enzymatically hydrolised cellulose gum"
+],
+"code": "E469",
+"name": "Enzymatically hydrolysed carboxymethylcellulose",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e470": {
+"code": "E470",
+"name": "Sodium/potassium/calcium and magnesium salts of fatty acids",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e470(i)": {
+"code": "E470(i)",
+"name": "E470(i)"
+},
+"e470(ii)": {
+"code": "E470(ii)",
+"name": "E470(ii)"
+},
+"e470(iii)": {
+"code": "E470(iii)",
+"name": "E470(iii)"
+},
+"e470a": {
+"also": [
+"Sodium/potassium and calcium salts of fatty acids"
+],
+"code": "E470a",
+"name": "Sodium/potassium and calcium salts of fatty acids",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e470a(i)": {
+"code": "E470a(i)",
+"name": "Sodium salts of fatty acids",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e470a(ii)": {
+"code": "E470a(ii)",
+"name": "Potassium salts of fatty acids",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e470a(iii)": {
+"code": "E470a(iii)",
+"name": "Calcium salts of fatty acids",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e470b": {
+"code": "E470b",
+"name": "Magnesium salts of fatty acids",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e471": {
+"also": [
+"Glyceryl monostearate",
+"Glyceryl monopalmitate",
+"Glyceryl monooleate",
+"Monostearin",
+"Monopalmitin",
+"Monoolein",
+"Mono and diglycerides"
+],
+"code": "E471",
+"name": "Mono- and diglycerides of fatty acids",
+"purpose": [
+"emulsifier",
+"stabiliser"
+]
+},
+"e472": {
+"code": "E472",
+"name": "acid esters of mono- and diglycerides of fatty acids"
+},
+"e472a": {
+"code": "E472a",
+"name": "Acetic acid esters of mono- and diglycerides of fatty acids",
+"purpose": [
+"emulsifier",
+"sequestrant",
+"stabiliser"
+]
+},
+"e472b": {
+"code": "E472b",
+"name": "Lactic acid esters of mono- and diglycerides of fatty acids",
+"purpose": [
+"emulsifier",
+"sequestrant",
+"stabiliser"
+]
+},
+"e472c": {
+"code": "E472c",
+"name": "Citric acid esters of mono- and diglycerides of fatty acids",
+"purpose": [
+"antioxidant",
+"emulsifier",
+"sequestrant",
+"stabiliser"
+]
+},
+"e472d": {
+"code": "E472d",
+"name": "Tartaric acid esters of mono- and diglycerides of fatty acids"
+},
+"e472e": {
+"also": [
+"Mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids",
+"DATEM",
+"Mono- and diacetyltartaric esters of mono- and diglycerides of fatty acids",
+"emulsifier E472e"
+],
+"code": "E472e",
+"name": "Mono- and diacetyltartaric acid esters of mono- and diglycerides of fatty acids",
+"purpose": [
+"emulsifier",
+"sequestrant",
+"stabiliser"
+]
+},
+"e472f": {
+"code": "E472f",
+"name": "Mixed acetic and tartaric acid esters of mono- and diglycerides of fatty acids"
+},
+"e472g": {
+"code": "E472g",
+"name": "Succinylated monoglycerides"
+},
+"e473": {
+"also": [
+"Sucroesters",
+"sugar ester",
+"sucrose esters"
+],
+"code": "E473",
+"efsa": {
+"title": "Refined exposure assessment of sucrose esters of fatty acids (E 473) from its use as a food additive",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2018.5087",
+"year": "2018"
+},
+"name": "Sucrose esters of fatty acids",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "high"
+},
+"e473a": {
+"also": [
+"Oligoesters of sucrose type II",
+"Oligoesters of sucrose",
+"Oligoesters of sucrose"
+],
+"code": "E473a",
+"efsa": {
+"title": "Opinion of the Scientific Panel on Food Additives, Flavourings, Processing Aids and Materials in Contact with Food on Sucrose esters of fatty acids, E 473 and sucroglycerides, E 474 based on a request from the Commission related to Sucrose Esters of Fatty Acids (E 473)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2004.106",
+"year": "2004"
+},
+"name": "Oligoesters of sucrose type I",
+"purpose": [
+"emulsifier",
+"stabiliser"
+]
+},
+"e474": {
+"also": [
+"Sucroglyceride"
+],
+"code": "E474",
+"efsa": {
+"title": "Opinion of the Scientific Panel on Food Additives, Flavourings, Processing Aids and Materials in Contact with Food on Sucrose esters of fatty acids, E 473 and sucroglycerides, E 474 based on a request from the Commission related to Sucrose Esters of Fatty Acids (E 473)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2004.106",
+"year": "2004"
+},
+"name": "Sucroglycerides",
+"purpose": [
+"emulsifier"
+]
+},
+"e475": {
+"also": [
+"Polyglycerol fatty acid esters"
+],
+"code": "E475",
+"name": "Polyglycerol esters of fatty acids",
+"purpose": [
+"emulsifier",
+"stabiliser"
+]
+},
+"e476": {
+"also": [
+"PGPR"
+],
+"code": "E476",
+"name": "Polyglycerol polyricinoleate",
+"purpose": [
+"emulsifier"
+]
+},
+"e477": {
+"also": [
+"Propane-1\\"
+],
+"code": "E477",
+"name": "Propane-1\\",
+"purpose": [
+"emulsifier"
+]
+},
+"e478": {
+"code": "E478",
+"name": "Lactylated fatty acid esters of glycerol and propane-1"
+},
+"e479b": {
+"also": [
+"Thermally oxidised soya bean oil interacted with mono­ and diglycerides of fatty acids"
+],
+"code": "E479b",
+"name": "Thermally oxidised soya bean oil interacted with mono- and diglycerides of fatty acids",
+"purpose": [
+"emulsifier"
+]
+},
+"e481": {
+"also": [
+"Sodium stearoyl lactylate"
+],
+"code": "E481",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sodium stearoyl-2-lactylate (E 481) and calcium stearoyl-2-lactylate (E 482) as food additives.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3144",
+"year": "2013"
+},
+"name": "Sodium stearoyl-2-lactylate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "high"
+},
+"e481(i)": {
+"code": "E481(i)",
+"name": "E481(i)"
+},
+"e481(ii)": {
+"code": "E481(ii)",
+"name": "Sodium oleyl lactylate"
+},
+"e482": {
+"code": "E482",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of sodium stearoyl-2-lactylate (E 481) and calcium stearoyl-2-lactylate (E 482) as food additives.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3144",
+"year": "2013"
+},
+"name": "Calcium stearoyl-2-lactylate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "high"
+},
+"e482(i)": {
+"code": "E482(i)",
+"name": "Calcium stearoyl lactylate"
+},
+"e482(ii)": {
+"code": "E482(ii)",
+"name": "Calcium oleyl lactylate"
+},
+"e483": {
+"also": [
+"Stearyl palmityl tartrate"
+],
+"code": "E483",
+"name": "Stearyl tartrate"
+},
+"e484": {
+"code": "E484",
+"name": "Stearyl citrate",
+"purpose": [
+"antioxidant",
+"emulsifier",
+"sequestrant"
+]
+},
+"e485": {
+"code": "E485",
+"name": "Sodium stearoyl fumarate"
+},
+"e486": {
+"code": "E486",
+"name": "Calcium stearoyl fumarate"
+},
+"e487": {
+"also": [
+"sodium laurilsulfate",
+"sodium lauryl sulfate",
+"NaDS"
+],
+"code": "E487",
+"name": "sodium dodecyl sulfate"
+},
+"e488": {
+"code": "E488",
+"name": "Ethoxylated Mono- and Di-Glycerides"
+},
+"e489": {
+"code": "E489",
+"name": "Methyl glucoside-coconut oil ester"
+},
+"e490": {
+"code": "E490",
+"name": "E490"
+},
+"e491": {
+"code": "E491",
+"efsa": {
+"title": "Re‐evaluation of sorbitan monostearate (E 491), sorbitan tristearate (E 492), sorbitan monolaurate (E 493), sorbitan monooleate (E 494) and sorbitan monopalmitate (E 495) when used as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2017.4788",
+"year": "2017"
+},
+"name": "Sorbitan monostearate",
+"purpose": [
+"emulsifier"
+],
+"risk": "high"
+},
+"e492": {
+"code": "E492",
+"efsa": {
+"title": "Re‐evaluation of sorbitan monostearate (E 491), sorbitan tristearate (E 492), sorbitan monolaurate (E 493), sorbitan monooleate (E 494) and sorbitan monopalmitate (E 495) when used as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2017.4788",
+"year": "2017"
+},
+"name": "Sorbitan tristearate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "high"
+},
+"e493": {
+"code": "E493",
+"efsa": {
+"title": "Re‐evaluation of sorbitan monostearate (E 491), sorbitan tristearate (E 492), sorbitan monolaurate (E 493), sorbitan monooleate (E 494) and sorbitan monopalmitate (E 495) when used as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2017.4788",
+"year": "2017"
+},
+"name": "Sorbitan monolaurate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "high"
+},
+"e494": {
+"code": "E494",
+"efsa": {
+"title": "Re‐evaluation of sorbitan monostearate (E 491), sorbitan tristearate (E 492), sorbitan monolaurate (E 493), sorbitan monooleate (E 494) and sorbitan monopalmitate (E 495) when used as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2017.4788",
+"year": "2017"
+},
+"name": "Sorbitan monooleate",
+"purpose": [
+"emulsifier",
+"stabiliser"
+],
+"risk": "high"
+},
+"e495": {
+"code": "E495",
+"efsa": {
+"title": "Re‐evaluation of sorbitan monostearate (E 491), sorbitan tristearate (E 492), sorbitan monolaurate (E 493), sorbitan monooleate (E 494) and sorbitan monopalmitate (E 495) when used as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2017.4788",
+"year": "2017"
+},
+"name": "Sorbitan monopalmitate",
+"purpose": [
+"emulsifier"
+],
+"risk": "high"
+},
+"e496": {
+"code": "E496",
+"name": "Sorbitan trioleate"
+},
+"e500": {
+"code": "E500",
+"efsa": {
+"title": "Scientific Opinion on the safety evaluation of the active substances citric acid (E330) and sodium hydrogen carbonate (E500ii), used as carbon dioxide generators, together with liquid absorbers cellulose and polyacrylic acid sodium salt crosslinked, in active food contact materials.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3152",
+"year": "2013"
+},
+"name": "Sodium carbonates",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e500(i)": {
+"also": [
+"washing soda"
+],
+"code": "E500(i)",
+"efsa": {
+"title": "Scientific Opinion on the safety evaluation of the active substances citric acid (E330) and sodium hydrogen carbonate (E500ii), used as carbon dioxide generators, together with liquid absorbers cellulose and polyacrylic acid sodium salt crosslinked, in active food contact materials.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3152",
+"year": "2013"
+},
+"name": "Sodium carbonate",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e500(ii)": {
+"also": [
+"Sodium bicarbonate",
+"sodium acid carbonate",
+"Bicarbonate of soda",
+"baking soda"
+],
+"code": "E500(ii)",
+"efsa": {
+"title": "Scientific Opinion on the safety evaluation of the active substances citric acid (E330) and sodium hydrogen carbonate (E500ii), used as carbon dioxide generators, together with liquid absorbers cellulose and polyacrylic acid sodium salt crosslinked, in active food contact materials.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3152",
+"year": "2013"
+},
+"name": "Sodium hydrogen carbonate",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e500(iii)": {
+"code": "E500(iii)",
+"efsa": {
+"title": "Scientific Opinion on the safety evaluation of the active substances citric acid (E330) and sodium hydrogen carbonate (E500ii), used as carbon dioxide generators, together with liquid absorbers cellulose and polyacrylic acid sodium salt crosslinked, in active food contact materials.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3152",
+"year": "2013"
+},
+"name": "Sodium sesquicarbonate",
+"purpose": [
+"stabiliser",
+"thickener"
+]
+},
+"e501": {
+"code": "E501",
+"name": "Potassium carbonates",
+"purpose": [
+"stabiliser"
+]
+},
+"e501(i)": {
+"code": "E501(i)",
+"name": "Potassium carbonate",
+"purpose": [
+"stabiliser"
+]
+},
+"e501(ii)": {
+"also": [
+"Potassium bicarbonate"
+],
+"code": "E501(ii)",
+"name": "Potassium hydrogen carbonate",
+"purpose": [
+"stabiliser"
+]
+},
+"e502": {
+"code": "E502",
+"name": "Carbonates"
+},
+"e503": {
+"code": "E503",
+"name": "Ammonium carbonates"
+},
+"e503(i)": {
+"code": "E503(i)",
+"name": "Ammonium carbonate"
+},
+"e503(ii)": {
+"also": [
+"Baker's ammonia",
+"Sal volatile",
+"Salt of hartshorn",
+"Ammonium bicarbonate",
+"ammonium acid carbonate"
+],
+"code": "E503(ii)",
+"name": "Ammonium hydrogen carbonate"
+},
+"e504": {
+"code": "E504",
+"name": "Magnesium carbonates",
+"purpose": [
+"carrier"
+]
+},
+"e504(i)": {
+"code": "E504(i)",
+"name": "Magnesium carbonate",
+"purpose": [
+"carrier"
+]
+},
+"e504(ii)": {
+"code": "E504(ii)",
+"name": "Magnesium hydroxide carbonate",
+"purpose": [
+"carrier"
+]
+},
+"e505": {
+"code": "E505",
+"name": "Ferrous carbonate"
+},
+"e507": {
+"also": [
+"Hydrogen chloride"
+],
+"code": "E507",
+"efsa": {
+"title": "Re‐evaluation of hydrochloric acid (E 507), potassium chloride (E 508), calcium chloride (E 509) and magnesium chloride (E 511) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5751",
+"year": "2019"
+},
+"name": "Hydrochloric acid",
+"risk": "moderate"
+},
+"e508": {
+"also": [
+"Sylvine"
+],
+"code": "E508",
+"efsa": {
+"title": "Re‐evaluation of hydrochloric acid (E 507), potassium chloride (E 508), calcium chloride (E 509) and magnesium chloride (E 511) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5751",
+"year": "2019"
+},
+"name": "Potassium chloride",
+"purpose": [
+"stabiliser",
+"thickener",
+"preservative"
+],
+"risk": "moderate"
+},
+"e509": {
+"code": "E509",
+"efsa": {
+"title": "Re‐evaluation of hydrochloric acid (E 507), potassium chloride (E 508), calcium chloride (E 509) and magnesium chloride (E 511) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5751",
+"year": "2019"
+},
+"name": "Calcium chloride",
+"purpose": [
+"stabiliser",
+"thickener",
+"coagulant"
+],
+"risk": "moderate"
+},
+"e510": {
+"also": [
+"ammonia solution",
+"salmiac"
+],
+"code": "E510",
+"name": "ammonium chloride"
+},
+"e511": {
+"code": "E511",
+"efsa": {
+"title": "Re‐evaluation of hydrochloric acid (E 507), potassium chloride (E 508), calcium chloride (E 509) and magnesium chloride (E 511) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5751",
+"year": "2019"
+},
+"name": "Magnesium chloride",
+"purpose": [
+"stabiliser",
+"coagulant"
+],
+"risk": "moderate"
+},
+"e512": {
+"also": [
+"Tin chloride",
+"Tin(II) chloride"
+],
+"code": "E512",
+"name": "Stannous chloride",
+"purpose": [
+"antioxidant"
+]
+},
+"e513": {
+"also": [
+"Oil of vitriol",
+"sulfuric acid",
+"H2SO4"
+],
+"code": "E513",
+"name": "Sulphuric acid"
+},
+"e514": {
+"code": "E514",
+"name": "Sodium sulphates"
+},
+"e514(i)": {
+"code": "E514(i)",
+"name": "Sodium sulphate"
+},
+"e514(ii)": {
+"also": [
+"Acid sodium sulphate",
+"Sodium bisulphate",
+"sodium bisulfate"
+],
+"code": "E514(ii)",
+"name": "Sodium hydrogen sulphate"
+},
+"e515": {
+"also": [
+"Potassium sulfates",
+"potassium sulfate"
+],
+"code": "E515",
+"name": "Potassium sulphates"
+},
+"e515(i)": {
+"code": "E515(i)",
+"name": "Potassium sulphate"
+},
+"e515(ii)": {
+"also": [
+"Potassium bisulphate"
+],
+"code": "E515(ii)",
+"name": "Potassium hydrogen sulphate"
+},
+"e516": {
+"also": [
+"Gypsum",
+"Selenite",
+"Calcium sulfate",
+"calcium sulfate added to prevent caking"
+],
+"code": "E516",
+"name": "Calcium sulphate",
+"purpose": [
+"sequestrant",
+"stabiliser"
+]
+},
+"e517": {
+"also": [
+"ammonium sulfate"
+],
+"code": "E517",
+"name": "Ammonium sulphate"
+},
+"e518": {
+"also": [
+"Epsom salts",
+"magnesium sulfate"
+],
+"code": "E518",
+"name": "Magnesium sulphate"
+},
+"e519": {
+"also": [
+"copper(II) sulfate"
+],
+"code": "E519",
+"name": "Copper sulphate"
+},
+"e520": {
+"also": [
+"Aluminium sulfate"
+],
+"code": "E520",
+"name": "Aluminium sulphate"
+},
+"e521": {
+"also": [
+"Soda alum",
+"Sodium aluminium sulfate"
+],
+"code": "E521",
+"name": "Aluminium sodium sulphate"
+},
+"e522": {
+"also": [
+"Potassium alum",
+"Potassium aluminium sulfate",
+"potash alum"
+],
+"code": "E522",
+"name": "Aluminium potassium sulphate"
+},
+"e523": {
+"also": [
+"ammonium aluminium sulfate"
+],
+"code": "E523",
+"name": "Aluminium ammonium sulphate",
+"purpose": [
+"stabiliser"
+]
+},
+"e524": {
+"also": [
+"Caustic soda"
+],
+"code": "E524",
+"name": "Sodium hydroxide"
+},
+"e525": {
+"code": "E525",
+"name": "Potassium hydroxide"
+},
+"e526": {
+"also": [
+"Slaked lime"
+],
+"code": "E526",
+"name": "Calcium hydroxide"
+},
+"e527": {
+"also": [
+"Aqua ammonia",
+"ammonia",
+"household ammonia",
+"ammonia water",
+"ammonical liquor",
+"ammonia liquor",
+"aqueous ammonia"
+],
+"code": "E527",
+"name": "Ammonium hydroxide"
+},
+"e528": {
+"code": "E528",
+"name": "Magnesium hydroxide"
+},
+"e529": {
+"code": "E529",
+"name": "Calcium oxide"
+},
+"e530": {
+"also": [
+"magnesia"
+],
+"code": "E530",
+"name": "Magnesium oxide"
+},
+"e535": {
+"also": [
+"Yellow prussiate of soda"
+],
+"code": "E535",
+"name": "Sodium ferrocyanide"
+},
+"e536": {
+"also": [
+"Yellow prussiate of potash"
+],
+"code": "E536",
+"name": "Potassium ferrocyanide"
+},
+"e537": {
+"code": "E537",
+"name": "ferrous hexacyanomanganate"
+},
+"e538": {
+"also": [
+"Yellow prussiate of lime"
+],
+"code": "E538",
+"name": "Calcium ferrocyanide"
+},
+"e539": {
+"code": "E539",
+"name": "sodium thiosulfate",
+"purpose": [
+"antioxidant",
+"sequestrant"
+]
+},
+"e540": {
+"code": "E540",
+"name": "E540"
+},
+"e541": {
+"code": "E541",
+"name": "Sodium aluminium phosphate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e541(i)": {
+"code": "E541(i)",
+"name": "Acid sodium aluminium phosphate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e541(ii)": {
+"code": "E541(ii)",
+"name": "Alkaline sodium aluminium phosphate",
+"purpose": [
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e542": {
+"also": [
+"Bone phosphate (Essentiale Calcium Phosphate\\",
+"Tribasic)"
+],
+"code": "E542",
+"name": "Bone phosphate",
+"purpose": [
+"emulsifier",
+"humectant"
+]
+},
+"e543": {
+"code": "E543",
+"name": "E543"
+},
+"e544": {
+"code": "E544",
+"name": "E544"
+},
+"e545": {
+"code": "E545",
+"name": "E545"
+},
+"e546": {
+"code": "E546",
+"name": "Magnesium pyrophosphate"
+},
+"e550": {
+"also": [
+"Sodium Silicates (i)\\",
+"Sodium silicate (ii)\\",
+"Sodium metasilicate"
+],
+"code": "E550",
+"name": "Sodium silicate"
+},
+"e550(i)": {
+"code": "E550(i)",
+"name": "E550(i)"
+},
+"e550(ii)": {
+"code": "E550(ii)",
+"name": "Sodium metasilicate"
+},
+"e551": {
+"also": [
+"Silica",
+"SiO2"
+],
+"code": "E551",
+"name": "Silicon dioxide",
+"purpose": [
+"carrier"
+]
+},
+"e552": {
+"code": "E552",
+"name": "Calcium silicate"
+},
+"e553": {
+"also": [
+"magnesium silicate"
+],
+"code": "E553",
+"name": "Magnesium silicates",
+"purpose": [
+"thickener"
+]
+},
+"e553(i)": {
+"also": [
+"synthetic"
+],
+"code": "E553(i)",
+"name": "Magnesium silicate\\"
+},
+"e553(ii)": {
+"code": "E553(ii)",
+"name": "E553(ii)"
+},
+"e553(iii)": {
+"code": "E553(iii)",
+"name": "E553(iii)"
+},
+"e553a": {
+"code": "E553a",
+"name": "synthetic magnesium silicates",
+"purpose": [
+"thickener"
+]
+},
+"e553a(i)": {
+"code": "E553a(i)",
+"name": "Synthetic magnesium silicate",
+"purpose": [
+"thickener"
+]
+},
+"e553a(ii)": {
+"code": "E553a(ii)",
+"name": "Magnesium trisilicate",
+"purpose": [
+"thickener"
+]
+},
+"e553b": {
+"also": [
+"talcum",
+"hydrated magnesium silicate"
+],
+"code": "E553b",
+"name": "Talc",
+"purpose": [
+"thickener"
+]
+},
+"e554": {
+"also": [
+"Sodium silicoaluminate",
+"Sodium aluminosilicate"
+],
+"code": "E554",
+"name": "Sodium aluminium silicate"
+},
+"e555": {
+"code": "E555",
+"name": "Potassium aluminium silicate"
+},
+"e556": {
+"also": [
+"Calcium aluminosilicate",
+"Calcium silicoaluminate",
+"Aluminium calcium silicate"
+],
+"code": "E556",
+"name": "Calcium aluminium silicate"
+},
+"e557": {
+"also": [
+"calamine"
+],
+"code": "E557",
+"name": "hemimorphite"
+},
+"e558": {
+"code": "E558",
+"name": "Bentonite"
+},
+"e559": {
+"also": [
+"Kaolin"
+],
+"code": "E559",
+"name": "Aluminium silicate"
+},
+"e560": {
+"code": "E560",
+"name": "Potassium silicate"
+},
+"e570": {
+"also": [
+"Linear fatty acids",
+"caprylic acid (C8)",
+"caprylic acid",
+"capric acid (C10)",
+"capric acid",
+"lauric acid (C12)",
+"lauric acid",
+"myristic acid (C14)",
+"myristic acid",
+"palmitic acid (C16)",
+"palmitic acid",
+"stearic acid (C18)",
+"stearic acid",
+"fatty acid"
+],
+"code": "E570",
+"name": "Fatty acids"
+},
+"e571": {
+"code": "E571",
+"name": "E571"
+},
+"e572": {
+"code": "E572",
+"name": "Magnesium stearate"
+},
+"e573": {
+"also": [
+"Aluminum stearate"
+],
+"code": "E573",
+"name": "Aluminium stearate"
+},
+"e574": {
+"also": [
+"D-gluconic acid"
+],
+"code": "E574",
+"name": "Gluconic acid"
+},
+"e575": {
+"also": [
+"Gluconolactone",
+"GDL",
+"D-Gluconic acid delta-lactone"
+],
+"code": "E575",
+"name": "Glucono-delta-lactone",
+"purpose": [
+"sequestrant"
+]
+},
+"e576": {
+"code": "E576",
+"name": "Sodium gluconate",
+"purpose": [
+"sequestrant",
+"stabiliser",
+"thickener"
+]
+},
+"e577": {
+"code": "E577",
+"name": "Potassium gluconate",
+"purpose": [
+"sequestrant"
+]
+},
+"e578": {
+"code": "E578",
+"name": "calcium gluconate",
+"purpose": [
+"sequestrant"
+]
+},
+"e579": {
+"also": [
+"ferrous gluconate"
+],
+"code": "E579",
+"name": "iron gluconate"
+},
+"e580": {
+"code": "E580",
+"name": "Magnesium Gluconate"
+},
+"e585": {
+"also": [
+"Iron-II lactate"
+],
+"code": "E585",
+"name": "Ferrous lactate"
+},
+"e586": {
+"code": "E586",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of 4-hexylresorcinol (E 586) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2014.3643",
+"year": "2014"
+},
+"name": "E586"
+},
+"e620": {
+"also": [
+"L-Glutamic acid"
+],
+"code": "E620",
+"efsa": {
+"title": "Scientific Opinion on the safety of the change in the production method of L-glutamic acid (E620), monosodium L-glutamate (E621), monopotassium L-glutamate (E622), calcium di-L-glutamate (E623), monoammonium Lglutamate (E624) and magnesium di-L-glutamate (E625)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.3981",
+"year": "2015"
+},
+"name": "Glutamic acid"
+},
+"e621": {
+"also": [
+"monosodium l-glutamate",
+"Sodium glutamate",
+"L-Glutamic acid\\",
+"monosodium salt",
+"Glutamate",
+"MSG Fine"
+],
+"code": "E621",
+"efsa": {
+"title": "Re‐evaluation of glutamic acid (E 620), sodium glutamate (E 621), potassium glutamate (E 622), calcium glutamate (E 623), ammonium glutamate (E 624) and magnesium glutamate (E 625) as food additives",
+"url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4910",
+"year": "2017"
+},
+"name": "Monosodium glutamate",
+"purpose": [
+"flavour enhancer"
+],
+"risk": "high"
+},
+"e622": {
+"also": [
+"Potassium glutamate"
+],
+"code": "E622",
+"efsa": {
+"title": "Scientific Opinion on the safety of the change in the production method of L-glutamic acid (E620), monosodium L-glutamate (E621), monopotassium L-glutamate (E622), calcium di-L-glutamate (E623), monoammonium Lglutamate (E624) and magnesium di-L-glutamate (E625)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.3981",
+"year": "2015"
+},
+"name": "Monopotassium glutamate"
+},
+"e623": {
+"code": "E623",
+"efsa": {
+"title": "Scientific Opinion on the safety of the change in the production method of L-glutamic acid (E620), monosodium L-glutamate (E621), monopotassium L-glutamate (E622), calcium di-L-glutamate (E623), monoammonium Lglutamate (E624) and magnesium di-L-glutamate (E625)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.3981",
+"year": "2015"
+},
+"name": "Calcium diglutamate"
+},
+"e624": {
+"code": "E624",
+"efsa": {
+"title": "Scientific Opinion on the safety of the change in the production method of L-glutamic acid (E620), monosodium L-glutamate (E621), monopotassium L-glutamate (E622), calcium di-L-glutamate (E623), monoammonium Lglutamate (E624) and magnesium di-L-glutamate (E625)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.3981",
+"year": "2015"
+},
+"name": "Monoammonium glutamate"
+},
+"e625": {
+"code": "E625",
+"efsa": {
+"title": "Scientific Opinion on the safety of the change in the production method of L-glutamic acid (E620), monosodium L-glutamate (E621), monopotassium L-glutamate (E622), calcium di-L-glutamate (E623), monoammonium Lglutamate (E624) and magnesium di-L-glutamate (E625)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.3981",
+"year": "2015"
+},
+"name": "Magnesium diglutamate"
+},
+"e626": {
+"also": [
+"guanosine monophosphate"
+],
+"code": "E626",
+"name": "Guanylic acid"
+},
+"e627": {
+"also": [
+"Sodium guanylate"
+],
+"code": "E627",
+"name": "Disodium guanylate"
+},
+"e628": {
+"also": [
+"Potassium guanylate"
+],
+"code": "E628",
+"name": "Dipotassium guanylate"
+},
+"e629": {
+"code": "E629",
+"name": "Calcium guanylate"
+},
+"e630": {
+"code": "E630",
+"name": "Inosinic acid"
+},
+"e631": {
+"also": [
+"Sodium inosinate"
+],
+"code": "E631",
+"name": "Disodium inosinate"
+},
+"e632": {
+"also": [
+"Potassium inosinate"
+],
+"code": "E632",
+"name": "Dipotassium inosinate"
+},
+"e633": {
+"code": "E633",
+"name": "Calcium inosinate"
+},
+"e634": {
+"also": [
+"Calcium 5'-ribonucleotides"
+],
+"code": "E634",
+"name": "Calcium 5'-ribonucleotide"
+},
+"e635": {
+"also": [
+"Disodium 5'-ribonucleotides"
+],
+"code": "E635",
+"name": "Disodium 5'-ribonucleotide"
+},
+"e636": {
+"code": "E636",
+"name": "Maltol"
+},
+"e637": {
+"code": "E637",
+"name": "Ethyl maltol"
+},
+"e638": {
+"code": "E638",
+"name": "E638"
+},
+"e640": {
+"code": "E640",
+"name": "Glycine and its sodium salt"
+},
+"e640(i)": {
+"code": "E640(i)",
+"name": "Glycine"
+},
+"e640(ii)": {
+"code": "E640(ii)",
+"name": "Sodiumglycinate"
+},
+"e641": {
+"also": [
+"L-Leucine"
+],
+"code": "E641",
+"name": "Leucine"
+},
+"e642": {
+"code": "E642",
+"name": "E642"
+},
+"e650": {
+"also": [
+"zinc salt"
+],
+"code": "E650",
+"name": "Zinc acetate"
+},
+"e710": {
+"code": "E710",
+"name": "Spiramycin"
+},
+"e713": {
+"code": "E713",
+"name": "Tylosin"
+},
+"e900": {
+"code": "E900",
+"name": "Dimethylpolysiloxane and Methylphenylpolysiloxane"
+},
+"e900a": {
+"also": [
+"Polydimethyl siloxane",
+"Silicone fluid",
+"Silicone oil",
+"Polydimethylsiloxane",
+"dimethicone",
+"dimethylpolysiloxane"
+],
+"code": "E900a",
+"name": "Dimethyl polysiloxane",
+"purpose": [
+"emulsifier"
+]
+},
+"e900b": {
+"code": "E900b",
+"name": "Methylphenylpolysiloxane"
+},
+"e901": {
+"also": [
+"beeswax",
+"white beeswax",
+"yellow beeswax",
+"white wax",
+"bees wax"
+],
+"code": "E901",
+"efsa": {
+"title": "Beeswax (E 901) as a glazing agent and as carrier for flavours",
+"url": "http://dx.doi.org/10.2903/j.efsa.2007.615",
+"year": "2007"
+},
+"name": "white and yellow beeswax",
+"purpose": [
+"carrier",
+"emulsifier",
+"stabiliser",
+"thickener"
+]
+},
+"e902": {
+"code": "E902",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of candelilla wax (E 902) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2012.2946",
+"year": "2012"
+},
+"name": "Candelilla wax",
+"purpose": [
+"carrier",
+"emulsifier",
+"thickener"
+]
+},
+"e903": {
+"also": [
+"carnauba wax coating agents"
+],
+"code": "E903",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of carnauba wax (E 903) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2012.2880",
+"year": "2012"
+},
+"name": "Carnauba wax",
+"purpose": [
+"carrier"
+]
+},
+"e904": {
+"also": [
+"Bleached shellac"
+],
+"code": "E904",
+"name": "Shellac"
+},
+"e905": {
+"also": [
+"Hydrocarbon wax",
+"Fischer-Tropsch wax"
+],
+"code": "E905",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "Synthetic wax"
+},
+"e905a": {
+"code": "E905a",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "mineral oil"
+},
+"e905b": {
+"also": [
+"petrolatum",
+"white petrolatum",
+"soft paraffin",
+"multi-hydrocarbon"
+],
+"code": "E905b",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "petroleum jelly"
+},
+"e905c": {
+"code": "E905c",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "Petroleum wax"
+},
+"e905c(i)": {
+"code": "E905c(i)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "Microcrystalline wax"
+},
+"e905c(ii)": {
+"code": "E905c(ii)",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "Paraffin wax"
+},
+"e905d": {
+"code": "E905d",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "Mineral oil high viscosity"
+},
+"e905e": {
+"code": "E905e",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "Mineral oil medium viscosity"
+},
+"e905f": {
+"code": "E905f",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "Mineral oil medium and low viscosity class II"
+},
+"e905g": {
+"code": "E905g",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of microcrystalline wax (E 905) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3146",
+"year": "2013"
+},
+"name": "Mineral oil medium and low viscosity class III"
+},
+"e906": {
+"code": "E906",
+"name": "Benzoin resin"
+},
+"e907": {
+"also": [
+"Hydrogenated polydec-1-ene",
+"Crystalline wax"
+],
+"code": "E907",
+"name": "Hydrogenated poly-1-decene"
+},
+"e908": {
+"code": "E908",
+"name": "Rice bran wax"
+},
+"e909": {
+"code": "E909",
+"name": "Spermaceti"
+},
+"e910": {
+"code": "E910",
+"name": "Wax ester"
+},
+"e911": {
+"code": "E911",
+"name": "Fatty acid methyl ester"
+},
+"e912": {
+"also": [
+"Montan acid esters"
+],
+"code": "E912",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of montan acid esters (E 912) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3236",
+"year": "2013"
+},
+"name": "Montanic acid esters"
+},
+"e913": {
+"also": [
+"sheep wool grease",
+"wool wax",
+"wool grease"
+],
+"code": "E913",
+"name": "Lanolin"
+},
+"e914": {
+"code": "E914",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of oxidised polyethylene wax (E 914) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4145",
+"year": "2015"
+},
+"name": "Oxidised polyethylene wax"
+},
+"e915": {
+"also": [
+"Esters of colophony"
+],
+"code": "E915",
+"name": "Esters of Colophane"
+},
+"e916": {
+"code": "E916",
+"name": "Calcium iodate"
+},
+"e917": {
+"code": "E917",
+"name": "potassium iodate"
+},
+"e918": {
+"code": "E918",
+"name": "Nitrogen oxides"
+},
+"e919": {
+"code": "E919",
+"name": "Nitrosyl chloride"
+},
+"e920": {
+"also": [
+"L-cysteine hydrochloride",
+"L-Cysteine",
+"L-2-Amino-3-mercaptopropionic acid",
+"L-Cys",
+"(R)-2-Amino-3-mercaptopropanoic acid",
+"(2R)-2-amino-3-sulfanylpropanoic acid",
+"(2R)-2-amino-3-mercaptopropanoic acid"
+],
+"code": "E920",
+"name": "l-cysteine"
+},
+"e921": {
+"code": "E921",
+"name": "L-cysteine hydrochloride monohydrate"
+},
+"e922": {
+"code": "E922",
+"name": "Potassium persulfate"
+},
+"e923": {
+"code": "E923",
+"name": "ammonium persulfate"
+},
+"e924": {
+"code": "E924",
+"name": "E924"
+},
+"e924a": {
+"code": "E924a",
+"name": "Potassium bromate"
+},
+"e924b": {
+"code": "E924b",
+"name": "Calcium bromate"
+},
+"e925": {
+"also": [
+"element 17"
+],
+"code": "E925",
+"name": "Chlorine"
+},
+"e926": {
+"code": "E926",
+"name": "Chlorine dioxide"
+},
+"e927": {
+"code": "E927",
+"name": "Azodicarbonamide and Carbamide"
+},
+"e927a": {
+"code": "E927a",
+"name": "Azodicarbonamide"
+},
+"e927b": {
+"also": [
+"urea"
+],
+"code": "E927b",
+"name": "Carbamide"
+},
+"e928": {
+"also": [
+"benzoyl peroxide"
+],
+"code": "E928",
+"name": "Benzole peroxide",
+"purpose": [
+"preservative"
+]
+},
+"e929": {
+"also": [
+"Mother of Satan",
+"Triacetone Triperoxide",
+"Peroxyacetone"
+],
+"code": "E929",
+"name": "acetone peroxide"
+},
+"e930": {
+"code": "E930",
+"name": "calcium peroxide"
+},
+"e931": {
+"code": "E931",
+"name": "E931"
+},
+"e932": {
+"code": "E932",
+"name": "Nitrogen oxide"
+},
+"e938": {
+"also": [
+"element 18"
+],
+"code": "E938",
+"name": "Argon"
+},
+"e939": {
+"also": [
+"element 2"
+],
+"code": "E939",
+"name": "Helium"
+},
+"e940": {
+"code": "E940",
+"name": "Dichlorodifluoromethane"
+},
+"e941": {
+"also": [
+"nitrogen E941"
+],
+"code": "E941",
+"name": "Nitrogen",
+"purpose": [
+"propellent gas"
+]
+},
+"e942": {
+"also": [
+"propellent gas E942"
+],
+"code": "E942",
+"name": "Nitrous oxide",
+"purpose": [
+"antioxidant",
+"propellent gas"
+]
+},
+"e943a": {
+"code": "E943a",
+"name": "Butane"
+},
+"e943b": {
+"code": "E943b",
+"name": "Isobutane"
+},
+"e944": {
+"code": "E944",
+"name": "Propane"
+},
+"e945": {
+"code": "E945",
+"name": "chloropentafluoroethane"
+},
+"e946": {
+"code": "E946",
+"name": "octafluorocyclobutane"
+},
+"e948": {
+"also": [
+"element 8"
+],
+"code": "E948",
+"name": "Oxygen"
+},
+"e949": {
+"code": "E949",
+"name": "Hydrogen"
+},
+"e950": {
+"also": [
+"Acesulfame potassium"
+],
+"code": "E950",
+"efsa": {
+"title": "Safety of the proposed extension of use of acesulfame K (E 950) in foods for special medical purposes in young children",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4437",
+"year": "2016"
+},
+"name": "Acesulfame k",
+"purpose": [
+"sweetener"
+]
+},
+"e951": {
+"also": [
+"Asp-phe-ome",
+"L-Aspartyl-L-phenylalanine methyl ester",
+"Aspartylphenylalanine methyl ester"
+],
+"code": "E951",
+"efsa": {
+"title": "Scientific Opinion on the re-evaluation of aspartame (E 951) as a food additive.",
+"url": "http://dx.doi.org/10.2903/j.efsa.2013.3496",
+"year": "2013"
+},
+"name": "Aspartame",
+"purpose": [
+"sweetener"
+],
+"risk": "no"
+},
+"e952": {
+"also": [
+"Cyclamic acid",
+"sodium cyclamate",
+"cyclamates"
+],
+"code": "E952",
+"name": "Cyclamic acid and its Na and Ca salts",
+"purpose": [
+"sweetener"
+]
+},
+"e952(i)": {
+"code": "E952(i)",
+"name": "E952(i)"
+},
+"e952(ii)": {
+"code": "E952(ii)",
+"name": "Calcium cyclamate"
+},
+"e952(iv)": {
+"code": "E952(iv)",
+"name": "E952(iv)"
+},
+"e953": {
+"code": "E953",
+"name": "isomalt",
+"purpose": [
+"stabiliser",
+"sweetener",
+"thickener"
+]
+},
+"e954": {
+"also": [
+"saccharin",
+"saccharin sodium salt",
+"saccharin sodium",
+"sodium saccharin salt",
+"saccharin calcium salt",
+"saccharin calcium",
+"calcium saccharine",
+"saccharin potassium salt",
+"saccharine potassium",
+"potassium saccharine",
+"sodium saccharin"
+],
+"code": "E954",
+"name": "saccharin and its salts",
+"purpose": [
+"sweetener"
+]
+},
+"e954(i)": {
+"code": "E954(i)",
+"name": "E954(i)"
+},
+"e954(ii)": {
+"code": "E954(ii)",
+"name": "Calcium saccharin"
+},
+"e954(iii)": {
+"code": "E954(iii)",
+"name": "Potassium saccharin"
+},
+"e954(iv)": {
+"code": "E954(iv)",
+"name": "E954(iv)"
+},
+"e955": {
+"code": "E955",
+"efsa": {
+"title": "Safety of the proposed extension of use of sucralose (E 955) in foods for special medical purposes in young children",
+"url": "http://dx.doi.org/10.2903/j.efsa.2016.4361",
+"year": "2016"
+},
+"name": "Sucralose",
+"purpose": [
+"sweetener"
+]
+},
+"e956": {
+"code": "E956",
+"name": "Alitame",
+"purpose": [
+"sweetener"
+]
+},
+"e957": {
+"code": "E957",
+"efsa": {
+"title": "Scientific Opinion on the safety of the extension of use of thaumatin (E 957)",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4290",
+"year": "2015"
+},
+"name": "Thaumatin",
+"purpose": [
+"sweetener"
+]
+},
+"e958": {
+"code": "E958",
+"name": "Glycyrrhizin",
+"purpose": [
+"sweetener"
+]
+},
+"e959": {
+"also": [
+"Neohesperidin dihydrochalcone",
+"Neohesperidine DC",
+"NHDC"
+],
+"code": "E959",
+"name": "Neohesperidine dihydrochalcone",
+"purpose": [
+"sweetener"
+]
+},
+"e960": {
+"also": [
+"Steviol glycoside",
+"stevia rebaudiana extract",
+"stevia leaf extract",
+"steviol",
+"stevia"
+],
+"code": "E960",
+"efsa": {
+"title": "Scientific opinion on the safety of the extension of use of steviol glycosides (E 960) as a food additive",
+"url": "http://dx.doi.org/10.2903/j.efsa.2015.4146",
+"year": "2015"
+},
+"name": "Steviol glycosides",
+"purpose": [
+"sweetener"
+],
+"risk": "moderate"
+},
+"e960a": {
+"code": "E960a",
+"name": "Steviol glycosides from Stevia",
+"purpose": [
+"sweetener"
+]
+},
+"e960b": {
+"code": "E960b",
+"name": "Rebaudioside from multiple gene donors expressed in Yarrowia lipolityca",
+"purpose": [
+"sweetener"
+]
+},
+"e960c": {
+"code": "E960c",
+"name": "Enzymatically produced steviol glycosides",
+"purpose": [
+"sweetener"
+]
+},
+"e960d": {
+"code": "E960d",
+"name": "Glucosylated steviol glycosides",
+"purpose": [
+"sweetener"
+]
+},
+"e961": {
+"code": "E961",
+"name": "Neotame",
+"purpose": [
+"sweetener"
+]
+},
+"e962": {
+"also": [
+"Aspartame-acesulfame",
+"Aspartame-acesulfame salt",
+"E-962"
+],
+"code": "E962",
+"name": "Salt of aspartame-acesulfame",
+"purpose": [
+"sweetener"
+]
+},
+"e963": {
+"code": "E963",
+"name": "Tagatose",
+"purpose": [
+"sweetener"
+]
+},
+"e964": {
+"code": "E964",
+"name": "Polyglycitol syrup",
+"purpose": [
+"sweetener"
+]
+},
+"e965": {
+"code": "E965",
+"efsa": {
+"title": "Opinion of the Scientific Panel on Food Additives, Flavourings, Processing Aids and Materials in Contact with Food on a request from the Commission related to Maltitol Syrup E 965(ii) new production process. Change of specification",
+"url": "http://dx.doi.org/10.2903/j.efsa.2006.354",
+"year": "2006"
+},
+"name": "maltitol",
+"purpose": [
+"emulsifier",
+"humectant",
+"stabiliser",
+"sweetener",
+"thickener"
+]
+},
+"e965(i)": {
+"code": "E965(i)",
+"efsa": {
+"title": "Opinion of the Scientific Panel on Food Additives, Flavourings, Processing Aids and Materials in Contact with Food on a request from the Commission related to Maltitol Syrup E 965(ii) new production process. Change of specification",
+"url": "http://dx.doi.org/10.2903/j.efsa.2006.354",
+"year": "2006"
+},
+"name": "D-Maltitol",
+"purpose": [
+"emulsifier",
+"humectant",
+"stabiliser",
+"sweetener",
+"thickener"
+]
+},
+"e965(ii)": {
+"code": "E965(ii)",
+"efsa": {
+"title": "Opinion of the Scientific Panel on Food Additives, Flavourings, Processing Aids and Materials in Contact with Food on a request from the Commission related to Maltitol Syrup E 965(ii) new production process. Change of specification",
+"url": "http://dx.doi.org/10.2903/j.efsa.2006.354",
+"year": "2006"
+},
+"name": "Maltitol syrup",
+"purpose": [
+"emulsifier",
+"humectant",
+"stabiliser",
+"sweetener",
+"thickener"
+]
+},
+"e966": {
+"also": [
+"Lactit",
+"Lactositol"
+],
+"code": "E966",
+"name": "Lactitol",
+"purpose": [
+"emulsifier",
+"sweetener",
+"thickener"
+]
+},
+"e967": {
+"code": "E967",
+"name": "Xylitol",
+"purpose": [
+"emulsifier",
+"humectant",
+"stabiliser",
+"sweetener",
+"thickener"
+]
+},
+"e968": {
+"also": [
+"Meso-erythritol",
+"Tetrahydroxybutane",
+"E-968"
+],
+"code": "E968",
+"efsa": {
+"title": "Statement in relation to the safety of erythritol (E 968) in light of new data, including a new paediatric study on the gastrointestinal tolerability of erythritol",
+"url": "http://dx.doi.org/10.2903/j.efsa.2010.1650",
+"year": "2010"
+},
+"name": "Erythritol",
+"purpose": [
+"humectant",
+"sweetener"
+]
+},
+"e969": {
+"code": "E969",
+"name": "Advantame",
+"purpose": [
+"sweetener"
+]
+},
+"e999": {
+"also": [
+"Soapbark extract",
+"Quillay bark extract",
+"Panama bark extract",
+"Quillai extract",
+"Murillo bark extract",
+"Quillaia"
+],
+"code": "E999",
+"name": "Quillaia extract",
+"purpose": [
+"emulsifier"
+]
+},
+"e999(i)": {
+"code": "E999(i)",
+"name": "Quillaia extract type 1"
+},
+"e999(ii)": {
+"code": "E999(ii)",
+"name": "Quillaia extract type 2"
+}
+}
